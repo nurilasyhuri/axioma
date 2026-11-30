@@ -14,3 +14,4 @@ node_modules/
 # system
 .DS_Store
 Thumbs.db
+.vercel

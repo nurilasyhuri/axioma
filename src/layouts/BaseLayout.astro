@@ -1,0 +1,116 @@
+---
+import { SITE_CONFIG } from '@/data/site.config';
+import Navbar from '@/components/Navbar.astro';
+import Footer from '@/components/Footer.astro';
+import FloatingWhatsApp from '@/components/FloatingWhatsApp.astro';
+import '@/styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  ogImage?: string;
+}
+
+const {
+  title = `${SITE_CONFIG.headline} - ${SITE_CONFIG.brandName}`,
+  description = SITE_CONFIG.subHeadline,
+  canonical = Astro.url.href,
+  ogImage = '/images/og-axioma-erp.webp',
+} = Astro.props;
+
+const formattedTitle = title.includes(SITE_CONFIG.brandName) 
+  ? title 
+  : `${title} - ${SITE_CONFIG.brandName}`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE_CONFIG.domain}/#organization`,
+      name: SITE_CONFIG.brandName,
+      legalName: SITE_CONFIG.legalEntity,
+      url: SITE_CONFIG.domain,
+      logo: `${SITE_CONFIG.domain}/images/logo.webp`,
+      description: SITE_CONFIG.subHeadline,
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Surabaya',
+        addressRegion: 'Jawa Timur',
+        addressCountry: 'ID'
+      },
+      contactPoint: {
+        '@type': 'ContactPoint',
+        telephone: `+${SITE_CONFIG.contact.whatsapp}`,
+        contactType: 'sales',
+        areaServed: 'ID',
+        availableLanguage: ['Indonesian', 'English']
+      }
+    },
+    {
+      '@type': 'SoftwareApplication',
+      '@id': `${SITE_CONFIG.domain}/#software`,
+      name: `${SITE_CONFIG.brandName} Core Architecture`,
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Linux, Windows Server, Private Cloud',
+      offers: {
+        '@type': 'Offer',
+        priceCurrency: 'IDR',
+        price: 'Contact for Enterprise Quotation',
+        availability: 'https://schema.org/InStock'
+      }
+    }
+  ]
+};
+---
+
+<!doctype html>
+<html lang="id" class="bg-navy-950 text-slate-100 scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>{formattedTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={formattedTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content="id_ID" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={canonical} />
+    <meta property="twitter:title" content={formattedTitle} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={ogImage} />
+
+    <!-- Preconnect & Load Plus Jakarta Sans + Poppins Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body class="min-h-screen flex flex-col font-sans antialiased bg-navy-900 text-slate-200 selection:bg-navy-600 selection:text-white">
+    <Navbar />
+    
+    <main class="flex-1 pt-[72px] sm:pt-20">
+      <slot />
+    </main>
+
+    <Footer />
+    <FloatingWhatsApp />
+  </body>
+</html>

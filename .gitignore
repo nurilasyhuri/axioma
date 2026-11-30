@@ -1,0 +1,16 @@
+# build output
+dist/
+.astro/
+.vercel/
+
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.production
+.env.local
+
+# system
+.DS_Store
+Thumbs.db

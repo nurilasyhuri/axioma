@@ -21,18 +21,18 @@ export interface SiteConfig {
 }
 
 export const SITE_CONFIG: SiteConfig = {
-  brandName: 'AXIOMA ERP',
-  brandShort: 'AXIOMA',
-  legalEntity: 'PT AXIOMA SISTEM NUSANTARA',
-  tagline: 'Sistem ERP Kustom Terintegrasi untuk Perusahaan Indonesia',
+  brandName: 'NUSA CORE GLOBAL SOLUTIONS',
+  brandShort: 'NUSA CORE',
+  legalEntity: 'PT NUSA CORE GLOBAL SOLUTIONS',
+  tagline: 'Your Strategic Partner in Enterprise Digital Transformation.',
   headline: 'Sistem ERP Kustom untuk Segala Sektor Bisnis',
   subHeadline: 'Sistem ERP kustom terintegrasi untuk distribusi, manufaktur, ritel, kontraktor, dan akuntansi. 100% data milik perusahaan tanpa biaya lisensi bulanan per user.',
-  domain: 'https://axioma.id',
+  domain: 'https://axioma-sistem.vercel.app',
   
   contact: {
     whatsapp: '6285183003060',
     whatsappFormatted: '0851-8300-3060',
-    email: 'architect@axioma.id',
+    email: 'architect@nusacore.id',
     location: 'Surabaya & Jakarta, Indonesia',
     operationalHours: 'Senin - Jumat: 08:30 - 17:30 WIB',
   },

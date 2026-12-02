@@ -68,7 +68,7 @@ export const WHY_NUSA_CORE_POINTS: string[] = [
   '100% data dan source code terpasang di server perusahaan Anda — tanpa biaya langganan bulanan per user.',
   'Implementasi dimulai dari pemetaan proses aktual di kantor, gudang, pabrik, atau lokasi proyek.',
   'Semua transaksi operasional, pembelian, stok, dan billing langsung terjurnal otomatis ke laporan keuangan.',
-  'Didukung langsung tim teknis Nusa Core berbasis Surabaya & Jakarta.',
+  'Didukung langsung tim teknis Nusa IT Solutions berbasis Surabaya & Jakarta.',
 ];
 
 export const CORE_CONNECTED_MODULES: LpConnectedModule[] = [
@@ -87,18 +87,18 @@ export const LP_CATALOG: LpProductEntry[] = [
     slug: 'supply-chain-wms',
     group: 'modul',
     kicker: 'MOD-01 · WMS & Gudang',
-    title: 'ERP Gudang & WMS Barcode Multi-Cabang - Nusa Core',
+    title: 'ERP Gudang & WMS Barcode Multi-Cabang - Nusa IT Solutions',
     h1: 'ERP Gudang & WMS Barcode: Stok Fisik & Sistem Selalu Cocok',
     heroSummary:
       'Validasi setiap barang masuk, mutasi antar cabang, lokasi rak, dan rotasi FIFO/FEFO lewat scan barcode handheld yang terhubung langsung ke akuntansi.',
     description:
-      'Software WMS Barcode multi-gudang Nusa Core mengunci selisih stok fisik, melacak batch & kedaluwarsa, serta menghubungkan mutasi gudang ke buku besar.',
+      'Software WMS Barcode multi-gudang Nusa IT Solutions mengunci selisih stok fisik, melacak batch & kedaluwarsa, serta menghubungkan mutasi gudang ke buku besar.',
     image: '/images/modules/warehouse-wms.webp',
-    imageAlt: 'Manajemen Gudang dan WMS Barcode Nusa Core multi-rak dan handheld scanner',
+    imageAlt: 'Manajemen Gudang dan WMS Barcode Nusa IT Solutions multi-rak dan handheld scanner',
     ogTitle: 'ERP Gudang & WMS Barcode Multi-Cabang',
     ogHook: 'Validasi stok masuk-keluar, lokasi rak, mutasi cabang, dan rotasi FIFO/FEFO secara real-time.',
     ogBadge: 'Akurasi Stok > 99.9%',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo Modul MOD-01 Manajemen Gudang & WMS Barcode.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul MOD-01 Manajemen Gudang & WMS Barcode.',
     painHeading: 'Kenapa selisih stok gudang sering muncul saat stock opname',
     painPoints: [
       'Barang keluar-masuk gudang masih dicatat di kertas atau Excel sore hari sehingga rawan salah hitung, salah SKU, dan nota fiktif.',
@@ -139,7 +139,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Jurnal Persediaan Otomatis', detail: 'Saldo persediaan dan HPP langsung ter-update otomatis pada laporan keuangan.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · WMS Barcode',
+      barTitle: 'NUSA IT · WMS Barcode',
       barCode: 'MOD-01',
       entityTitle: 'Gudang Utama — Zona Rak B',
       entitySubtitle: 'Mutasi barang & validasi scan',
@@ -174,7 +174,7 @@ export const LP_CATALOG: LpProductEntry[] = [
         a: 'Ya. Seluruh source code dan database terpasang di server kantor atau cloud privat perusahaan Anda tanpa biaya per user.',
       },
     ],
-    ctaHeading: 'Lihat Demo Modul WMS Barcode Nusa Core',
+    ctaHeading: 'Lihat Demo Modul WMS Barcode Nusa IT Solutions',
     ctaSummary:
       'Ceritakan jumlah gudang, cabang, dan ribuan SKU Anda. Lead Architect kami siap membantu memetakan arsitektur WMS yang pas.',
   },
@@ -182,18 +182,18 @@ export const LP_CATALOG: LpProductEntry[] = [
     slug: 'b2b-distribution',
     group: 'modul',
     kicker: 'MOD-02 · Sales & Piutang',
-    title: 'ERP Penjualan B2B & Kontrol Plafon Piutang - Nusa Core',
+    title: 'ERP Penjualan B2B & Kontrol Plafon Piutang - Nusa IT Solutions',
     h1: 'Penjualan B2B & Kontrol Piutang: Kunci Order Jika Tagihan Macet',
     heroSummary:
       'Kelola order toko/agen, harga bertingkat per tier pelanggan, komisi sales, hingga blokir otomatis surat jalan saat plafon kredit terlewati.',
     description:
-      'Modul Penjualan B2B Nusa Core membantu distributor mencegah piutang macet lewat kontrol limit kredit otomatis dan portal order pelanggan.',
+      'Modul Penjualan B2B Nusa IT Solutions membantu distributor mencegah piutang macet lewat kontrol limit kredit otomatis dan portal order pelanggan.',
     image: '/images/modules/logistics-distribution.webp',
-    imageAlt: 'Penjualan B2B dan Kontrol Piutang Nusa Core untuk distributor cabang',
+    imageAlt: 'Penjualan B2B dan Kontrol Piutang Nusa IT Solutions untuk distributor cabang',
     ogTitle: 'ERP Penjualan B2B & Kontrol Piutang',
     ogHook: 'Kunci surat jalan otomatis jika nota jatuh tempo atau plafon kredit pelanggan terlampaui.',
     ogBadge: 'Cegah Piutang Macet',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo Modul MOD-02 Penjualan B2B & Kontrol Piutang.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul MOD-02 Penjualan B2B & Kontrol Piutang.',
     painHeading: 'Kenapa omzet naik tapi kas tertahan di piutang macet',
     painPoints: [
       'Sales terus mengambil order ke pelanggan yang sebenarnya masih menunggak faktur jatuh tempo karena tidak ada pengecekan di sistem.',
@@ -234,7 +234,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Pelunasan & Update Limit Kredit', detail: 'Saat pembayaran masuk ke bank/kas, limit kredit pelanggan otomatis terbuka kembali.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Kontrol Piutang B2B',
+      barTitle: 'NUSA IT · Kontrol Piutang B2B',
       barCode: 'MOD-02',
       entityTitle: 'PT Mitra Bangunan Jaya',
       entitySubtitle: 'Plafon Kredit Rp 250 Juta · TOP 30 Hari',
@@ -271,24 +271,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan Kontrol Penjualan B2B Anda',
     ctaSummary:
-      'Amankan perputaran kas perusahaan dengan kontrol plafon piutang otomatis. Jadwalkan demo bersama tim arsitek Nusa Core.',
+      'Amankan perputaran kas perusahaan dengan kontrol plafon piutang otomatis. Jadwalkan demo bersama tim arsitek Nusa IT Solutions.',
   },
   {
     slug: 'finance-controlling',
     group: 'modul',
     kicker: 'MOD-03 · Akuntansi & Pajak',
-    title: 'ERP Akuntansi PSAK & Pajak Indonesia (e-Faktur/Coretax) - Nusa Core',
+    title: 'ERP Akuntansi PSAK & Pajak Indonesia (e-Faktur/Coretax) - Nusa IT Solutions',
     h1: 'Akuntansi & Pajak Indonesia: Laporan Laba-Rugi Siap Setiap Hari',
     heroSummary:
       'Semua transaksi pembelian, penjualan, mutasi stok, biaya proyek, dan penggajian langsung terjurnal otomatis ke buku besar sesuai standar akuntansi Indonesia.',
     description:
-      'Modul Akuntansi & Pajak Nusa Core menyajikan neraca, laba rugi per cabang, rekonsiliasi bank, dan ekspor pajak Indonesia secara real-time.',
+      'Modul Akuntansi & Pajak Nusa IT Solutions menyajikan neraca, laba rugi per cabang, rekonsiliasi bank, dan ekspor pajak Indonesia secara real-time.',
     image: '/images/hero/hero-industrial-bg.webp',
-    imageAlt: 'Modul Akuntansi dan Pajak Indonesia Nusa Core laporan laba rugi real-time',
+    imageAlt: 'Modul Akuntansi dan Pajak Indonesia Nusa IT Solutions laporan laba rugi real-time',
     ogTitle: 'ERP Akuntansi PSAK & Pajak Indonesia',
     ogHook: 'Jurnal otomatis dari operasional, rekonsiliasi rekening koran, dan format siap e-Faktur & PPh 21.',
     ogBadge: 'Closing Buku Harian',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo Modul MOD-03 Akuntansi & Pajak Indonesia.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul MOD-03 Akuntansi & Pajak Indonesia.',
     painHeading: 'Kenapa laporan keuangan baru selesai minggu ketiga bulan berikutnya',
     painPoints: [
       'Tim finance harus menginput ulang ratusan faktur pembelian, penjualan, dan kas harian dari Excel divisi operasional.',
@@ -329,7 +329,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Closing Cepat & Ekspor Pajak', detail: 'Neraca, arus kas, dan lampiran pajak siap ditinjau direksi kapan pun dibutuhkan.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Buku Besar & Pajak',
+      barTitle: 'NUSA IT · Buku Besar & Pajak',
       barCode: 'MOD-03',
       entityTitle: 'Konsolidasi Keuangan Bulanan',
       entitySubtitle: 'Auto-Jurnal Operasional · PSAK',
@@ -366,24 +366,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Percepat Closing Keuangan Perusahaan Anda',
     ctaSummary:
-      'Hentikan input ulang Excel di tim finance. Diskusikan kebutuhan akuntansi dan pajak bersama Lead Architect Nusa Core.',
+      'Hentikan input ulang Excel di tim finance. Diskusikan kebutuhan akuntansi dan pajak bersama Lead Architect Nusa IT Solutions.',
   },
   {
     slug: 'manufacturing-mrp',
     group: 'modul',
     kicker: 'MOD-04 · Produksi & HPP',
-    title: 'ERP Produksi Pabrik, BOM & Hitung HPP Aktual - Nusa Core',
+    title: 'ERP Produksi Pabrik, BOM & Hitung HPP Aktual - Nusa IT Solutions',
     h1: 'Produksi Pabrik & BOM: Hitung HPP Aktual per Batch Tanpa Meleset',
     heroSummary:
       'Kontrol formula racikan (Bill of Materials), kebutuhan bahan baku, barang setengah jadi (WIP), waste produksi, dan kalkulasi HPP aktual tiap batch.',
     description:
-      'Modul Produksi Pabrik Nusa Core menghitung HPP bahan baku, tenaga kerja, dan overhead secara otomatis pada setiap perintah kerja produksi.',
+      'Modul Produksi Pabrik Nusa IT Solutions menghitung HPP bahan baku, tenaga kerja, dan overhead secara otomatis pada setiap perintah kerja produksi.',
     image: '/images/modules/manufacturing.webp',
-    imageAlt: 'Modul Produksi Pabrik BOM dan Hitung HPP Aktual Nusa Core',
+    imageAlt: 'Modul Produksi Pabrik BOM dan Hitung HPP Aktual Nusa IT Solutions',
     ogTitle: 'ERP Produksi Pabrik, BOM & HPP Aktual',
     ogHook: 'Pantau formula BOM bertingkat, stok bahan baku, WIP, waste, dan HPP aktual per batch produksi.',
     ogBadge: 'HPP Akurat per Batch',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo Modul MOD-04 Produksi Pabrik & Hitung HPP (BOM).',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul MOD-04 Produksi Pabrik & Hitung HPP (BOM).',
     painHeading: 'Kenapa harga pokok produksi (HPP) pabrik sering tidak sesuai hitungan awal',
     painPoints: [
       'Pemakaian bahan baku di lantai produksi sering melebihi takaran resep (BOM) tanpa tercatat rapi sebagai waste/reject.',
@@ -424,7 +424,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'HPP Aktual & Barang Jadi Siap Jual', detail: 'Barang jadi masuk ke stok gudang dengan nilai HPP aktual dan langsung terjurnal.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Production & BOM',
+      barTitle: 'NUSA IT · Production & BOM',
       barCode: 'MOD-04',
       entityTitle: 'Work Order WO-519 · Line 02',
       entitySubtitle: 'Target 2.500 Unit · Formula BOM v2',
@@ -461,24 +461,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Jadwalkan Demo Modul Produksi & HPP',
     ctaSummary:
-      'Sampaikan jenis industri manufaktur dan alur line produksi Anda. Tim arsitek Nusa Core siap memetakan solusi yang paling tepat.',
+      'Sampaikan jenis industri manufaktur dan alur line produksi Anda. Tim arsitek Nusa IT Solutions siap memetakan solusi yang paling tepat.',
   },
   {
     slug: 'hrms-payroll',
     group: 'modul',
     kicker: 'MOD-05 · HR & Payroll',
-    title: 'ERP HR, Absensi Fingerprint & Payroll PPh 21 TER - Nusa Core',
+    title: 'ERP HR, Absensi Fingerprint & Payroll PPh 21 TER - Nusa IT Solutions',
     h1: 'HR & Payroll Terintegrasi: Tarik Absensi & Hitung Gaji Hitungan Menit',
     heroSummary:
       'Tarik data absensi fingerprint/wajah atau GPS lapangan secara otomatis, hitung lembur, BPJS, potongan kasbon, PPh 21 TER, hingga kirim slip gaji PDF.',
     description:
-      'Modul HR & Payroll Nusa Core mengotomatiskan rekap absensi mesin, perhitungan lembur, BPJS, PPh 21 TER, dan distribusi slip gaji karyawan.',
+      'Modul HR & Payroll Nusa IT Solutions mengotomatiskan rekap absensi mesin, perhitungan lembur, BPJS, PPh 21 TER, dan distribusi slip gaji karyawan.',
     image: '/images/modules/hrms-payroll.webp',
-    imageAlt: 'Modul HR dan Payroll Mesin Absensi Nusa Core hitung gaji dan PPh 21 TER',
+    imageAlt: 'Modul HR dan Payroll Mesin Absensi Nusa IT Solutions hitung gaji dan PPh 21 TER',
     ogTitle: 'ERP HR, Absensi & Payroll PPh 21 TER',
     ogHook: 'Tarik absensi fingerprint & GPS otomatis, hitung lembur, BPJS, PPh 21 TER, dan kirim slip gaji PDF.',
     ogBadge: 'Payroll Hitungan Menit',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo Modul MOD-05 HR & Payroll Mesin Absensi.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul MOD-05 HR & Payroll Mesin Absensi.',
     painHeading: 'Kenapa tim HR selalu lembur tiap akhir bulan saat hitung gaji',
     painPoints: [
       'Rekap jam masuk, keterlambatan, izin, dan shift dari beberapa mesin fingerprint cabang masih digabung manual di spreadsheet.',
@@ -519,7 +519,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Distribusi Slip & Posting Akuntansi', detail: 'Slip gaji dikirim ke karyawan dan jurnal gaji per departemen langsung terbentuk.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · HR & Payroll Engine',
+      barTitle: 'NUSA IT · HR & Payroll Engine',
       barCode: 'MOD-05',
       entityTitle: 'Periode Penggajian · Multi-Cabang',
       entitySubtitle: 'Fingerprint Sync + PPh 21 TER + BPJS',
@@ -556,24 +556,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Otomatiskan HR & Payroll Perusahaan Anda',
     ctaSummary:
-      'Sampaikan jumlah karyawan, cabang, dan skema shift Anda. Tim Nusa Core siap menunjukkan demo perhitungan payroll otomatis.',
+      'Sampaikan jumlah karyawan, cabang, dan skema shift Anda. Tim Nusa IT Solutions siap menunjukkan demo perhitungan payroll otomatis.',
   },
   {
     slug: 'executive-bi-command-center',
     group: 'modul',
     kicker: 'MOD-06 · Dashboard Direksi',
-    title: 'Dashboard Bisnis Direksi & Executive BI Real-Time - Nusa Core',
+    title: 'Dashboard Bisnis Direksi & Executive BI Real-Time - Nusa IT Solutions',
     h1: 'Dashboard Bisnis Direksi: Pantau Omzet, Stok & Kas dari Satu Layar',
     heroSummary:
       'Lihat kinerja penjualan seluruh cabang, nilai persediaan gudang, piutang jatuh tempo, dan perputaran kas langsung dari HP atau laptop direksi secara real-time.',
     description:
-      'Executive BI Command Center Nusa Core menyajikan ringkasan omzet, laba kotor, arus kas, dan peringatan operasional real-time untuk pemilik bisnis.',
+      'Executive BI Command Center Nusa IT Solutions menyajikan ringkasan omzet, laba kotor, arus kas, dan peringatan operasional real-time untuk pemilik bisnis.',
     image: '/images/modules/executive-bi.webp',
-    imageAlt: 'Dashboard Bisnis Direksi Executive BI Command Center Nusa Core',
+    imageAlt: 'Dashboard Bisnis Direksi Executive BI Command Center Nusa IT Solutions',
     ogTitle: 'Dashboard Bisnis Direksi Real-Time',
     ogHook: 'Pantau omzet harian, margin laba, stok menipis, dan piutang jatuh tempo dari seluruh cabang.',
     ogBadge: 'Update Data Real-Time',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo Modul MOD-06 Dashboard Bisnis Direksi.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul MOD-06 Dashboard Bisnis Direksi.',
     painHeading: 'Kenapa direksi sering terlambat tahu masalah di lapangan',
     painPoints: [
       'Pemilik bisnis harus menunggu laporan mingguan atau menelepon manajer cabang satu per satu hanya untuk tahu angka omzet dan kas hari ini.',
@@ -614,7 +614,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Keputusan Cepat Berbasis Fakta', detail: 'Direksi bisa bertindak segera untuk restock, kontrol kredit, maupun efisiensi biaya.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Executive BI',
+      barTitle: 'NUSA IT · Executive BI',
       barCode: 'MOD-06',
       entityTitle: 'Ringkasan Kinerja Grup Usaha',
       entitySubtitle: 'Konsolidasi Multi-Cabang Real-Time',
@@ -646,12 +646,12 @@ export const LP_CATALOG: LpProductEntry[] = [
       },
       {
         q: 'Apakah ada biaya tambahan per user untuk akun direksi?',
-        a: 'Tidak ada. Lisensi sistem Nusa Core tidak memungut biaya bulanan per user.',
+        a: 'Tidak ada. Lisensi sistem Nusa IT Solutions tidak memungut biaya bulanan per user.',
       },
     ],
     ctaHeading: 'Pantau Bisnis Anda Tanpa Menunggu Rekap Manual',
     ctaSummary:
-      'Diskusikan KPI terpenting perusahaan Anda bersama Lead Architect Nusa Core dan lihat demo live dashboard direksi.',
+      'Diskusikan KPI terpenting perusahaan Anda bersama Lead Architect Nusa IT Solutions dan lihat demo live dashboard direksi.',
   },
 
   // ======================== 11 INDUSTRY VERTICALS ========================
@@ -659,18 +659,18 @@ export const LP_CATALOG: LpProductEntry[] = [
     slug: 'farmasi-alat-kesehatan',
     group: 'industri',
     kicker: 'Industri · Farmasi & Alkes',
-    title: 'ERP Industri Farmasi, PBF & Alat Kesehatan (Batch & QC) - Nusa Core',
+    title: 'ERP Industri Farmasi, PBF & Alat Kesehatan (Batch & QC) - Nusa IT Solutions',
     h1: 'ERP Farmasi & Alat Kesehatan: Pelacakan Batch, ED & QC Terkendali',
     heroSummary:
       'Kelola nomor batch produksi, tanggal kedaluwarsa (FEFO), karantina Quality Control, izin edar, hingga distribusi PBF dan akuntansi dalam satu ERP kustom.',
     description:
-      'Software ERP Farmasi & Alat Kesehatan Nusa Core mencakup batch tracking, FEFO, Quality Control, procurement, distribusi PBF, dan akuntansi.',
+      'Software ERP Farmasi & Alat Kesehatan Nusa IT Solutions mencakup batch tracking, FEFO, Quality Control, procurement, distribusi PBF, dan akuntansi.',
     image: '/images/industries/farmasi-alat-kesehatan.webp',
-    imageAlt: 'ERP Industri Farmasi PBF dan Alat Kesehatan Nusa Core',
+    imageAlt: 'ERP Industri Farmasi PBF dan Alat Kesehatan Nusa IT Solutions',
     ogTitle: 'ERP Industri Farmasi & Alat Kesehatan',
     ogHook: 'Pelacakan batch & expired date (FEFO), Quality Control (QC), produksi obat/alkes, hingga distribusi PBF.',
     ogBadge: 'Batch & FEFO Traceable',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Industri Farmasi & Alat Kesehatan.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Industri Farmasi & Alat Kesehatan.',
     painHeading: 'Kenapa pencatatan manual berisiko fatal di industri farmasi & alkes',
     painPoints: [
       'Pelacakan nomor batch bahan baku sampai produk jadi (traceability) sulit dilakukan cepat saat dibutuhkan audit atau penarikan produk.',
@@ -711,7 +711,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Audit Trail & Laporan Keuangan', detail: 'Jejak mutasi batch hingga jurnal HPP dan penjualan tersimpan rapi siap audit.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Pharma & Alkes Trace',
+      barTitle: 'NUSA IT · Pharma & Alkes Trace',
       barCode: 'BATCH-QC',
       entityTitle: 'Lot Produksi FG-2409 · Batch #A12',
       entitySubtitle: 'Status QC Lulus · ED 18 Bulan',
@@ -748,24 +748,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan Sistem ERP Farmasi & Alkes Anda',
     ctaSummary:
-      'Sampaikan alur produksi, QC, dan distribusi PBF perusahaan Anda untuk sesi pemetaan bersama Lead Architect Nusa Core.',
+      'Sampaikan alur produksi, QC, dan distribusi PBF perusahaan Anda untuk sesi pemetaan bersama Lead Architect Nusa IT Solutions.',
   },
   {
     slug: 'manufaktur-pabrik',
     group: 'industri',
     kicker: 'Industri · Manufaktur & Pabrik',
-    title: 'ERP Industri Manufaktur & Pabrik (MRP II, QC & HPP) - Nusa Core',
+    title: 'ERP Industri Manufaktur & Pabrik (MRP II, QC & HPP) - Nusa IT Solutions',
     h1: 'ERP Manufaktur & Pabrik: Jadwal Produksi, Gudang & HPP Terkendali',
     heroSummary:
       'Integrasikan perencanaan produksi (MRP II), formula BOM, work-in-process (WIP), quality control, maintenance mesin, hingga laporan HPP aktual pabrik.',
     description:
-      'Software ERP Manufaktur & Pabrik Nusa Core mengelola MRP II, BOM, gudang bahan, QC, maintenance mesin, dan akuntansi HPP pabrik.',
+      'Software ERP Manufaktur & Pabrik Nusa IT Solutions mengelola MRP II, BOM, gudang bahan, QC, maintenance mesin, dan akuntansi HPP pabrik.',
     image: '/images/industries/pabrik-manufaktur.webp',
-    imageAlt: 'ERP Industri Manufaktur dan Pabrik Nusa Core MRP II dan kontrol produksi',
+    imageAlt: 'ERP Industri Manufaktur dan Pabrik Nusa IT Solutions MRP II dan kontrol produksi',
     ogTitle: 'ERP Industri Manufaktur & Pabrik',
     ogHook: 'Production planning (MRP II), BOM, kontrol gudang, Quality Control, maintenance mesin & HPP aktual.',
     ogBadge: 'Kontrol Line & HPP',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Industri Manufaktur & Pabrik.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Industri Manufaktur & Pabrik.',
     painHeading: 'Kenapa produktivitas pabrik dan margin sering tergerus tanpa terlihat',
     painPoints: [
       'Jadwal produksi mendadak berhenti karena bahan baku atau kemasan ternyata habis akibat tidak sinkron dengan bagian pembelian.',
@@ -806,7 +806,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Kalkulasi HPP & Masuk Gudang Jadi', detail: 'HPP aktual otomatis terbentuk dan produk siap dikirim ke pelanggan.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Manufacturing ERP',
+      barTitle: 'NUSA IT · Manufacturing ERP',
       barCode: 'MRP-II',
       entityTitle: 'Jadwal Produksi Mingguan · Pabrik A',
       entitySubtitle: '3 Line Aktif · Integrasi Gudang & QC',
@@ -843,24 +843,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan Kebutuhan ERP Pabrik Anda',
     ctaSummary:
-      'Ceritakan alur produksi dan jenis produk pabrik Anda. Tim arsitek Nusa Core siap memetakan konfigurasi ERP yang paling pas.',
+      'Ceritakan alur produksi dan jenis produk pabrik Anda. Tim arsitek Nusa IT Solutions siap memetakan konfigurasi ERP yang paling pas.',
   },
   {
     slug: 'distributor-perdagangan-besar',
     group: 'industri',
     kicker: 'Industri · Distributor & Grosir',
-    title: 'ERP Distributor & Perdagangan Besar Multi-Cabang - Nusa Core',
+    title: 'ERP Distributor & Perdagangan Besar Multi-Cabang - Nusa IT Solutions',
     h1: 'ERP Distributor & Perdagangan Besar: Multi-Gudang & Piutang Rapi',
     heroSummary:
       'Kelola penjualan sales kanvas/taking order, stok multi-gudang barcode, harga bertingkat, kontrol plafon kredit toko, hingga konsolidasi keuangan antar cabang.',
     description:
-      'Software ERP Distributor & Perdagangan Besar Nusa Core mengintegrasikan sales, WMS barcode, purchasing, piutang, dan multi-cabang.',
+      'Software ERP Distributor & Perdagangan Besar Nusa IT Solutions mengintegrasikan sales, WMS barcode, purchasing, piutang, dan multi-cabang.',
     image: '/images/modules/warehouse-wms.webp',
-    imageAlt: 'ERP Perusahaan Distributor dan Perdagangan Besar Nusa Core multi-cabang',
+    imageAlt: 'ERP Perusahaan Distributor dan Perdagangan Besar Nusa IT Solutions multi-cabang',
     ogTitle: 'ERP Distributor & Perdagangan Besar',
     ogHook: 'Integrasikan sales order, WMS barcode multi-gudang, kontrol plafon piutang, dan laporan antar cabang.',
     ogBadge: 'Multi-Branch Ready',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Perusahaan Distributor & Perdagangan Besar.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Perusahaan Distributor & Perdagangan Besar.',
     painHeading: 'Kenapa bisnis distribusi sering bocor di stok, diskon, dan tagihan',
     painPoints: [
       'Sales lapangan menjanjikan pengiriman ke toko padahal stok di gudang cabang sudah habis atau tertahan di pesanan lain.',
@@ -901,7 +901,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Rekonsiliasi Setoran & Laba Cabang', detail: 'Pelunasan kas/transfer masuk ke bank dan laporan laba per cabang langsung ter-update.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Distribution Hub',
+      barTitle: 'NUSA IT · Distribution Hub',
       barCode: 'DIST-B2B',
       entityTitle: 'Distribusi Cabang Surabaya & Malang',
       entitySubtitle: 'Multi-Gudang · Kontrol Piutang & Armada',
@@ -938,24 +938,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan ERP Distribusi Multi-Cabang Anda',
     ctaSummary:
-      'Sampaikan jumlah cabang, gudang, dan tim sales Anda. Tim arsitek Nusa Core siap memetakan sistem distribusi yang solid.',
+      'Sampaikan jumlah cabang, gudang, dan tim sales Anda. Tim arsitek Nusa IT Solutions siap memetakan sistem distribusi yang solid.',
   },
   {
     slug: 'konstruksi-engineering',
     group: 'industri',
     kicker: 'Industri · Konstruksi & EPC',
-    title: 'ERP Perusahaan Konstruksi, Kontraktor & EPC (RAB & Proyek) - Nusa Core',
+    title: 'ERP Perusahaan Konstruksi, Kontraktor & EPC (RAB & Proyek) - Nusa IT Solutions',
     h1: 'ERP Konstruksi & EPC: Kontrol RAB, Material Proyek & Termin',
     heroSummary:
       'Pantau realisasi biaya terhadap RAB per proyek, pengadaan material langsung ke site, sewa alat, opname mandor, hingga penagihan termin dan retensi.',
     description:
-      'Software ERP Konstruksi & Engineering Nusa Core mengontrol RAB proyek, procurement material, subkon, alat, hingga laporan laba-rugi per proyek.',
+      'Software ERP Konstruksi & Engineering Nusa IT Solutions mengontrol RAB proyek, procurement material, subkon, alat, hingga laporan laba-rugi per proyek.',
     image: '/images/industries/konstruksi-engineering.webp',
-    imageAlt: 'ERP Perusahaan Konstruksi Kontraktor dan Engineering EPC Nusa Core',
+    imageAlt: 'ERP Perusahaan Konstruksi Kontraktor dan Engineering EPC Nusa IT Solutions',
     ogTitle: 'ERP Konstruksi, Kontraktor & EPC',
     ogHook: 'Kontrol anggaran RAB vs realisasi, pengadaan material site, opname progres, dan penagihan termin.',
     ogBadge: 'Budget Control (RAB)',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Perusahaan Konstruksi & Engineering.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Perusahaan Konstruksi & Engineering.',
     painHeading: 'Kenapa proyek konstruksi sering over-budget sebelum serah terima',
     painPoints: [
       'Pembelian material ke lokasi proyek sering melebihi volume RAB karena tidak ada kontrol sisa kuota anggaran per item pekerjaan.',
@@ -996,7 +996,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Laporan Laba-Rugi & Arus Kas Proyek', detail: 'Pendapatan termin, biaya aktual, dan PPh Final jasa konstruksi tercatat rapi.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Project & RAB Control',
+      barTitle: 'NUSA IT · Project & RAB Control',
       barCode: 'EPC-PRJ',
       entityTitle: 'Proyek Gedung Gudang Tahap II',
       entitySubtitle: 'Kontrol RAB · Progres 68% · Termin 3',
@@ -1033,24 +1033,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Amankan Margin Proyek Konstruksi Anda',
     ctaSummary:
-      'Sampaikan jumlah proyek aktif dan alur pengadaan Anda. Tim arsitek Nusa Core siap mempresentasikan demo kontrol RAB.',
+      'Sampaikan jumlah proyek aktif dan alur pengadaan Anda. Tim arsitek Nusa IT Solutions siap mempresentasikan demo kontrol RAB.',
   },
   {
     slug: 'erp-bengkel-persewaan-alat-berat',
     group: 'industri',
     kicker: 'ERP Bengkel & Alat Berat',
-    title: 'ERP Bengkel dan Persewaan Alat Berat Terintegrasi - Nusa Core',
+    title: 'ERP Bengkel dan Persewaan Alat Berat Terintegrasi - Nusa IT Solutions',
     h1: 'ERP Bengkel & Persewaan Alat Berat: Unit & Sparepart Tercatat',
     heroSummary:
       'Catat setiap perbaikan, sparepart keluar, jadwal servis HM, dan kontrak sewa armada dalam satu ERP kustom yang terhubung langsung ke gudang dan akuntansi.',
     description:
-      'Software ERP bengkel dan persewaan alat berat Nusa Core mencatat riwayat servis per unit, sparepart gudang, kontrak sewa, BBM, hingga akuntansi.',
+      'Software ERP bengkel dan persewaan alat berat Nusa IT Solutions mencatat riwayat servis per unit, sparepart gudang, kontrak sewa, BBM, hingga akuntansi.',
     image: '/images/industries/rental-alat-berat.webp',
-    imageAlt: 'ERP Bengkel dan Persewaan Alat Berat Nusa Core pengelolaan armada excavator dan servis unit',
+    imageAlt: 'ERP Bengkel dan Persewaan Alat Berat Nusa IT Solutions pengelolaan armada excavator dan servis unit',
     ogTitle: 'ERP Bengkel & Persewaan Alat Berat',
     ogHook: 'Catat riwayat servis per unit, sparepart gudang, kontrak sewa, BBM, dan akuntansi dalam satu ERP kustom.',
     ogBadge: '100% Data Milik Perusahaan',
-    waMessage: 'Halo Lead Architect Nusa Core Global Solutions, kami ingin konsultasi & demo Modul ERP Bengkel dan Persewaan Alat Berat.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul ERP Bengkel dan Persewaan Alat Berat.',
     painHeading: 'Kenapa biaya perawatan armada sering bocor tanpa disadari pemilik',
     painPoints: [
       'Riwayat servis dan penggantian sparepart tersebar di buku mekanik atau chat grup, sehingga pemilik tidak tahu unit mana yang biaya perbaikannya paling boros.',
@@ -1091,7 +1091,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Biaya Masuk ke Laba-Rugi per Unit & Keuangan', detail: 'Ongkos bengkel, pembelian sparepart, dan pendapatan kontrak sewa langsung membentuk laporan laba-rugi aktual tiap alat.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Riwayat Unit Bengkel',
+      barTitle: 'NUSA IT · Riwayat Unit Bengkel',
       barCode: 'EX-07',
       entityTitle: 'Excavator — Unit EX-07',
       entitySubtitle: 'Riwayat perbaikan & sparepart',
@@ -1106,7 +1106,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     connectedModules: CORE_CONNECTED_MODULES,
     faqs: [
       {
-        q: 'Apa saja yang dicatat di modul bengkel alat berat Nusa Core?',
+        q: 'Apa saja yang dicatat di modul bengkel alat berat Nusa IT Solutions?',
         a: 'Work order perbaikan, detail kerusakan, mekanik pelaksana, sparepart yang diganti, pembacaan hour-meter (HM/KM), biaya jasa luar, hingga jadwal preventive maintenance per nomor unit.',
       },
       {
@@ -1123,29 +1123,29 @@ export const LP_CATALOG: LpProductEntry[] = [
       },
       {
         q: 'Apakah sistem bisa menyesuaikan SOP dan form bengkel yang sudah berjalan?',
-        a: 'Bisa. Nusa Core membangun dan mengkustomisasi alur persetujuan, format surat jalan, hingga format berita acara sewa mengikuti proses bisnis perusahaan Anda.',
+        a: 'Bisa. Nusa IT Solutions membangun dan mengkustomisasi alur persetujuan, format surat jalan, hingga format berita acara sewa mengikuti proses bisnis perusahaan Anda.',
       },
     ],
     ctaHeading: 'Lihat Demo Modul Bengkel & Rental Alat Berat',
     ctaSummary:
-      'Sampaikan jumlah unit armada, alur bengkel, dan kebutuhan gudang sparepart perusahaan Anda. Lead Architect Nusa Core membantu memetakan arsitektur modul dan estimasi implementasi.',
+      'Sampaikan jumlah unit armada, alur bengkel, dan kebutuhan gudang sparepart perusahaan Anda. Lead Architect Nusa IT Solutions membantu memetakan arsitektur modul dan estimasi implementasi.',
   },
   {
     slug: 'transportasi-logistik',
     group: 'industri',
     kicker: 'Industri · Transportasi & Logistik',
-    title: 'ERP Transportasi, Trucking & Logistik (Fleet & Surat Jalan) - Nusa Core',
+    title: 'ERP Transportasi, Trucking & Logistik (Fleet & Surat Jalan) - Nusa IT Solutions',
     h1: 'ERP Transportasi & Logistik: Armada, Surat Jalan & Biaya Trip Rapi',
     heroSummary:
       'Kelola penugasan armada, uang jalan sopir, konsumsi BBM, status surat jalan balik (POD), pemeliharaan truk, hingga penagihan ongkos angkut otomatis.',
     description:
-      'Software ERP Transportasi & Logistik Nusa Core mengatur fleet management, rute, WMS, tracking surat jalan, uang jalan sopir, dan akuntansi.',
+      'Software ERP Transportasi & Logistik Nusa IT Solutions mengatur fleet management, rute, WMS, tracking surat jalan, uang jalan sopir, dan akuntansi.',
     image: '/images/modules/logistics-distribution.webp',
-    imageAlt: 'ERP Perusahaan Transportasi Trucking dan Logistik Nusa Core',
+    imageAlt: 'ERP Perusahaan Transportasi Trucking dan Logistik Nusa IT Solutions',
     ogTitle: 'ERP Transportasi, Trucking & Logistik',
     ogHook: 'Pantau jadwal armada, uang jalan sopir, BBM, surat jalan balik (POD), servis truk, dan billing.',
     ogBadge: 'Kontrol Trip & POD',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Perusahaan Transportasi & Logistik.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Perusahaan Transportasi & Logistik.',
     painHeading: 'Kenapa margin perusahaan trucking & ekspedisi sering tergerus di jalan',
     painPoints: [
       'Surat jalan fisik (POD) sering terlambat kembali dari sopir sehingga penagihan invoice ke pelanggan ikut tertunda berminggu-minggu.',
@@ -1186,7 +1186,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Laba-Rugi per Armada & Per Rute', detail: 'Direksi melihat truk mana yang paling produktif dan rute mana yang marginnya tipis.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Fleet & Logistics',
+      barTitle: 'NUSA IT · Fleet & Logistics',
       barCode: 'TRP-90',
       entityTitle: 'Trip Manifest · Surabaya - Jakarta',
       entitySubtitle: 'Kontrol Uang Jalan, POD & Biaya Unit',
@@ -1223,24 +1223,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan ERP Transportasi & Logistik Anda',
     ctaSummary:
-      'Sampaikan jumlah armada dan pola pengiriman perusahaan Anda. Tim Nusa Core siap menyiapkan demo alur dispatch hingga billing POD.',
+      'Sampaikan jumlah armada dan pola pengiriman perusahaan Anda. Tim Nusa IT Solutions siap menyiapkan demo alur dispatch hingga billing POD.',
   },
   {
     slug: 'rumah-sakit-healthcare',
     group: 'industri',
     kicker: 'Industri · Rumah Sakit & Klinik',
-    title: 'ERP Rumah Sakit, Jaringan Klinik & Farmasi Medis - Nusa Core',
+    title: 'ERP Rumah Sakit, Jaringan Klinik & Farmasi Medis - Nusa IT Solutions',
     h1: 'ERP Rumah Sakit & Klinik: Farmasi, Alkes, Billing & HR Terhubung',
     heroSummary:
       'Satukan pengadaan obat/alkes, kontrol stok multi-depo farmasi (FEFO), billing layanan medis, jadwal shift tenaga medis, hingga akuntansi rumah sakit.',
     description:
-      'Software ERP Rumah Sakit & Healthcare Nusa Core mencakup manajemen farmasi/alkes, procurement, HR medis, billing, SIMRS, dan akuntansi.',
+      'Software ERP Rumah Sakit & Healthcare Nusa IT Solutions mencakup manajemen farmasi/alkes, procurement, HR medis, billing, SIMRS, dan akuntansi.',
     image: '/images/industries/rumah-sakit-healthcare.webp',
-    imageAlt: 'ERP Rumah Sakit Jaringan Klinik dan Healthcare Nusa Core',
+    imageAlt: 'ERP Rumah Sakit Jaringan Klinik dan Healthcare Nusa IT Solutions',
     ogTitle: 'ERP Rumah Sakit & Healthcare',
     ogHook: 'Integrasikan stok obat & alkes (FEFO), pengadaan, billing pasien, HR medis, dan akuntansi RS.',
     ogBadge: 'Multi-Klinik & RS',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Rumah Sakit & Healthcare.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Rumah Sakit & Healthcare.',
     painHeading: 'Kenapa pengadaan obat dan keuangan klinik sering tidak sinkron',
     painPoints: [
       'Stok obat di gudang farmasi pusat dan apotek cabang sering selisih atau kedaluwarsa karena tidak terpantau terpadu.',
@@ -1281,7 +1281,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Jasa Medis & Laporan Keuangan Cabang', detail: 'Fee dokter, payroll shift, dan laba-rugi tiap cabang klinik tersaji otomatis.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Healthcare ERP',
+      barTitle: 'NUSA IT · Healthcare ERP',
       barCode: 'RS-MED',
       entityTitle: 'Manajemen Depo Farmasi & Klinik',
       entitySubtitle: 'Kontrol Obat FEFO · Billing · Jasa Medis',
@@ -1301,7 +1301,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       },
       {
         q: 'Apakah mendukung rekam medis atau bridging sistem existing?',
-        a: 'Ya. Nusa Core mendukung modul rekam medis maupun integrasi API ke perangkat/sistem yang sudah berjalan.',
+        a: 'Ya. Nusa IT Solutions mendukung modul rekam medis maupun integrasi API ke perangkat/sistem yang sudah berjalan.',
       },
       {
         q: 'Bagaimana perhitungan jasa medis dokter dan perawat?',
@@ -1318,24 +1318,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan ERP Rumah Sakit & Klinik Anda',
     ctaSummary:
-      'Sampaikan jumlah cabang klinik, depo farmasi, dan alur pelayanan Anda. Tim Nusa Core siap memaparkan solusi yang sesuai.',
+      'Sampaikan jumlah cabang klinik, depo farmasi, dan alur pelayanan Anda. Tim Nusa IT Solutions siap memaparkan solusi yang sesuai.',
   },
   {
     slug: 'perkebunan-agribisnis',
     group: 'industri',
     kicker: 'Industri · Perkebunan & Agribisnis',
-    title: 'ERP Perkebunan, Jembatan Timbang & Pabrik Pengolahan - Nusa Core',
+    title: 'ERP Perkebunan, Jembatan Timbang & Pabrik Pengolahan - Nusa IT Solutions',
     h1: 'ERP Perkebunan & Agribisnis: Panen, Timbangan & HPP Terkontrol',
     heroSummary:
       'Catat hasil panen per blok/afdeling, integrasi jembatan timbang pabrik pengolahan, kontrol stok pupuk/pestisida, upah BHL/borongan, hingga laporan keuangan kebun.',
     description:
-      'Software ERP Perkebunan & Agribisnis Nusa Core mencakup plantation management, weighbridge timbangan, pengolahan, stok pupuk, dan keuangan.',
+      'Software ERP Perkebunan & Agribisnis Nusa IT Solutions mencakup plantation management, weighbridge timbangan, pengolahan, stok pupuk, dan keuangan.',
     image: '/images/industries/perkebunan-agribisnis.webp',
-    imageAlt: 'ERP Perkebunan Kelapa Sawit dan Agribisnis Nusa Core jembatan timbang',
+    imageAlt: 'ERP Perkebunan Kelapa Sawit dan Agribisnis Nusa IT Solutions jembatan timbang',
     ogTitle: 'ERP Perkebunan & Agribisnis',
     ogHook: 'Kontrol hasil panen per blok, jembatan timbang (weighbridge), stok pupuk, upah panen & pengolahan.',
     ogBadge: 'Blok Kebun & Timbangan',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Perkebunan & Agribisnis.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Perkebunan & Agribisnis.',
     painHeading: 'Kenapa biaya pemeliharaan kebun dan rendemen sulit dipantau akurat',
     painPoints: [
       'Data tonase panen per blok kebun, surat pengantar buah (SPB), dan hasil jembatan timbang pabrik sering berbeda tanpa jejak jelas.',
@@ -1376,7 +1376,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Payroll Kebun & Laporan Biaya per Blok', detail: 'Upah pemanen dan biaya pemeliharaan per hektare langsung tersaji untuk direksi.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Plantation & Weighbridge',
+      barTitle: 'NUSA IT · Plantation & Weighbridge',
       barCode: 'AGR-WB',
       entityTitle: 'Afdeling II — Blok B-14',
       entitySubtitle: 'Tiket Timbangan & Realisasi Pemupukan',
@@ -1413,24 +1413,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan ERP Perkebunan & Agribisnis Anda',
     ctaSummary:
-      'Sampaikan luas lahan, jumlah afdeling/pabrik, dan alur timbangan Anda. Tim arsitek Nusa Core siap membantu merancang sistemnya.',
+      'Sampaikan luas lahan, jumlah afdeling/pabrik, dan alur timbangan Anda. Tim arsitek Nusa IT Solutions siap membantu merancang sistemnya.',
   },
   {
     slug: 'property-real-estate',
     group: 'industri',
     kicker: 'Industri · Property & Real Estate',
-    title: 'ERP Property, Developer Perumahan & Manajemen Gedung - Nusa Core',
+    title: 'ERP Property, Developer Perumahan & Manajemen Gedung - Nusa IT Solutions',
     h1: 'ERP Property & Real Estate: Unit, Budget Bangun & Billing IPL Rapi',
     heroSummary:
       'Kelola ketersediaan kavling/unit, pemesanan & cicilan KPR/in-house, kontrol RAB pembangunan proyek, hingga tagihan sewa & IPL tenant secara otomatis.',
     description:
-      'Software ERP Property & Real Estate Nusa Core mengintegrasikan penjualan unit, project cost control, tenant management, billing IPL & sewa, dan akuntansi.',
+      'Software ERP Property & Real Estate Nusa IT Solutions mengintegrasikan penjualan unit, project cost control, tenant management, billing IPL & sewa, dan akuntansi.',
     image: '/images/industries/property-real-estate.webp',
-    imageAlt: 'ERP Property Developer Perumahan dan Manajemen Gedung Nusa Core',
+    imageAlt: 'ERP Property Developer Perumahan dan Manajemen Gedung Nusa IT Solutions',
     ogTitle: 'ERP Property & Real Estate',
     ogHook: 'Kelola stok kavling/unit, angsuran DP/KPR, RAB pembangunan, tenant sewa & billing IPL otomatis.',
     ogBadge: 'Developer & Building',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Property & Real Estate.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Property & Real Estate.',
     painHeading: 'Kenapa administrasi developer & pengelola gedung sering kewalahan',
     painPoints: [
       'Status kavling (available, booking, akad, serah terima) dan jadwal cicilan DP in-house pembeli masih dilacak manual di spreadsheet.',
@@ -1471,7 +1471,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Laporan Keuangan & Arus Kas Proyek', detail: 'Direksi memantau realisasi kas masuk penjualan/sewa dan beban proyek per kawasan.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Property & Estate',
+      barTitle: 'NUSA IT · Property & Estate',
       barCode: 'PROP-ID',
       entityTitle: 'Klaster Harmoni & Menara Bisnis',
       entitySubtitle: 'Monitoring Unit, RAB & Billing IPL',
@@ -1508,24 +1508,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan ERP Property & Real Estate Anda',
     ctaSummary:
-      'Sampaikan proyek properti atau gedung yang sedang Anda kelola. Tim Nusa Core siap membantu memetakan sistem yang paling sesuai.',
+      'Sampaikan proyek properti atau gedung yang sedang Anda kelola. Tim Nusa IT Solutions siap membantu memetakan sistem yang paling sesuai.',
   },
   {
     slug: 'hospitality-pariwisata',
     group: 'industri',
     kicker: 'Industri · Hospitality & F&B',
-    title: 'ERP Hotel, Jaringan Restoran Multi-Outlet & Pariwisata - Nusa Core',
+    title: 'ERP Hotel, Jaringan Restoran Multi-Outlet & Pariwisata - Nusa IT Solutions',
     h1: 'ERP Hospitality & Resto: POS Outlet, Resep Bahan & Finance Menyatu',
     heroSummary:
       'Hubungkan kasir POS resto/hotel, reservasi kamar, kontrol resep (food cost) dapur pusat, stok bahan baku antar outlet, shift karyawan, hingga laporan laba rugi harian.',
     description:
-      'Software ERP Hospitality & Pariwisata Nusa Core menyatukan reservasi hotel, POS kasir resto, food cost bahan baku, HR shift, dan akuntansi multi-outlet.',
+      'Software ERP Hospitality & Pariwisata Nusa IT Solutions menyatukan reservasi hotel, POS kasir resto, food cost bahan baku, HR shift, dan akuntansi multi-outlet.',
     image: '/images/industries/hospitality-pariwisata.webp',
-    imageAlt: 'ERP Hospitality Hotel Jaringan Restoran dan Pariwisata Nusa Core',
+    imageAlt: 'ERP Hospitality Hotel Jaringan Restoran dan Pariwisata Nusa IT Solutions',
     ogTitle: 'ERP Hotel & Jaringan Restoran',
     ogHook: 'Satukan reservasi kamar, POS resto, kontrol food cost & resep dapur, shift karyawan, dan keuangan.',
     ogBadge: 'Multi-Outlet Control',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Hospitality & Pariwisata.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Hospitality & Pariwisata.',
     painHeading: 'Kenapa omzet outlet ramai tapi food cost dapur terus membengkak',
     painPoints: [
       'Pemakaian bahan baku dapur dan bar tidak terpotong otomatis dari resep menu saat terjual di POS, sehingga kebocoran stok sulit dideteksi.',
@@ -1566,7 +1566,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Jurnal Harian & Laba-Rugi per Cabang', detail: 'Omzet, PB1/pajak daerah, service charge, dan biaya bahan masuk ke laporan keuangan.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Hospitality & F&B',
+      barTitle: 'NUSA IT · Hospitality & F&B',
       barCode: 'HSP-POS',
       entityTitle: 'Monitoring 6 Outlet Resto & Hotel',
       entitySubtitle: 'POS Live · Kontrol Food Cost · Shift Staf',
@@ -1603,24 +1603,24 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan ERP Hotel & Restoran Anda',
     ctaSummary:
-      'Sampaikan jumlah outlet, konsep dapur pusat, atau kamar hotel Anda. Tim Nusa Core siap menyiapkan demo khusus.',
+      'Sampaikan jumlah outlet, konsep dapur pusat, atau kamar hotel Anda. Tim Nusa IT Solutions siap menyiapkan demo khusus.',
   },
   {
     slug: 'pertambangan-energi',
     group: 'industri',
     kicker: 'Industri · Pertambangan & Energi',
-    title: 'ERP Pertambangan, Kontraktor Tambang & Energi - Nusa Core',
+    title: 'ERP Pertambangan, Kontraktor Tambang & Energi - Nusa IT Solutions',
     h1: 'ERP Pertambangan & Energi: Armada, Sparepart Site & Produksi Rapi',
     heroSummary:
       'Kelola perawatan armada tambang (DT, excavator, dozer), pengadaan & gudang sparepart di site, konsumsi solar/BBM, produksi hauling/barging, hingga keuangan.',
     description:
-      'Software ERP Pertambangan & Energi Nusa Core mencakup asset management, heavy equipment maintenance, sparepart site, BBM, project, dan pelaporan produksi.',
+      'Software ERP Pertambangan & Energi Nusa IT Solutions mencakup asset management, heavy equipment maintenance, sparepart site, BBM, project, dan pelaporan produksi.',
     image: '/images/industries/pertambangan-energi.webp',
-    imageAlt: 'ERP Pertambangan Kontraktor Tambang dan Energi Nusa Core',
+    imageAlt: 'ERP Pertambangan Kontraktor Tambang dan Energi Nusa IT Solutions',
     ogTitle: 'ERP Pertambangan & Energi',
     ogHook: 'Maintenance alat berat site, kontrol sparepart & solar/BBM, ritase hauling, dan pelaporan produksi.',
     ogBadge: 'Kontrol Site & Fleet',
-    waMessage: 'Halo Lead Architect Nusa Core, kami ingin konsultasi & demo ERP Pertambangan & Energi.',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Pertambangan & Energi.',
     painHeading: 'Kenapa biaya operasional di site tambang sering membengkak sulit dilacak',
     painPoints: [
       'Konsumsi solar/BBM dan pengeluaran sparepart ban/filter di site terpencil rawan selisih tanpa kontrol Work Order dan pencatatan HM.',
@@ -1661,7 +1661,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       { code: '04', title: 'Evaluasi Biaya per Ton & Laba Site', detail: 'Direksi memantau rasio biaya BBM, sparepart, dan hasil produksi tiap site.' },
     ],
     mockup: {
-      barTitle: 'NUSA CORE · Mining & Energy Ops',
+      barTitle: 'NUSA IT · Mining & Energy Ops',
       barCode: 'MNG-SITE',
       entityTitle: 'Site Kalimantan · Pit Utara',
       entitySubtitle: 'Fleet Availability · BBM Ratio · Produksi',
@@ -1698,7 +1698,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     ],
     ctaHeading: 'Konsultasikan ERP Pertambangan & Energi Anda',
     ctaSummary:
-      'Sampaikan jumlah armada, lokasi site, dan alur pelaporan produksi Anda. Lead Architect Nusa Core siap memetakan arsitekturnya.',
+      'Sampaikan jumlah armada, lokasi site, dan alur pelaporan produksi Anda. Lead Architect Nusa IT Solutions siap memetakan arsitekturnya.',
   },
 ];
 

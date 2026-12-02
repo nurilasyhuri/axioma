@@ -21,9 +21,9 @@ export interface SiteConfig {
 }
 
 export const SITE_CONFIG: SiteConfig = {
-  brandName: 'NUSA CORE GLOBAL SOLUTIONS',
-  brandShort: 'NUSA CORE',
-  legalEntity: 'PT NUSA CORE GLOBAL SOLUTIONS',
+  brandName: 'NUSA IT SOLUTIONS',
+  brandShort: 'NUSA IT',
+  legalEntity: 'PT NUSA IT SOLUTIONS',
   tagline: 'Your Strategic Partner in Enterprise Digital Transformation.',
   headline: 'Sistem ERP Kustom untuk Segala Sektor Bisnis',
   subHeadline: 'Sistem ERP kustom terintegrasi untuk distribusi, manufaktur, ritel, kontraktor, dan akuntansi. 100% data milik perusahaan tanpa biaya lisensi bulanan per user.',

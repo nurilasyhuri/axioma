@@ -73,7 +73,7 @@ export async function renderNusaCoreOgPng(input: NusaCoreOgInput): Promise<Buffe
                       letterSpacing: '0.1em',
                       color: '#F8FAFC',
                     },
-                    children: 'NUSA CORE GLOBAL SOLUTIONS',
+                    children: 'NUSA IT SOLUTIONS',
                   },
                 },
                 {

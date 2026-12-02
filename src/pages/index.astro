@@ -209,9 +209,14 @@ import Icon from '@/components/Icon.astro';
             </div>
 
             <!-- Bottom Result Bar -->
-            <div class="px-5 py-3.5 bg-[#081224]/90 border-t border-[#CBD5E1]/15 flex items-center justify-between text-xs font-mono">
-              <span class="text-[#CBD5E1]">Target Output:</span>
+            <div class="px-5 py-3.5 bg-[#081224]/90 border-t border-[#CBD5E1]/15 flex items-center justify-between gap-2 text-xs font-mono">
               <span class="text-[#34D399] font-bold">{mod.highlightStats}</span>
+              <a
+                href={`/lp/${mod.slug}/`}
+                class="text-[#60A5FA] hover:text-[#93C5FD] font-semibold hover:underline underline-offset-4"
+              >
+                Detail Modul →
+              </a>
             </div>
           </div>
         ))}
@@ -269,16 +274,14 @@ import Icon from '@/components/Icon.astro';
                   <p class="text-xs sm:text-sm text-[#E2E8F0] leading-relaxed font-medium">{ind.systemOffered}</p>
                 </div>
 
-                {ind.slug === 'rental-alat-berat-mesin' && (
-                  <div class="pt-2">
-                    <a
-                      href="/lp/erp-bengkel-persewaan-alat-berat/"
-                      class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#60A5FA] hover:text-[#93C5FD] hover:underline underline-offset-4"
-                    >
-                      <span>Lihat Landing Page Modul Bengkel &amp; Alat Berat →</span>
-                    </a>
-                  </div>
-                )}
+                <div class="pt-2">
+                  <a
+                    href={`/lp/${ind.slug === 'rental-alat-berat-mesin' ? 'erp-bengkel-persewaan-alat-berat' : ind.slug}/`}
+                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#60A5FA] hover:text-[#93C5FD] hover:underline underline-offset-4"
+                  >
+                    <span>Lihat Landing Page {ind.badge} →</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>

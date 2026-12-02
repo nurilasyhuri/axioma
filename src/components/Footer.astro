@@ -62,7 +62,7 @@ const currentYear = new Date().getFullYear();
         <ul class="space-y-2 text-sm">
           {ERP_MODULES.slice(0, 5).map((mod) => (
             <li>
-              <a href="#modul" class="text-[#CBD5E1] hover:text-[#60A5FA] transition-colors">
+              <a href={`/lp/${mod.slug}/`} class="text-[#CBD5E1] hover:text-[#60A5FA] transition-colors">
                 {mod.title.split('(')[0].trim()}
               </a>
             </li>
@@ -79,7 +79,7 @@ const currentYear = new Date().getFullYear();
           {INDUSTRY_VERTICALS.map((ind) => (
             <li>
               <a
-                href={ind.slug === 'rental-alat-berat-mesin' ? '/lp/erp-bengkel-persewaan-alat-berat/' : '#industri'}
+                href={`/lp/${ind.slug === 'rental-alat-berat-mesin' ? 'erp-bengkel-persewaan-alat-berat' : ind.slug}/`}
                 class="text-[#CBD5E1] hover:text-[#60A5FA] transition-colors"
               >
                 {ind.title}

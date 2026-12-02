@@ -1,0 +1,21 @@
+---
+import LpPageView from '@/components/LpPageView.astro';
+import { LP_CATALOG, type LpProductEntry } from '@/data/lp-catalog';
+
+export function getStaticPaths() {
+  return LP_CATALOG.filter((entry) => entry.slug !== 'erp-bengkel-persewaan-alat-berat').map(
+    (entry) => ({
+      params: { slug: entry.slug },
+      props: { entry },
+    })
+  );
+}
+
+export interface Props {
+  entry: LpProductEntry;
+}
+
+const { entry } = Astro.props;
+---
+
+<LpPageView entry={entry} />

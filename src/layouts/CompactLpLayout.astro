@@ -1,0 +1,206 @@
+---
+import '@fontsource/plus-jakarta-sans/400.css';
+import '@fontsource/plus-jakarta-sans/500.css';
+import '@fontsource/plus-jakarta-sans/600.css';
+import '@fontsource/plus-jakarta-sans/700.css';
+import '@fontsource/poppins/600.css';
+import '@fontsource/poppins/700.css';
+import '@fontsource/jetbrains-mono/500.css';
+import { SITE_CONFIG } from '@/data/site.config';
+
+export interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  ogImage: string;
+  ogImageAlt: string;
+  jsonLd?: Record<string, unknown>;
+}
+
+const { title, description, canonical, ogImage, ogImageAlt, jsonLd } = Astro.props;
+const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
+const absoluteOgImage = /^https?:\/\//i.test(ogImage)
+  ? ogImage
+  : `${siteOrigin}/${ogImage.replace(/^\/+/, '')}`;
+const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : '';
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={SITE_CONFIG.brandShort} />
+    <meta name="publisher" content={SITE_CONFIG.legalEntity} />
+    <meta name="robots" content="max-image-preview:large" />
+    <meta name="theme-color" content="#071120" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={absoluteOgImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta property="og:site_name" content={SITE_CONFIG.brandName} />
+    <meta property="og:locale" content="id_ID" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={absoluteOgImage} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
+
+    {safeJsonLd && <script is:inline type="application/ld+json" set:html={safeJsonLd} />}
+  </head>
+  <body>
+    <div class="nc-shell">
+      <slot />
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  @tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+
+  :root {
+    --nc-outer: #030914;
+    --nc-navy-deep: #020617;
+    --nc-navy: #071120;
+    --nc-navy-card: #0b172b;
+    --nc-navy-border: #1b3154;
+    --nc-sky: #93c5fd;
+    --nc-amber: #fbbf24;
+    --nc-blue: #1d4ed8;
+    --nc-surface: #ffffff;
+    --nc-surface-alt: #f1f5f9;
+    --nc-ink: #0f172a;
+    --nc-ink-muted: #475569;
+    --nc-border: #dbe3ee;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--nc-outer);
+    color: var(--nc-ink);
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--nc-outer);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  .nc-shell {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100dvh;
+    margin-inline: auto;
+    background-color: var(--nc-surface);
+    color: var(--nc-ink);
+  }
+
+  .nc-card {
+    background-color: var(--nc-surface);
+    border: 1px solid var(--nc-border);
+    border-radius: 10px;
+  }
+
+  .nc-btn-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #071120;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: opacity 150ms ease;
+  }
+
+  .nc-btn-light:hover {
+    opacity: 0.92;
+  }
+
+  .nc-btn-outline-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.625rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #334e75;
+    background-color: #0b172b;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: border-color 150ms ease;
+  }
+
+  .nc-btn-outline-dark:hover {
+    border-color: #93c5fd;
+  }
+
+  details.nc-faq > summary {
+    list-style: none;
+    cursor: pointer;
+  }
+
+  details.nc-faq > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  details.nc-faq[open] .faq-chevron {
+    transform: rotate(180deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    .nc-btn-light,
+    .nc-btn-outline-dark,
+    .faq-chevron {
+      transition: none;
+    }
+  }
+</style>

@@ -1,0 +1,52 @@
+---
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+export interface Props {
+  name: string;
+  variant?: 'outline' | 'filled';
+  size?: number;
+  stroke?: number;
+  class?: string;
+  label?: string;
+}
+
+const {
+  name,
+  variant = 'outline',
+  size = 20,
+  stroke = 1.75,
+  class: className = '',
+  label,
+} = Astro.props;
+
+const svgPath = resolve(
+  process.cwd(),
+  'node_modules/@tabler/icons/icons',
+  variant,
+  `${name}.svg`
+);
+
+const rawSvg = readFileSync(svgPath, 'utf8');
+const innerMatch = rawSvg.match(/<svg[^>]*>([\s\S]*?)<\/svg>/i);
+const innerMarkup = innerMatch ? innerMatch[1].trim() : '';
+const isFilled = variant === 'filled';
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width={size}
+  height={size}
+  viewBox="0 0 24 24"
+  fill={isFilled ? 'currentColor' : 'none'}
+  stroke={isFilled ? 'none' : 'currentColor'}
+  stroke-width={isFilled ? undefined : stroke}
+  stroke-linecap={isFilled ? undefined : 'round'}
+  stroke-linejoin={isFilled ? undefined : 'round'}
+  class={className}
+  aria-hidden={label ? undefined : 'true'}
+  aria-label={label}
+  role={label ? 'img' : undefined}
+  focusable="false"
+  set:html={innerMarkup}
+/>

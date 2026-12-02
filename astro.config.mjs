@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://enterprise-erp.id',
+  site: process.env.SITE_URL || 'https://axioma-sistem.vercel.app',
   trailingSlash: 'always',
   integrations: [
     tailwind({

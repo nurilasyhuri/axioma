@@ -1,0 +1,484 @@
+---
+import CompactLpLayout from '@/layouts/CompactLpLayout.astro';
+import TablerIcon from '@/components/TablerIcon.astro';
+import { SITE_CONFIG } from '@/data/site.config';
+
+const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
+const canonical = `${siteOrigin}/lp/erp-bengkel-persewaan-alat-berat/`;
+const title = 'ERP Bengkel dan Persewaan Alat Berat Terintegrasi - Nusa Core';
+const description =
+  'Software ERP bengkel dan persewaan alat berat Nusa Core mencatat riwayat servis per unit, sparepart gudang, kontrak sewa, BBM, hingga akuntansi.';
+const ogImage = '/og/erp-bengkel-persewaan-alat-berat.png';
+const ogImageAlt =
+  'ERP Bengkel dan Persewaan Alat Berat Nusa Core pengelolaan armada excavator dan servis unit';
+
+const waHref = `https://wa.me/${SITE_CONFIG.contact.whatsapp}?text=${encodeURIComponent(
+  'Halo Lead Architect Nusa Core Global Solutions, kami ingin konsultasi & demo Modul ERP Bengkel dan Persewaan Alat Berat.'
+)}`;
+
+const unitLogs = [
+  {
+    job: 'Perbaikan sistem hidrolik',
+    parts: 'Seal kit boom, Oli hidrolik 20L',
+    status: 'Selesai · HM 4.820',
+  },
+  {
+    job: 'Servis berkala 500 HM',
+    parts: 'Filter oli, Filter solar, Filter udara',
+    status: 'Selesai · HM 4.500',
+  },
+  {
+    job: 'Perbaikan undercarriage',
+    parts: 'Track shoe, Baut & mur roller',
+    status: 'Selesai · HM 4.180',
+  },
+];
+
+const painPoints = [
+  'Riwayat servis dan penggantian sparepart tersebar di buku mekanik atau chat grup, sehingga pemilik tidak tahu unit mana yang biaya perbaikannya paling boros.',
+  'Sparepart keluar dari gudang bengkel tanpa Work Order resmi — stok kritis habis mendadak saat alat rusak di lokasi proyek.',
+  'Kontrak sewa, jam kerja (HM/KM), konsumsi BBM, dan ongkos bengkel dicatat terpisah sehingga margin laba per alat baru ketahuan terlambat.',
+];
+
+const coreFeatures = [
+  {
+    icon: 'tool',
+    title: 'Riwayat Perbaikan per Nomor Unit',
+    desc: 'Setiap work order perbaikan excavator, bulldozer, crane, forklift, dan genset tersimpan rapi per nomor lambung alat.',
+  },
+  {
+    icon: 'package',
+    title: 'Pengeluaran Sparepart Terhubung Gudang',
+    desc: 'Sparepart yang diganti pada tiap servis otomatis memotong stok gudang barcode dan tercatat pada kartu biaya unit.',
+  },
+  {
+    icon: 'file-invoice',
+    title: 'Kontrak Sewa, HM/KM & Billing Otomatis',
+    desc: 'Pantau jadwal armada di proyek, realisasi hour-meter, pemakaian BBM, hingga penerbitan invoice sewa berkala.',
+  },
+  {
+    icon: 'database',
+    title: 'ERP Kustom & Server Milik Perusahaan',
+    desc: 'Terhubung penuh ke pembelian sparepart, akuntansi PSAK, e-Faktur/Coretax, dan multi-cabang tanpa biaya bulanan per user.',
+  },
+];
+
+const workflowSteps = [
+  {
+    code: '01',
+    title: 'Unit Masuk Bengkel & Buka Work Order',
+    detail:
+      'Mekanik atau admin bengkel mencatat keluhan kerusakan, jam kerja (HM), dan penanggung jawab perbaikan pada unit.',
+  },
+  {
+    code: '02',
+    title: 'Pengambilan Sparepart Otomatis Potong Stok',
+    detail:
+      'Setiap seal kit, filter, oli, atau part undercarriage yang diambil langsung mengurangi saldo gudang dan tercatat ke nomor unit.',
+  },
+  {
+    code: '03',
+    title: 'Riwayat Unit & Jadwal Servis Tersimpan',
+    detail:
+      'Seluruh rekam jejak perbaikan, penggantian komponen, dan pengingat servis berkala bisa dibuka kapan saja.',
+  },
+  {
+    code: '04',
+    title: 'Biaya Masuk ke Laba-Rugi per Unit & Keuangan',
+    detail:
+      'Ongkos bengkel, pembelian sparepart, dan pendapatan kontrak sewa langsung membentuk laporan laba-rugi aktual tiap alat.',
+  },
+];
+
+const connectedModules = [
+  { icon: 'tool', name: 'Bengkel & Maintenance', desc: 'Work order, riwayat unit & jadwal servis HM.' },
+  { icon: 'truck', name: 'Kontrak Sewa & Armada', desc: 'Scheduling unit, mobilisasi & kontrak proyek.' },
+  { icon: 'building-warehouse', name: 'Gudang Sparepart (WMS)', desc: 'Multi-gudang, barcode & stok minimum part.' },
+  { icon: 'shopping-cart', name: 'Pembelian & Supplier', desc: 'PR ke PO sparepart terhubung hutang vendor.' },
+  { icon: 'gas-station', name: 'BBM & Hour-Meter', desc: 'Kontrol konsumsi solar & jam operasional alat.' },
+  { icon: 'calculator', name: 'Akuntansi & Coretax', desc: 'Jurnal otomatis, P&L per unit & ekspor pajak.' },
+  { icon: 'users', name: 'HR & Operator Lapangan', desc: 'Absensi, uang makan, lembur & PPh 21 TER.' },
+  { icon: 'building-community', name: 'Multi Cabang & Entitas', desc: 'Laporan per proyek, pool cabang & konsolidasi.' },
+  { icon: 'chart-bar', name: 'Dashboard Direksi', desc: 'Utilisasi armada, biaya servis & arus kas live.' },
+];
+
+const whyNusaCore = [
+  '100% data dan source code terpasang di server perusahaan Anda — tanpa biaya langganan bulanan per user.',
+  'Implementasi dimulai dari pemetaan proses aktual bengkel, gudang sparepart, dan kontrak sewa di lapangan.',
+  'Semua transaksi bengkel, pembelian, stok, dan billing langsung terjurnal otomatis ke laporan keuangan.',
+  'Didukung langsung tim teknis Nusa Core berbasis Surabaya & Jakarta.',
+];
+
+const faqs = [
+  {
+    q: 'Apa saja yang dicatat di modul bengkel alat berat Nusa Core?',
+    a: 'Work order perbaikan, detail kerusakan, mekanik pelaksana, sparepart yang diganti, pembacaan hour-meter (HM/KM), biaya jasa luar, hingga jadwal preventive maintenance per nomor unit.',
+  },
+  {
+    q: 'Apakah modul bengkel langsung terhubung ke gudang sparepart dan keuangan?',
+    a: 'Ya. Saat sparepart dikeluarkan untuk perbaikan satu unit, stok gudang otomatis berkurang dan nilainya langsung tercatat sebagai beban perbaikan unit tersebut di akuntansi.',
+  },
+  {
+    q: 'Jenis alat berat apa saja yang bisa dikelola?',
+    a: 'Excavator, bulldozer, crane, wheel loader, forklift, dump truck, genset, hingga mesin industri dan armada proyek lainnya.',
+  },
+  {
+    q: 'Apakah mendukung banyak pool bengkel, lokasi proyek, atau cabang?',
+    a: 'Ya. Sistem mendukung pengelolaan multi-gudang, mutasi alat antar proyek, serta laporan biaya dan pendapatan per cabang atau per PT.',
+  },
+  {
+    q: 'Apakah sistem bisa menyesuaikan SOP dan form bengkel yang sudah berjalan?',
+    a: 'Bisa. Nusa Core membangun dan mengkustomisasi alur persetujuan, format surat jalan, hingga format berita acara sewa mengikuti proses bisnis perusahaan Anda.',
+  },
+  {
+    q: 'Bagaimana skema biaya dan estimasi waktu implementasinya?',
+    a: 'Skema investasi berbasis ruang lingkup modul tanpa biaya bulanan per user. Estimasi durasi implementasi dipetakan setelah sesi konsultasi awal bersama Lead Architect.',
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${siteOrigin}/#organization`,
+      name: SITE_CONFIG.brandName,
+      legalName: SITE_CONFIG.legalEntity,
+      url: siteOrigin,
+      email: SITE_CONFIG.contact.email,
+      telephone: `+${SITE_CONFIG.contact.whatsapp}`,
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Surabaya',
+        addressRegion: 'Jawa Timur',
+        addressCountry: 'ID',
+      },
+    },
+    {
+      '@type': 'SoftwareApplication',
+      '@id': `${canonical}#software`,
+      name: 'Nusa Core ERP Bengkel & Persewaan Alat Berat',
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Linux, Windows Server, Private Cloud',
+      description,
+      url: canonical,
+      image: `${siteOrigin}${ogImage}`,
+      provider: { '@id': `${siteOrigin}/#organization` },
+    },
+  ],
+};
+---
+
+<CompactLpLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+  ogImage={ogImage}
+  ogImageAlt={ogImageAlt}
+  jsonLd={jsonLd}
+>
+  <!-- Top Brand Strip -->
+  <header
+    class="flex items-center justify-between px-5 py-3.5"
+    style="background-color: #020617; color: #FFFFFF; border-bottom: 1px solid #162C4E;"
+  >
+    <span class="font-heading text-sm font-bold tracking-[0.12em] uppercase">
+      {SITE_CONFIG.brandShort}
+    </span>
+    <span class="text-xs font-semibold" style="color: #93C5FD;">
+      ERP Bengkel &amp; Alat Berat
+    </span>
+  </header>
+
+  <main>
+    <!-- Hero Band (Deep Midnight Navy) -->
+    <section class="px-5 pt-6 pb-8" style="background-color: #071120; color: #FFFFFF;">
+      <h1 class="font-heading text-[1.68rem] font-bold leading-[1.18] tracking-[-0.02em]">
+        ERP Bengkel &amp; Persewaan Alat Berat: Unit &amp; Sparepart Tercatat
+      </h1>
+
+      <p class="mt-3 text-base leading-relaxed" style="color: #CBD5E1;">
+        Catat setiap perbaikan, sparepart keluar, jadwal servis HM, dan kontrak sewa armada dalam
+        satu ERP kustom yang terhubung langsung ke gudang dan akuntansi.
+      </p>
+
+      <div class="mt-4 flex flex-wrap items-center gap-3">
+        <a href="#fitur-bengkel" class="nc-btn-light">
+          <span>Lihat Fitur &amp; Alur</span>
+          <TablerIcon name="arrow-down" size={18} />
+        </a>
+        <a href="#konsultasi" class="nc-btn-outline-dark">
+          <span>Jadwalkan Demo</span>
+        </a>
+      </div>
+
+      <!-- Concrete Workshop UI Preview Card (Reference-inspired, transparently labelled) -->
+      <div
+        class="mt-6 overflow-hidden rounded-[10px]"
+        style="background-color: #FFFFFF; color: #0F172A; border: 1px solid #1E3A5F;"
+      >
+        <div
+          class="flex items-center justify-between px-4 py-2.5 text-xs font-semibold"
+          style="background-color: #0B172B; color: #FFFFFF;"
+        >
+          <span>NUSA CORE · Riwayat Unit Bengkel</span>
+          <span style="color: #FBBF24;">EX-07</span>
+        </div>
+
+        <div class="p-4">
+          <div
+            class="flex items-center justify-between gap-2 pb-3"
+            style="border-bottom: 1px solid #E2E8F0;"
+          >
+            <div>
+              <p class="font-heading text-base font-bold leading-tight">Excavator — Unit EX-07</p>
+              <p class="mt-0.5 text-xs" style="color: #475569;">Riwayat perbaikan &amp; sparepart</p>
+            </div>
+            <span
+              class="rounded px-2 py-1 font-mono text-xs font-semibold"
+              style="background-color: #EFF6FF; color: #1D4ED8;"
+            >
+              HM 4.820
+            </span>
+          </div>
+
+          <ul class="mt-2 divide-y" style="border-color: #E2E8F0;">
+            {
+              unitLogs.map((log) => (
+                <li class="py-2.5" style="border-color: #E2E8F0;">
+                  <div class="flex items-baseline justify-between gap-2">
+                    <span class="text-sm font-semibold leading-snug">{log.job}</span>
+                    <span class="shrink-0 font-mono text-xs" style="color: #1D4ED8;">
+                      {log.status}
+                    </span>
+                  </div>
+                  <p class="mt-0.5 text-xs leading-relaxed" style="color: #475569;">
+                    Sparepart diganti: {log.parts}
+                  </p>
+                </li>
+              ))
+            }
+          </ul>
+
+          <p class="mt-2 text-xs" style="color: #475569;">
+            Ilustrasi tampilan modul bengkel. Kode unit dan data di atas adalah contoh.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pain Points / Reality Check -->
+    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F172A;">
+      <figure class="mb-6 overflow-hidden rounded-[10px]" style="border: 1px solid #DBE3EE;">
+        <img
+          src="/images/industries/rental-alat-berat.webp"
+          alt={ogImageAlt}
+          width="960"
+          height="540"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+          class="aspect-[16/9] w-full object-cover"
+        />
+      </figure>
+
+      <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
+        Kenapa biaya perawatan armada sering bocor tanpa disadari pemilik
+      </h2>
+
+      <ul class="mt-4 space-y-3.5">
+        {
+          painPoints.map((point) => (
+            <li class="flex items-start gap-3">
+              <span class="mt-1 shrink-0" style="color: #1D4ED8;">
+                <TablerIcon name="alert-triangle" size={18} />
+              </span>
+              <span class="text-base leading-relaxed">{point}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <!-- 4 Core Workshop & Rental Features -->
+    <section
+      id="fitur-bengkel"
+      class="px-5 py-8"
+      style="background-color: #F1F5F9; color: #0F172A;"
+    >
+      <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
+        Fitur Modul Bengkel &amp; Persewaan Alat Berat
+      </h2>
+      <p class="mt-2 text-base leading-relaxed" style="color: #475569;">
+        Dirancang untuk perusahaan rental excavator, bulldozer, crane, forklift, genset, dan armada
+        proyek yang menuntut pencatatan per unit secara presisi.
+      </p>
+
+      <div class="mt-5 space-y-3">
+        {
+          coreFeatures.map((feat) => (
+            <article class="nc-card p-4">
+              <div class="flex items-start gap-3">
+                <span class="mt-0.5 shrink-0" style="color: #1D4ED8;">
+                  <TablerIcon name={feat.icon} size={20} />
+                </span>
+                <div>
+                  <h3 class="font-heading text-base font-bold leading-snug">{feat.title}</h3>
+                  <p class="mt-1.5 text-base leading-relaxed" style="color: #475569;">
+                    {feat.desc}
+                  </p>
+                </div>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- 4-Step Workflow -->
+    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F172A;">
+      <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
+        Dari Unit Masuk Bengkel sampai Laba-Rugi per Alat
+      </h2>
+      <p class="mt-2 text-base leading-relaxed" style="color: #475569;">
+        Alur operasional bengkel langsung terhubung ke saldo gudang sparepart dan buku besar
+        keuangan.
+      </p>
+
+      <ol class="mt-5 space-y-3">
+        {
+          workflowSteps.map((step) => (
+            <li class="nc-card p-4">
+              <div class="flex items-baseline gap-2.5">
+                <span class="font-mono text-xs font-bold" style="color: #1D4ED8;">
+                  {step.code}
+                </span>
+                <h3 class="font-heading text-base font-bold leading-snug">{step.title}</h3>
+              </div>
+              <p class="mt-1.5 text-base leading-relaxed" style="color: #475569;">
+                {step.detail}
+              </p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <!-- Connected ERP Modules -->
+    <section class="px-5 py-8" style="background-color: #F1F5F9; color: #0F172A;">
+      <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
+        Satu ERP Kustom, Semua Modul Terhubung
+      </h2>
+      <p class="mt-2 text-base leading-relaxed" style="color: #475569;">
+        Aktifkan modul sesuai prioritas operasional perusahaan Anda — seluruh data mengalir dalam
+        satu database terpusat.
+      </p>
+
+      <ul class="mt-5 grid grid-cols-1 gap-2.5">
+        {
+          connectedModules.map((mod) => (
+            <li class="nc-card flex items-start gap-3 p-3.5">
+              <span class="mt-0.5 shrink-0" style="color: #1D4ED8;">
+                <TablerIcon name={mod.icon} size={19} />
+              </span>
+              <div>
+                <h3 class="font-heading text-sm font-bold leading-snug">{mod.name}</h3>
+                <p class="mt-0.5 text-sm leading-relaxed" style="color: #475569;">
+                  {mod.desc}
+                </p>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <!-- Why Nusa Core -->
+    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F172A;">
+      <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
+        Kenapa Perusahaan Memilih {SITE_CONFIG.brandShort}
+      </h2>
+
+      <ul class="mt-4 space-y-3">
+        {
+          whyNusaCore.map((item) => (
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 shrink-0" style="color: #1D4ED8;">
+                <TablerIcon name="check" size={18} />
+              </span>
+              <span class="text-base leading-relaxed">{item}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <!-- FAQ -->
+    <section class="px-5 py-8" style="background-color: #F1F5F9; color: #0F172A;">
+      <h2 class="font-heading text-[1.3rem] font-bold leading-[1.25] tracking-[-0.015em]">
+        Pertanyaan yang Sering Ditanyakan
+      </h2>
+
+      <div class="mt-4 space-y-2.5">
+        {
+          faqs.map((faq) => (
+            <details class="nc-faq nc-card px-4 py-3.5">
+              <summary class="flex items-center justify-between gap-3 text-base font-semibold leading-snug">
+                <span>{faq.q}</span>
+                <span class="faq-chevron shrink-0 transition-transform" style="color: #475569;">
+                  <TablerIcon name="chevron-down" size={18} />
+                </span>
+              </summary>
+              <p class="mt-2.5 text-base leading-relaxed" style="color: #475569;">
+                {faq.a}
+              </p>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- Closing Offer & Single Primary WhatsApp CTA -->
+    <section id="konsultasi" class="px-5 py-9" style="background-color: #071120; color: #FFFFFF;">
+      <h2 class="font-heading text-[1.4rem] font-bold leading-[1.24] tracking-[-0.015em]">
+        Lihat Demo Modul Bengkel &amp; Rental Alat Berat
+      </h2>
+
+      <p class="mt-3 text-base leading-relaxed" style="color: #CBD5E1;">
+        Sampaikan jumlah unit armada, alur bengkel, dan kebutuhan gudang sparepart perusahaan Anda.
+        Lead Architect Nusa Core membantu memetakan arsitektur modul dan estimasi implementasi.
+      </p>
+
+      <a
+        href={waHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nc-btn-light mt-5 w-full"
+      >
+        <TablerIcon name="brand-whatsapp" size={20} />
+        <span>Konsultasi &amp; Jadwalkan Demo via WhatsApp</span>
+      </a>
+
+      <p class="mt-3 text-center text-sm leading-relaxed" style="color: #94A3B8;">
+        {SITE_CONFIG.contact.operationalHours} · 100% Data &amp; Server Milik Anda.
+      </p>
+    </section>
+  </main>
+
+  <footer
+    class="px-5 py-7 text-sm leading-relaxed"
+    style="background-color: #020617; color: #94A3B8; border-top: 1px solid #162C4E;"
+  >
+    <span class="block font-semibold text-white">{SITE_CONFIG.legalEntity}</span>
+    <span class="mt-1 block">{SITE_CONFIG.tagline}</span>
+    <span class="mt-2 block">{SITE_CONFIG.contact.location}</span>
+    <span class="mt-1 block">
+      Telp/WA: {SITE_CONFIG.contact.whatsappFormatted} · Email: {SITE_CONFIG.contact.email}
+    </span>
+    <div class="mt-4">
+      <a href="/" class="text-white underline underline-offset-4">
+        Lihat Website Utama {SITE_CONFIG.brandShort}
+      </a>
+    </div>
+  </footer>
+</CompactLpLayout>

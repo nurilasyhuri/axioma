@@ -35,7 +35,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     <meta name="author" content={SITE_CONFIG.brandShort} />
     <meta name="publisher" content={SITE_CONFIG.legalEntity} />
     <meta name="robots" content="max-image-preview:large" />
-    <meta name="theme-color" content="#EEF5FF" />
+    <meta name="theme-color" content="#F4F7F6" />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
@@ -71,17 +71,17 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   @tailwind utilities;
 
   :root {
-    --nc-outer: #e8eff8;
-    --nc-hero: #eef5ff;
-    --nc-surface: #ffffff;
-    --nc-surface-alt: #f4f8fd;
-    --nc-ink: #0f2952;
-    --nc-ink-muted: #3e5470;
-    --nc-blue: #1d4ed8;
-    --nc-cobalt: #1e40af;
-    --nc-emerald: #047857;
-    --nc-emerald-soft: #ecfdf5;
-    --nc-border: #dce6f2;
+    --nc-outer: #ecefed;
+    --nc-hero: #f4f7f6;
+    --nc-surface: #fafaf8;
+    --nc-surface-card: #ffffff;
+    --nc-surface-alt: #f2f4f3;
+    --nc-ink: #1e293b;
+    --nc-ink-muted: #526071;
+    --nc-accent: #0f6268;
+    --nc-accent-deep: #134e53;
+    --nc-accent-soft: #ebf5f4;
+    --nc-border: #e2e7e5;
   }
 
   html {
@@ -115,7 +115,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   a:focus-visible,
   button:focus-visible,
   summary:focus-visible {
-    outline: 2px solid #1d4ed8;
+    outline: 2px solid #0f6268;
     outline-offset: 2px;
   }
 
@@ -129,7 +129,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   }
 
   .nc-card {
-    background-color: var(--nc-surface);
+    background-color: var(--nc-surface-card);
     border: 1px solid var(--nc-border);
     border-radius: 10px;
   }
@@ -142,7 +142,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     min-height: 48px;
     padding: 0.75rem 1.25rem;
     border-radius: 8px;
-    background-color: var(--nc-blue);
+    background-color: var(--nc-accent);
     color: #ffffff;
     font-weight: 600;
     font-size: 0.95rem;
@@ -163,7 +163,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     min-height: 46px;
     padding: 0.625rem 1rem;
     border-radius: 8px;
-    border: 1px solid #bfd2eb;
+    border: 1px solid #cfd8d5;
     background-color: #ffffff;
     color: var(--nc-ink);
     font-weight: 600;
@@ -174,7 +174,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   }
 
   .nc-btn-secondary:hover {
-    border-color: var(--nc-blue);
+    border-color: var(--nc-accent);
   }
 
   .nc-btn-white {
@@ -186,7 +186,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     padding: 0.75rem 1.25rem;
     border-radius: 8px;
     background-color: #ffffff;
-    color: var(--nc-cobalt);
+    color: var(--nc-accent-deep);
     font-weight: 700;
     font-size: 0.95rem;
     line-height: 1.25;

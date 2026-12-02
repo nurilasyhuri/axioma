@@ -9,8 +9,8 @@
   }
 
   body {
-    background-color: #ffffff;
-    color: #3e5470;
+    background-color: #fafaf8;
+    color: #526071;
     font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
     -webkit-font-smoothing: antialiased;
   }
@@ -22,32 +22,32 @@
   h5,
   h6 {
     font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
-    color: #0f2952;
+    color: #1e293b;
     letter-spacing: -0.02em;
   }
 }
 
-/* Clean modern blue scrollbar */
+/* Soft alabaster & petrol teal scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f4f8fd;
+  background: #f2f4f3;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #bfd2eb;
+  background: #c5d2d0;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #1d4ed8;
+  background: #0f6268;
 }
 
 /* Focus styles */
 :focus-visible {
-  outline: 2px solid #1d4ed8;
+  outline: 2px solid #0f6268;
   outline-offset: 2px;
 }

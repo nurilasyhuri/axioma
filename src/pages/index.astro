@@ -80,44 +80,56 @@ import Icon from '@/components/Icon.astro';
     </div>
   </section>
 
-  <!-- 4 PILAR KEUNGGULAN UTAMA -->
+  <!-- 6 SOLUSI OPERASIONAL & SISTEM GMP ELEKTRONIK -->
   <section id="keunggulan" class="py-14 sm:py-20 bg-[#0C1A33] border-b border-[#CBD5E1]/15">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 sm:space-y-12">
       
       <div class="text-center max-w-2xl mx-auto space-y-2">
         <h2 class="text-2xl sm:text-4xl font-heading font-extrabold text-[#F8FAFC] tracking-tight">
-          Solusi Operasional Bebas Bocor
+          Solusi Operasional &amp; GMP Elektronik
         </h2>
         <p class="text-sm sm:text-base text-[#CBD5E1]">
-          Cegah barang hilang, kunci piutang macet, dan pantau keuangan harian tanpa rekap Excel manual.
+          Sistem elektronik tervalidasi untuk kontrol kualitas (QC), catatan batch produksi, laboratorium, pemeliharaan alat, dan dokumen mutu dengan integritas data ALCOA+.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
         {[
           {
-            icon: 'boxes',
-            title: 'Kontrol Stok Multi-Gudang',
-            desc: 'Mutasi barang antar cabang divalidasi scan barcode handheld. Mencegah selisih stok fisik dan nota fiktif.',
-            metric: 'Akurasi Stok > 99.9%'
-          },
-          {
-            icon: 'calculator',
-            title: 'Hitung HPP Otomatis',
-            desc: 'Biaya bahan baku, tenaga kerja, dan operasional terkalkulasi otomatis di tiap transaksi dan batch.',
-            metric: 'Laba Rugi Harian'
-          },
-          {
             icon: 'shield-check',
-            title: 'Kunci Plafon Piutang',
-            desc: 'Sistem otomatis menolak surat jalan jika nota pelanggan sudah jatuh tempo atau melebihi limit kredit.',
-            metric: 'Cegah Piutang Macet'
+            title: 'Quality Control Testing Management System',
+            desc: 'Pengujian kualitas bahan baku dan produk jadi secara sistematis sebelum dirilis atau digunakan dalam produksi.',
+            metric: 'QC Testing & Release'
           },
           {
-            icon: 'database',
-            title: 'Tanpa Biaya Lisensi per User',
-            desc: 'Source code dan database diinstal di server kantor atau cloud privat milik Anda tanpa biaya langganan bulanan.',
-            metric: 'Bebas Biaya Per User'
+            icon: 'file-text',
+            title: 'Electronic Batch Record',
+            desc: 'Eksekusi catatan manufaktur per batch yang terekam langkah demi langkah secara elektronik dengan validasi operator.',
+            metric: 'Batch Execution Digital'
+          },
+          {
+            icon: 'cpu',
+            title: 'Electronic Preventive Maintenance',
+            desc: 'Perawatan terencana untuk peralatan dan mesin berstandar GMP yang dijadwalkan serta dicatat secara elektronik.',
+            metric: 'Maintenance Terjadwal'
+          },
+          {
+            icon: 'activity',
+            title: 'Electronic Logbook',
+            desc: 'Pencatatan penggunaan peralatan dan ruangan, aktivitas pembersihan, serta kejadian operasional secara real-time.',
+            metric: 'Log Area & Peralatan'
+          },
+          {
+            icon: 'boxes',
+            title: 'Laboratory Inventory Management System',
+            desc: 'Pelacakan stok laboratorium — reagen, reference standards, kolom uji, dan bahan habis pakai — hingga tanggal kedaluwarsa.',
+            metric: 'Reagen & Expiry Tracked'
+          },
+          {
+            icon: 'lock',
+            title: 'Document Management System',
+            desc: 'Pengendalian dokumen mutu — SOP, spesifikasi, dan formulir — dari penyusunan draf, tanda tangan elektronik, hingga penarikan.',
+            metric: 'SOP & ALCOA+ Compliant'
           }
         ].map((item) => (
           <div class="p-5 sm:p-6 rounded-2xl bg-[#132647] border border-[#CBD5E1]/20 space-y-4 hover:border-[#60A5FA]/60 transition-colors shadow-lg shadow-black/20 flex flex-col justify-between">

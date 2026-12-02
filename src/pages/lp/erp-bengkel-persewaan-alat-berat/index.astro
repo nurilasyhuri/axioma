@@ -177,66 +177,66 @@ const jsonLd = {
   ogImageAlt={ogImageAlt}
   jsonLd={jsonLd}
 >
-  <!-- Top Brand Strip -->
+  <!-- Top Brand Strip (Clean White + Modern Cobalt Top Accent) -->
   <header
     class="flex items-center justify-between px-5 py-3.5"
-    style="background-color: #020617; color: #FFFFFF; border-bottom: 1px solid #162C4E;"
+    style="background-color: #FFFFFF; color: #0F2952; border-top: 3px solid #2563EB; border-bottom: 1px solid #DCE6F2;"
   >
     <span class="font-heading text-sm font-bold tracking-[0.12em] uppercase">
       {SITE_CONFIG.brandShort}
     </span>
-    <span class="text-xs font-semibold" style="color: #93C5FD;">
+    <span class="text-xs font-semibold" style="color: #1D4ED8;">
       ERP Bengkel &amp; Alat Berat
     </span>
   </header>
 
   <main>
-    <!-- Hero Band (Deep Midnight Navy) -->
-    <section class="px-5 pt-6 pb-8" style="background-color: #071120; color: #FFFFFF;">
+    <!-- Hero Band (Bright Ice Blue — Modern Enterprise Growth) -->
+    <section class="px-5 pt-6 pb-8" style="background-color: #EEF5FF; color: #0F2952;">
       <h1 class="font-heading text-[1.68rem] font-bold leading-[1.18] tracking-[-0.02em]">
         ERP Bengkel &amp; Persewaan Alat Berat: Unit &amp; Sparepart Tercatat
       </h1>
 
-      <p class="mt-3 text-base leading-relaxed" style="color: #CBD5E1;">
+      <p class="mt-3 text-base leading-relaxed" style="color: #3E5470;">
         Catat setiap perbaikan, sparepart keluar, jadwal servis HM, dan kontrak sewa armada dalam
         satu ERP kustom yang terhubung langsung ke gudang dan akuntansi.
       </p>
 
       <div class="mt-4 flex flex-wrap items-center gap-3">
-        <a href="#fitur-bengkel" class="nc-btn-light">
+        <a href="#fitur-bengkel" class="nc-btn-primary">
           <span>Lihat Fitur &amp; Alur</span>
           <TablerIcon name="arrow-down" size={18} />
         </a>
-        <a href="#konsultasi" class="nc-btn-outline-dark">
+        <a href="#konsultasi" class="nc-btn-secondary">
           <span>Jadwalkan Demo</span>
         </a>
       </div>
 
-      <!-- Concrete Workshop UI Preview Card (Reference-inspired, transparently labelled) -->
+      <!-- Concrete Workshop UI Preview Card -->
       <div
         class="mt-6 overflow-hidden rounded-[10px]"
-        style="background-color: #FFFFFF; color: #0F172A; border: 1px solid #1E3A5F;"
+        style="background-color: #FFFFFF; color: #0F2952; border: 1px solid #CBD9EE;"
       >
         <div
           class="flex items-center justify-between px-4 py-2.5 text-xs font-semibold"
-          style="background-color: #0B172B; color: #FFFFFF;"
+          style="background-color: #1E40AF; color: #FFFFFF;"
         >
           <span>NUSA CORE · Riwayat Unit Bengkel</span>
-          <span style="color: #FBBF24;">EX-07</span>
+          <span style="color: #DBEAFE;">EX-07</span>
         </div>
 
         <div class="p-4">
           <div
             class="flex items-center justify-between gap-2 pb-3"
-            style="border-bottom: 1px solid #E2E8F0;"
+            style="border-bottom: 1px solid #DCE6F2;"
           >
             <div>
               <p class="font-heading text-base font-bold leading-tight">Excavator — Unit EX-07</p>
-              <p class="mt-0.5 text-xs" style="color: #475569;">Riwayat perbaikan &amp; sparepart</p>
+              <p class="mt-0.5 text-xs" style="color: #3E5470;">Riwayat perbaikan &amp; sparepart</p>
             </div>
             <span
               class="rounded px-2 py-1 font-mono text-xs font-semibold"
-              style="background-color: #EFF6FF; color: #1D4ED8;"
+              style="background-color: #ECFDF5; color: #047857;"
             >
               HM 4.820
             </span>
@@ -248,11 +248,11 @@ const jsonLd = {
                 <li class="py-2.5" style="border-color: #E2E8F0;">
                   <div class="flex items-baseline justify-between gap-2">
                     <span class="text-sm font-semibold leading-snug">{log.job}</span>
-                    <span class="shrink-0 font-mono text-xs" style="color: #1D4ED8;">
+                    <span class="shrink-0 font-mono text-xs font-medium" style="color: #047857;">
                       {log.status}
                     </span>
                   </div>
-                  <p class="mt-0.5 text-xs leading-relaxed" style="color: #475569;">
+                  <p class="mt-0.5 text-xs leading-relaxed" style="color: #3E5470;">
                     Sparepart diganti: {log.parts}
                   </p>
                 </li>
@@ -260,7 +260,7 @@ const jsonLd = {
             }
           </ul>
 
-          <p class="mt-2 text-xs" style="color: #475569;">
+          <p class="mt-2 text-xs" style="color: #3E5470;">
             Ilustrasi tampilan modul bengkel. Kode unit dan data di atas adalah contoh.
           </p>
         </div>
@@ -268,8 +268,8 @@ const jsonLd = {
     </section>
 
     <!-- Pain Points / Reality Check -->
-    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F172A;">
-      <figure class="mb-6 overflow-hidden rounded-[10px]" style="border: 1px solid #DBE3EE;">
+    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F2952;">
+      <figure class="mb-6 overflow-hidden rounded-[10px]" style="border: 1px solid #DCE6F2;">
         <img
           src="/images/industries/rental-alat-berat.webp"
           alt={ogImageAlt}
@@ -304,12 +304,12 @@ const jsonLd = {
     <section
       id="fitur-bengkel"
       class="px-5 py-8"
-      style="background-color: #F1F5F9; color: #0F172A;"
+      style="background-color: #F4F8FD; color: #0F2952;"
     >
       <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
         Fitur Modul Bengkel &amp; Persewaan Alat Berat
       </h2>
-      <p class="mt-2 text-base leading-relaxed" style="color: #475569;">
+      <p class="mt-2 text-base leading-relaxed" style="color: #3E5470;">
         Dirancang untuk perusahaan rental excavator, bulldozer, crane, forklift, genset, dan armada
         proyek yang menuntut pencatatan per unit secara presisi.
       </p>
@@ -324,7 +324,7 @@ const jsonLd = {
                 </span>
                 <div>
                   <h3 class="font-heading text-base font-bold leading-snug">{feat.title}</h3>
-                  <p class="mt-1.5 text-base leading-relaxed" style="color: #475569;">
+                  <p class="mt-1.5 text-base leading-relaxed" style="color: #3E5470;">
                     {feat.desc}
                   </p>
                 </div>
@@ -336,11 +336,11 @@ const jsonLd = {
     </section>
 
     <!-- 4-Step Workflow -->
-    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F172A;">
+    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F2952;">
       <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
         Dari Unit Masuk Bengkel sampai Laba-Rugi per Alat
       </h2>
-      <p class="mt-2 text-base leading-relaxed" style="color: #475569;">
+      <p class="mt-2 text-base leading-relaxed" style="color: #3E5470;">
         Alur operasional bengkel langsung terhubung ke saldo gudang sparepart dan buku besar
         keuangan.
       </p>
@@ -355,7 +355,7 @@ const jsonLd = {
                 </span>
                 <h3 class="font-heading text-base font-bold leading-snug">{step.title}</h3>
               </div>
-              <p class="mt-1.5 text-base leading-relaxed" style="color: #475569;">
+              <p class="mt-1.5 text-base leading-relaxed" style="color: #3E5470;">
                 {step.detail}
               </p>
             </li>
@@ -365,11 +365,11 @@ const jsonLd = {
     </section>
 
     <!-- Connected ERP Modules -->
-    <section class="px-5 py-8" style="background-color: #F1F5F9; color: #0F172A;">
+    <section class="px-5 py-8" style="background-color: #F4F8FD; color: #0F2952;">
       <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
         Satu ERP Kustom, Semua Modul Terhubung
       </h2>
-      <p class="mt-2 text-base leading-relaxed" style="color: #475569;">
+      <p class="mt-2 text-base leading-relaxed" style="color: #3E5470;">
         Aktifkan modul sesuai prioritas operasional perusahaan Anda — seluruh data mengalir dalam
         satu database terpusat.
       </p>
@@ -383,7 +383,7 @@ const jsonLd = {
               </span>
               <div>
                 <h3 class="font-heading text-sm font-bold leading-snug">{mod.name}</h3>
-                <p class="mt-0.5 text-sm leading-relaxed" style="color: #475569;">
+                <p class="mt-0.5 text-sm leading-relaxed" style="color: #3E5470;">
                   {mod.desc}
                 </p>
               </div>
@@ -394,7 +394,7 @@ const jsonLd = {
     </section>
 
     <!-- Why Nusa Core -->
-    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F172A;">
+    <section class="px-5 py-8" style="background-color: #FFFFFF; color: #0F2952;">
       <h2 class="font-heading text-[1.35rem] font-bold leading-[1.24] tracking-[-0.015em]">
         Kenapa Perusahaan Memilih {SITE_CONFIG.brandShort}
       </h2>
@@ -403,7 +403,7 @@ const jsonLd = {
         {
           whyNusaCore.map((item) => (
             <li class="flex items-start gap-2.5">
-              <span class="mt-1 shrink-0" style="color: #1D4ED8;">
+              <span class="mt-1 shrink-0" style="color: #047857;">
                 <TablerIcon name="check" size={18} />
               </span>
               <span class="text-base leading-relaxed">{item}</span>
@@ -414,7 +414,7 @@ const jsonLd = {
     </section>
 
     <!-- FAQ -->
-    <section class="px-5 py-8" style="background-color: #F1F5F9; color: #0F172A;">
+    <section class="px-5 py-8" style="background-color: #F4F8FD; color: #0F2952;">
       <h2 class="font-heading text-[1.3rem] font-bold leading-[1.25] tracking-[-0.015em]">
         Pertanyaan yang Sering Ditanyakan
       </h2>
@@ -425,11 +425,11 @@ const jsonLd = {
             <details class="nc-faq nc-card px-4 py-3.5">
               <summary class="flex items-center justify-between gap-3 text-base font-semibold leading-snug">
                 <span>{faq.q}</span>
-                <span class="faq-chevron shrink-0 transition-transform" style="color: #475569;">
+                <span class="faq-chevron shrink-0 transition-transform" style="color: #3E5470;">
                   <TablerIcon name="chevron-down" size={18} />
                 </span>
               </summary>
-              <p class="mt-2.5 text-base leading-relaxed" style="color: #475569;">
+              <p class="mt-2.5 text-base leading-relaxed" style="color: #3E5470;">
                 {faq.a}
               </p>
             </details>
@@ -438,13 +438,13 @@ const jsonLd = {
       </div>
     </section>
 
-    <!-- Closing Offer & Single Primary WhatsApp CTA -->
-    <section id="konsultasi" class="px-5 py-9" style="background-color: #071120; color: #FFFFFF;">
+    <!-- Closing Offer & Single Primary WhatsApp CTA (Progressive Royal Cobalt) -->
+    <section id="konsultasi" class="px-5 py-9" style="background-color: #1E40AF; color: #FFFFFF;">
       <h2 class="font-heading text-[1.4rem] font-bold leading-[1.24] tracking-[-0.015em]">
         Lihat Demo Modul Bengkel &amp; Rental Alat Berat
       </h2>
 
-      <p class="mt-3 text-base leading-relaxed" style="color: #CBD5E1;">
+      <p class="mt-3 text-base leading-relaxed" style="color: #DBEAFE;">
         Sampaikan jumlah unit armada, alur bengkel, dan kebutuhan gudang sparepart perusahaan Anda.
         Lead Architect Nusa Core membantu memetakan arsitektur modul dan estimasi implementasi.
       </p>
@@ -453,13 +453,13 @@ const jsonLd = {
         href={waHref}
         target="_blank"
         rel="noopener noreferrer"
-        class="nc-btn-light mt-5 w-full"
+        class="nc-btn-white mt-5 w-full"
       >
         <TablerIcon name="brand-whatsapp" size={20} />
         <span>Konsultasi &amp; Jadwalkan Demo via WhatsApp</span>
       </a>
 
-      <p class="mt-3 text-center text-sm leading-relaxed" style="color: #94A3B8;">
+      <p class="mt-3 text-center text-sm leading-relaxed" style="color: #DBEAFE;">
         {SITE_CONFIG.contact.operationalHours} · 100% Data &amp; Server Milik Anda.
       </p>
     </section>
@@ -467,16 +467,16 @@ const jsonLd = {
 
   <footer
     class="px-5 py-7 text-sm leading-relaxed"
-    style="background-color: #020617; color: #94A3B8; border-top: 1px solid #162C4E;"
+    style="background-color: #F4F8FD; color: #3E5470; border-top: 1px solid #DCE6F2;"
   >
-    <span class="block font-semibold text-white">{SITE_CONFIG.legalEntity}</span>
+    <span class="block font-semibold" style="color: #0F2952;">{SITE_CONFIG.legalEntity}</span>
     <span class="mt-1 block">{SITE_CONFIG.tagline}</span>
     <span class="mt-2 block">{SITE_CONFIG.contact.location}</span>
     <span class="mt-1 block">
       Telp/WA: {SITE_CONFIG.contact.whatsappFormatted} · Email: {SITE_CONFIG.contact.email}
     </span>
     <div class="mt-4">
-      <a href="/" class="text-white underline underline-offset-4">
+      <a href="/" class="font-medium underline underline-offset-4" style="color: #1D4ED8;">
         Lihat Website Utama {SITE_CONFIG.brandShort}
       </a>
     </div>

@@ -6,63 +6,61 @@ import Icon from '@/components/Icon.astro';
 const currentYear = new Date().getFullYear();
 ---
 
-<footer class="bg-navy-950 border-t border-navy-800 text-slate-400 text-sm">
+<footer class="bg-[#F4F8FD] border-t border-[#DCE6F2] text-[#3E5470] text-sm">
   <!-- System Status Banner -->
-  <div class="border-b border-navy-800/80 bg-navy-900/60 py-3">
+  <div class="border-b border-[#DCE6F2] bg-[#EEF5FF] py-3">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4">
       <div class="flex items-center gap-2.5">
         <span class="relative flex h-2.5 w-2.5">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-telemetry-400 opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-telemetry-500"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-600"></span>
         </span>
-        <span class="text-xs font-mono text-slate-200">
-          SYSTEM ARCHITECTURE STATUS: <span class="text-telemetry-400 font-semibold">99.9% UPTIME READY</span>
+        <span class="text-xs font-mono text-[#0F2952] font-medium">
+          SYSTEM ARCHITECTURE STATUS: <span class="text-emerald-700 font-semibold">99.9% UPTIME READY</span>
         </span>
       </div>
-      <div class="flex items-center gap-4 text-xs font-mono text-slate-400">
-        <span class="text-slate-300 font-medium">PSAK COMPLIANT</span>
+      <div class="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-mono text-[#3E5470]">
+        <span class="text-[#0F2952] font-medium">PSAK COMPLIANT</span>
         <span>•</span>
-        <span class="text-slate-300 font-medium">e-FAKTUR READY</span>
+        <span class="text-[#0F2952] font-medium">e-FAKTUR READY</span>
         <span>•</span>
-        <span class="text-slate-300 font-medium">PPh 21 TER ENGINE</span>
+        <span class="text-[#0F2952] font-medium">PPh 21 TER ENGINE</span>
       </div>
     </div>
   </div>
 
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8">
-      
       <!-- Brand & Mission Column -->
       <div class="lg:col-span-2 space-y-4">
         <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 flex items-center justify-center text-white shadow-md shadow-blue-600/30">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center text-white shadow-sm">
             <Icon name="layers" class="w-5 h-5 text-white" />
           </div>
-          <span class="font-heading font-extrabold text-2xl text-white tracking-tight">
+          <span class="font-heading font-extrabold text-xl sm:text-2xl text-[#0F2952] tracking-tight">
             {SITE_CONFIG.brandName}
           </span>
         </div>
-        
-        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+
+        <p class="text-[#3E5470] text-sm leading-relaxed max-w-sm">
           {SITE_CONFIG.subHeadline}
         </p>
 
-        <div class="pt-2 space-y-1.5 text-xs font-mono text-slate-400">
-          <p><span class="text-slate-300">Badan Hukum:</span> {SITE_CONFIG.legalEntity}</p>
-          <p><span class="text-slate-300">Server:</span> On-Premise Data Center / Private Tier-3 Cloud</p>
-          <p><span class="text-slate-300">Kantor:</span> {SITE_CONFIG.contact.location}</p>
+        <div class="pt-2 space-y-1.5 text-xs font-mono text-[#3E5470]">
+          <p><span class="text-[#0F2952] font-semibold">Badan Hukum:</span> {SITE_CONFIG.legalEntity}</p>
+          <p><span class="text-[#0F2952] font-semibold">Server:</span> On-Premise Data Center / Private Tier-3 Cloud</p>
+          <p><span class="text-[#0F2952] font-semibold">Kantor:</span> {SITE_CONFIG.contact.location}</p>
         </div>
       </div>
 
       <!-- Core Modules Links -->
       <div class="space-y-3">
-        <p class="text-xs font-mono uppercase tracking-wider text-white font-semibold">
+        <p class="text-xs font-mono uppercase tracking-wider text-[#0F2952] font-bold">
           Modul Inti ERP
         </p>
         <ul class="space-y-2 text-sm">
           {ERP_MODULES.slice(0, 5).map((mod) => (
             <li>
-              <a href="#modul" class="text-slate-400 hover:text-white transition-colors">
+              <a href="#modul" class="text-[#3E5470] hover:text-blue-700 transition-colors">
                 {mod.title.split('(')[0].trim()}
               </a>
             </li>
@@ -72,13 +70,16 @@ const currentYear = new Date().getFullYear();
 
       <!-- Industry Verticals -->
       <div class="space-y-3">
-        <p class="text-xs font-mono uppercase tracking-wider text-white font-semibold">
+        <p class="text-xs font-mono uppercase tracking-wider text-[#0F2952] font-bold">
           Sektor Industri
         </p>
         <ul class="space-y-2 text-sm">
           {INDUSTRY_VERTICALS.map((ind) => (
             <li>
-              <a href="#industri" class="text-slate-400 hover:text-white transition-colors">
+              <a
+                href={ind.slug === 'rental-alat-berat-mesin' ? '/lp/erp-bengkel-persewaan-alat-berat/' : '#industri'}
+                class="text-[#3E5470] hover:text-blue-700 transition-colors"
+              >
                 {ind.title}
               </a>
             </li>
@@ -88,39 +89,30 @@ const currentYear = new Date().getFullYear();
 
       <!-- Technical Consultation -->
       <div class="space-y-3">
-        <p class="text-xs font-mono uppercase tracking-wider text-white font-semibold">
+        <p class="text-xs font-mono uppercase tracking-wider text-[#0F2952] font-bold">
           Konsultasi Arsitek
         </p>
-        <p class="text-xs text-slate-400 leading-relaxed">
+        <p class="text-xs text-[#3E5470] leading-relaxed">
           Diskusikan alur dokumen dan estimasi kebutuhan bersama Lead ERP Systems Architect.
         </p>
-        
-        <div class="space-y-2">
-          <a
-            href={`https://wa.me/${SITE_CONFIG.contact.whatsapp}?text=Halo%20Lead%20Architect%20Nusa%20Core,%20kami%20ingin%20konsultasi%20analisis%20kebutuhan%20ERP.`}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-850 border border-navy-700 hover:border-blue-500 text-white text-xs font-mono transition-colors"
-          >
-            <Icon name="phone" class="w-4 h-4 text-blue-400" />
-            <span>WA: {SITE_CONFIG.contact.whatsappFormatted}</span>
-          </a>
 
-          <div class="text-[11px] text-slate-400 font-mono">
+        <div class="space-y-2 text-xs font-mono text-[#0F2952]">
+          <p class="font-semibold">Telp / WA: {SITE_CONFIG.contact.whatsappFormatted}</p>
+          <p>Email: {SITE_CONFIG.contact.email}</p>
+          <div class="text-xs text-[#3E5470]">
             {SITE_CONFIG.contact.operationalHours}
           </div>
         </div>
       </div>
-
     </div>
 
     <!-- Bottom Legal Bar -->
-    <div class="mt-12 pt-8 border-t border-navy-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
+    <div class="mt-12 pt-8 border-t border-[#DCE6F2] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#3E5470]">
       <p>© {currentYear} {SITE_CONFIG.brandName}. All rights reserved.</p>
       <div class="flex items-center gap-6">
-        <a href="#keunggulan" class="hover:text-slate-200 transition-colors">Kedaulatan Data</a>
-        <a href="#alur" class="hover:text-slate-200 transition-colors">SLA & Hypercare</a>
-        <a href="#konsultasi" class="hover:text-slate-200 transition-colors">NDA Terlindungi</a>
+        <a href="#keunggulan" class="hover:text-blue-700 transition-colors">Kedaulatan Data</a>
+        <a href="#alur" class="hover:text-blue-700 transition-colors">SLA &amp; Hypercare</a>
+        <a href="#konsultasi" class="hover:text-blue-700 transition-colors">NDA Terlindungi</a>
       </div>
     </div>
   </div>

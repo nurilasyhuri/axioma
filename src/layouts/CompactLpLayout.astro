@@ -35,7 +35,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     <meta name="author" content={SITE_CONFIG.brandShort} />
     <meta name="publisher" content={SITE_CONFIG.legalEntity} />
     <meta name="robots" content="max-image-preview:large" />
-    <meta name="theme-color" content="#071120" />
+    <meta name="theme-color" content="#EEF5FF" />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
@@ -71,19 +71,17 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   @tailwind utilities;
 
   :root {
-    --nc-outer: #030914;
-    --nc-navy-deep: #020617;
-    --nc-navy: #071120;
-    --nc-navy-card: #0b172b;
-    --nc-navy-border: #1b3154;
-    --nc-sky: #93c5fd;
-    --nc-amber: #fbbf24;
-    --nc-blue: #1d4ed8;
+    --nc-outer: #e8eff8;
+    --nc-hero: #eef5ff;
     --nc-surface: #ffffff;
-    --nc-surface-alt: #f1f5f9;
-    --nc-ink: #0f172a;
-    --nc-ink-muted: #475569;
-    --nc-border: #dbe3ee;
+    --nc-surface-alt: #f4f8fd;
+    --nc-ink: #0f2952;
+    --nc-ink-muted: #3e5470;
+    --nc-blue: #1d4ed8;
+    --nc-cobalt: #1e40af;
+    --nc-emerald: #047857;
+    --nc-emerald-soft: #ecfdf5;
+    --nc-border: #dce6f2;
   }
 
   html {
@@ -117,7 +115,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   a:focus-visible,
   button:focus-visible,
   summary:focus-visible {
-    outline: 2px solid #2563eb;
+    outline: 2px solid #1d4ed8;
     outline-offset: 2px;
   }
 
@@ -136,7 +134,50 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     border-radius: 10px;
   }
 
-  .nc-btn-light {
+  .nc-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    background-color: var(--nc-blue);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: opacity 150ms ease;
+  }
+
+  .nc-btn-primary:hover {
+    opacity: 0.92;
+  }
+
+  .nc-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 46px;
+    padding: 0.625rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #bfd2eb;
+    background-color: #ffffff;
+    color: var(--nc-ink);
+    font-weight: 600;
+    font-size: 0.9rem;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: border-color 150ms ease;
+  }
+
+  .nc-btn-secondary:hover {
+    border-color: var(--nc-blue);
+  }
+
+  .nc-btn-white {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -145,7 +186,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     padding: 0.75rem 1.25rem;
     border-radius: 8px;
     background-color: #ffffff;
-    color: #071120;
+    color: var(--nc-cobalt);
     font-weight: 700;
     font-size: 0.95rem;
     line-height: 1.25;
@@ -153,30 +194,8 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     transition: opacity 150ms ease;
   }
 
-  .nc-btn-light:hover {
-    opacity: 0.92;
-  }
-
-  .nc-btn-outline-dark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    min-height: 44px;
-    padding: 0.625rem 1rem;
-    border-radius: 8px;
-    border: 1px solid #334e75;
-    background-color: #0b172b;
-    color: #ffffff;
-    font-weight: 600;
-    font-size: 0.9rem;
-    line-height: 1.25;
-    text-decoration: none;
-    transition: border-color 150ms ease;
-  }
-
-  .nc-btn-outline-dark:hover {
-    border-color: #93c5fd;
+  .nc-btn-white:hover {
+    opacity: 0.93;
   }
 
   details.nc-faq > summary {
@@ -197,8 +216,9 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
       scroll-behavior: auto;
     }
 
-    .nc-btn-light,
-    .nc-btn-outline-dark,
+    .nc-btn-primary,
+    .nc-btn-secondary,
+    .nc-btn-white,
     .faq-chevron {
       transition: none;
     }

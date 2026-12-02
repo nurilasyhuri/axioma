@@ -66,11 +66,10 @@ const jsonLd = {
 ---
 
 <!doctype html>
-<html lang="id" class="bg-[#FAFAF8] text-[#1E293B] scroll-smooth">
+<html lang="id" class="bg-navy-950 text-slate-100 scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#F4F7F6" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
 
@@ -104,10 +103,10 @@ const jsonLd = {
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
-  <body class="min-h-screen flex flex-col font-sans antialiased bg-[#FAFAF8] text-[#526071] selection:bg-[#0F6268] selection:text-white">
+  <body class="min-h-screen flex flex-col font-sans antialiased bg-navy-900 text-slate-200 selection:bg-navy-600 selection:text-white">
     <Navbar />
     
-    <main class="flex-1 pt-[75px] sm:pt-[83px]">
+    <main class="flex-1 pt-[72px] sm:pt-20">
       <slot />
     </main>
 

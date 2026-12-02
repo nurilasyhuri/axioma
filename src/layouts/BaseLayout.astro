@@ -13,27 +13,34 @@ interface Props {
 }
 
 const {
-  title = `${SITE_CONFIG.headline} - ${SITE_CONFIG.brandName}`,
+  title = `Sistem ERP Kustom & GMP Elektronik - ${SITE_CONFIG.brandName}`,
   description = SITE_CONFIG.subHeadline,
   canonical = Astro.url.href,
   ogImage = '/images/hero/hero-nusacore-enterprise.webp',
 } = Astro.props;
 
-const formattedTitle = title.includes(SITE_CONFIG.brandName) 
-  ? title 
-  : `${title} - ${SITE_CONFIG.brandName}`;
+const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
+const absoluteOgImage = /^https?:\/\//i.test(ogImage)
+  ? ogImage
+  : `${siteOrigin}/${ogImage.replace(/^\/+/, '')}`;
+
+const formattedTitle =
+  title.includes(SITE_CONFIG.brandName) || title.includes(SITE_CONFIG.brandShort)
+    ? title
+    : `${title} - ${SITE_CONFIG.brandName}`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'Organization',
-      '@id': `${SITE_CONFIG.domain}/#organization`,
+      '@id': `${siteOrigin}/#organization`,
       name: SITE_CONFIG.brandName,
       legalName: SITE_CONFIG.legalEntity,
-      url: SITE_CONFIG.domain,
-      logo: `${SITE_CONFIG.domain}/images/logo.webp`,
+      url: siteOrigin,
+      image: `${siteOrigin}/images/hero/hero-nusacore-enterprise.webp`,
       description: SITE_CONFIG.subHeadline,
+      areaServed: 'ID',
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Surabaya',
@@ -49,20 +56,32 @@ const jsonLd = {
       }
     },
     {
+      '@type': 'WebSite',
+      '@id': `${siteOrigin}/#website`,
+      url: `${siteOrigin}/`,
+      name: SITE_CONFIG.brandName,
+      description: SITE_CONFIG.subHeadline,
+      inLanguage: 'id-ID',
+      publisher: { '@id': `${siteOrigin}/#organization` }
+    },
+    {
       '@type': 'SoftwareApplication',
-      '@id': `${SITE_CONFIG.domain}/#software`,
-      name: `${SITE_CONFIG.brandName} Core Architecture`,
+      '@id': `${siteOrigin}/#software`,
+      name: `${SITE_CONFIG.brandName} ERP & GMP Suite`,
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Linux, Windows Server, Private Cloud',
+      description: SITE_CONFIG.subHeadline,
+      url: `${siteOrigin}/`,
+      provider: { '@id': `${siteOrigin}/#organization` },
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: 'Contact for Enterprise Quotation',
         availability: 'https://schema.org/InStock'
       }
     }
   ]
 };
+const safeJsonLd = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 ---
 
 <!doctype html>
@@ -76,6 +95,9 @@ const jsonLd = {
 
     <title>{formattedTitle}</title>
     <meta name="description" content={description} />
+    <meta name="author" content={SITE_CONFIG.brandShort} />
+    <meta name="publisher" content={SITE_CONFIG.legalEntity} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonical} />
 
     <!-- Open Graph -->
@@ -83,15 +105,18 @@ const jsonLd = {
     <meta property="og:url" content={canonical} />
     <meta property="og:title" content={formattedTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={absoluteOgImage} />
+    <meta property="og:image:alt" content={formattedTitle} />
+    <meta property="og:site_name" content={SITE_CONFIG.brandName} />
     <meta property="og:locale" content="id_ID" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content={canonical} />
-    <meta property="twitter:title" content={formattedTitle} />
-    <meta property="twitter:description" content={description} />
-    <meta property="twitter:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonical} />
+    <meta name="twitter:title" content={formattedTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={absoluteOgImage} />
+    <meta name="twitter:image:alt" content={formattedTitle} />
 
     <!-- Preconnect & Load Plus Jakarta Sans + Poppins Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -102,7 +127,7 @@ const jsonLd = {
     />
 
     <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <script is:inline type="application/ld+json" set:html={safeJsonLd} />
   </head>
   <body class="min-h-screen flex flex-col font-sans antialiased bg-[#081224] text-[#E2E8F0] selection:bg-[#2563EB] selection:text-white">
     <Navbar />

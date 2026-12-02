@@ -34,7 +34,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     <meta name="description" content={description} />
     <meta name="author" content={SITE_CONFIG.brandShort} />
     <meta name="publisher" content={SITE_CONFIG.legalEntity} />
-    <meta name="robots" content="max-image-preview:large" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="theme-color" content="#081224" />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

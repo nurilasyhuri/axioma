@@ -1,0 +1,42 @@
+# NUSA IT SOLUTIONS (PT NUSA IT SOLUTIONS)
+
+> Sistem ERP kustom & sistem GMP elektronik tervalidasi (QC Testing, Electronic Batch Record, Electronic Preventive Maintenance, Electronic Logbook, LIMS, DMS) untuk perusahaan Indonesia. 100% data dan source code terpasang di server atau private cloud milik perusahaan tanpa biaya lisensi bulanan per user.
+
+## Halaman Utama
+- [Beranda NUSA IT SOLUTIONS](https://nusaitsolutions.com/): Profil sistem ERP kustom, 6 sistem GMP elektronik, 6 modul inti ERP, 11 sektor industri, alur implementasi 4 tahap, dan konsultasi arsitek.
+- [Katalog Semua Landing Page Produk](https://nusaitsolutions.com/lp/): Daftar lengkap 17 halaman produk per modul dan per sektor industri.
+
+## 6 Sistem Operasional & GMP Elektronik
+- Quality Control Testing Management System: Pengujian kualitas bahan baku dan produk jadi sebelum rilis atau produksi.
+- Electronic Batch Record (EBR): Eksekusi catatan manufaktur per batch secara elektronik langkah demi langkah.
+- Electronic Preventive Maintenance (EPM): Penjadwalan dan pencatatan perawatan rutin mesin GMP secara elektronik.
+- Electronic Logbook: Pencatatan penggunaan mesin/ruangan, pembersihan, dan kejadian operasional secara real-time.
+- Laboratory Inventory Management System (LIMS): Pelacakan reagen, reference standards, kolom uji, dan bahan habis pakai hingga kedaluwarsa.
+- Document Management System (DMS): Pengendalian dokumen mutu (SOP, spesifikasi, formulir) dengan tanda tangan elektronik dan integritas ALCOA+.
+
+## 6 Modul Inti ERP
+- [MOD-01 Manajemen Gudang & WMS Barcode](https://nusaitsolutions.com/lp/supply-chain-wms/)
+- [MOD-02 Penjualan B2B & Kontrol Piutang](https://nusaitsolutions.com/lp/b2b-distribution/)
+- [MOD-03 Akuntansi & Pajak Indonesia (PSAK, e-Faktur, PPh 21 TER)](https://nusaitsolutions.com/lp/finance-controlling/)
+- [MOD-04 Produksi Pabrik & Hitung HPP (BOM)](https://nusaitsolutions.com/lp/manufacturing-mrp/)
+- [MOD-05 HR & Payroll Mesin Absensi](https://nusaitsolutions.com/lp/hrms-payroll/)
+- [MOD-06 Dashboard Bisnis Direksi (Executive BI)](https://nusaitsolutions.com/lp/executive-bi-command-center/)
+
+## 11 Solusi Sektor Industri
+- [Industri Farmasi & Alat Kesehatan](https://nusaitsolutions.com/lp/farmasi-alat-kesehatan/)
+- [Industri Manufaktur & Pabrik](https://nusaitsolutions.com/lp/manufaktur-pabrik/)
+- [Perusahaan Distributor & Perdagangan Besar](https://nusaitsolutions.com/lp/distributor-perdagangan-besar/)
+- [Perusahaan Konstruksi & Engineering](https://nusaitsolutions.com/lp/konstruksi-engineering/)
+- [Bengkel & Persewaan Alat Berat](https://nusaitsolutions.com/lp/erp-bengkel-persewaan-alat-berat/)
+- [Perusahaan Transportasi & Logistik](https://nusaitsolutions.com/lp/transportasi-logistik/)
+- [Rumah Sakit & Healthcare](https://nusaitsolutions.com/lp/rumah-sakit-healthcare/)
+- [Perkebunan & Agribisnis](https://nusaitsolutions.com/lp/perkebunan-agribisnis/)
+- [Property & Real Estate](https://nusaitsolutions.com/lp/property-real-estate/)
+- [Hospitality & Pariwisata](https://nusaitsolutions.com/lp/hospitality-pariwisata/)
+- [Pertambangan & Energi](https://nusaitsolutions.com/lp/pertambangan-energi/)
+
+## Kontak Resmi
+- Badan Hukum: PT NUSA IT SOLUTIONS
+- Lokasi: Surabaya & Jakarta, Indonesia
+- WhatsApp: +62 851-8300-3060
+- Jam Operasional: Senin - Jumat, 08:30 - 17:30 WIB

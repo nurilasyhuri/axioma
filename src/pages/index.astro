@@ -6,8 +6,8 @@ import Icon from '@/components/Icon.astro';
 ---
 
 <BaseLayout
-  title={`Sistem ERP Kustom Terintegrasi - ${SITE_CONFIG.brandName}`}
-  description={SITE_CONFIG.subHeadline}
+  title={`Sistem ERP Kustom & GMP Elektronik Indonesia - ${SITE_CONFIG.brandName}`}
+  description="Sistem ERP kustom & GMP elektronik Indonesia (QC Testing, EBR, LIMS, WMS, Akuntansi). 100% data milik Anda tanpa biaya per user."
 >
   <!-- HERO SECTION (Midnight Navy + Electric Blue + Platinum Silver — Exact Layout) -->
   <section class="relative pt-10 pb-16 sm:pt-16 sm:pb-20 min-h-[580px] sm:min-h-[640px] lg:min-h-[680px] flex flex-col justify-between overflow-hidden bg-[#081224] border-b border-[#CBD5E1]/20">
@@ -360,6 +360,55 @@ import Icon from '@/components/Icon.astro';
         ))}
       </div>
 
+    </div>
+  </section>
+
+  <!-- AEO FAQ / PERTANYAAN UMUM -->
+  <section id="faq" class="py-14 sm:py-20 bg-[#0C1A33] border-b border-[#CBD5E1]/15">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 class="text-2xl sm:text-4xl font-heading font-extrabold text-[#F8FAFC] tracking-tight">
+          Pertanyaan Seputar Sistem ERP &amp; GMP
+        </h2>
+        <p class="text-sm sm:text-base text-[#CBD5E1]">
+          Jawaban langsung mengenai arsitektur server, kepatuhan GMP/ALCOA+, dan alur implementasi di perusahaan Anda.
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        {[
+          {
+            q: 'Apa perbedaan ERP kustom NUSA IT SOLUTIONS dengan ERP SaaS bulanan?',
+            a: 'Pada sistem NUSA IT SOLUTIONS, source code dan database diinstal di server kantor atau cloud privat milik perusahaan Anda sendiri tanpa biaya langganan bulanan per user. Alur kerja, persetujuan, dan format laporan dikustomisasi mengikuti SOP operasional nyata.'
+          },
+          {
+            q: 'Apakah tersedia modul Quality Control Testing dan GMP Elektronik untuk industri farmasi atau manufaktur?',
+            a: 'Ya. NUSA IT SOLUTIONS menyediakan Quality Control Testing Management System, Electronic Batch Record (EBR), Electronic Preventive Maintenance (EPM), Electronic Logbook, Laboratory Inventory Management System (LIMS), dan Document Management System (DMS) yang mendukung audit trail, tanda tangan elektronik, dan integritas data ALCOA+.'
+          },
+          {
+            q: 'Apakah modul gudang, penjualan B2B, produksi, HR, dan akuntansi langsung terhubung?',
+            a: 'Ya. Seluruh modul berjalan di atas satu database terpusat sehingga mutasi gudang WMS barcode, kontrol plafon piutang, perhitungan HPP batch (BOM), absensi payroll PPh 21 TER, hingga jurnal buku besar PSAK dan e-Faktur/Coretax terbentuk otomatis.'
+          },
+          {
+            q: 'Berapa lama proses implementasi hingga sistem siap dipakai?',
+            a: 'Implementasi dijalankan dalam 4 tahap terstruktur mulai dari audit alur bisnis (minggu 1–2), setup dan kustomisasi (minggu 3–6), uji coba serta pelatihan tim (minggu 7–9), hingga go-live dan pendampingan teknis di lokasi (minggu 10+).'
+          },
+          {
+            q: 'Sektor industri apa saja yang didukung oleh NUSA IT SOLUTIONS?',
+            a: 'Sistem kami melayani industri farmasi & alkes, manufaktur & pabrik, distributor perdagangan besar, konstruksi & EPC, bengkel & persewaan alat berat, transportasi & logistik, rumah sakit & klinik, perkebunan & agribisnis, properti & real estate, hospitality, serta pertambangan & energi.'
+          }
+        ].map((faq) => (
+          <details class="group rounded-2xl bg-[#132647] border border-[#CBD5E1]/20 px-5 py-4 open:border-[#60A5FA]/60 transition-colors">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm sm:text-base font-heading font-bold text-[#F8FAFC]">
+              <span>{faq.q}</span>
+              <span class="text-[#60A5FA] font-mono text-lg leading-none group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-xs sm:text-sm text-[#CBD5E1] leading-relaxed">
+              {faq.a}
+            </p>
+          </details>
+        ))}
+      </div>
     </div>
   </section>
 

@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: process.env.SITE_URL || 'https://axioma-sistem.vercel.app',
+  site: process.env.SITE_URL || 'https://nusaitsolutions.com',
   trailingSlash: 'always',
   integrations: [
     tailwind({

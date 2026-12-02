@@ -27,7 +27,7 @@ export const SITE_CONFIG: SiteConfig = {
   tagline: 'Your Strategic Partner in Enterprise Digital Transformation.',
   headline: 'Sistem ERP Kustom untuk Segala Sektor Bisnis',
   subHeadline: 'Sistem ERP kustom terintegrasi untuk distribusi, manufaktur, ritel, kontraktor, dan akuntansi. 100% data milik perusahaan tanpa biaya lisensi bulanan per user.',
-  domain: 'https://axioma-sistem.vercel.app',
+  domain: 'https://nusaitsolutions.com',
   
   contact: {
     whatsapp: '6285183003060',

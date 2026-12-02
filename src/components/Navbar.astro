@@ -11,7 +11,7 @@ const navLinks = [
 ];
 ---
 
-<header class="fixed top-0 left-0 right-0 z-50 transition-colors duration-200 bg-gradient-to-b from-[#FFFFFF]/95 via-[#F8FAFC]/90 to-[#F1F5F9]/85 backdrop-blur-md text-[#0F172A] border-b border-[#CBD5E1] shadow-sm shadow-slate-900/5">
+<header class="fixed top-0 left-0 right-0 z-50 transition-colors duration-200 bg-gradient-to-b from-[#081224]/95 via-[#0C1A33]/90 to-[#0C1A33]/75 backdrop-blur-md text-[#F8FAFC] border-b border-[#CBD5E1]/20 shadow-lg shadow-black/25">
   
   <!-- Main Navbar Bar -->
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,14 +19,14 @@ const navLinks = [
       
       <!-- Logo Brand -->
       <a class="flex items-center gap-2.5 sm:gap-3 group" href="/">
-        <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-[#334155] via-[#1E293B] to-[#0F172A] border border-[#94A3B8]/60 flex items-center justify-center text-white shadow-md shadow-slate-900/15 group-hover:scale-105 transition-transform duration-200 shrink-0">
+        <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-[#2563EB] via-[#1D4ED8] to-[#1E3A8A] border border-[#CBD5E1]/40 flex items-center justify-center text-white shadow-md shadow-blue-600/30 group-hover:scale-105 transition-transform duration-200 shrink-0">
           <Icon name="layers" class="w-5 h-5 text-white" />
         </div>
         <div>
-          <div class="text-sm sm:text-base font-bold tracking-tight leading-tight transition-colors text-[#0F172A] group-hover:text-[#1D4ED8]">
-            NUSA CORE <span class="text-[#1D4ED8] font-extrabold">GLOBAL SOLUTIONS</span>
+          <div class="text-sm sm:text-base font-bold tracking-tight leading-tight transition-colors text-[#F8FAFC] group-hover:text-[#60A5FA]">
+            NUSA CORE <span class="text-[#60A5FA] font-extrabold">GLOBAL SOLUTIONS</span>
           </div>
-          <div class="text-xs tracking-tight font-medium leading-tight text-[#475569]">
+          <div class="text-xs tracking-tight font-medium leading-tight text-[#CBD5E1]">
             {SITE_CONFIG.tagline}
           </div>
         </div>
@@ -36,7 +36,7 @@ const navLinks = [
       <nav class="hidden lg:flex items-center gap-1.5 xl:gap-2">
         {navLinks.map((item) => (
           <a
-            class="text-sm px-3.5 py-2 rounded-full transition-colors duration-150 text-[#334155] hover:text-[#0F172A] hover:bg-[#E2E8F0]/70 font-medium"
+            class="text-sm px-3.5 py-2 rounded-full transition-colors duration-150 text-[#CBD5E1] hover:text-white hover:bg-white/10 font-medium"
             href={item.href}
           >
             {item.label}
@@ -48,9 +48,9 @@ const navLinks = [
       <div class="hidden sm:flex items-center gap-3">
         <a
           href="#konsultasi"
-          class="inline-flex items-center gap-2 text-xs font-semibold px-5 py-2.5 rounded-full transition-colors shadow-sm active:scale-95 bg-[#1E40AF] hover:bg-[#1D4ED8] text-white border border-[#1E3A8A]/20"
+          class="inline-flex items-center gap-2 text-xs font-semibold px-5 py-2.5 rounded-full transition-colors shadow-sm active:scale-95 bg-[#2563EB] hover:bg-[#3B82F6] text-white border border-[#93C5FD]/40"
         >
-          <Icon name="file-text" class="w-3.5 h-3.5 text-slate-200" />
+          <Icon name="file-text" class="w-3.5 h-3.5 text-[#E2E8F0]" />
           <span>Minta SPH / Blueprint</span>
         </a>
       </div>
@@ -60,7 +60,7 @@ const navLinks = [
         <button
           type="button"
           id="mobile-menu-btn"
-          class="w-11 h-11 rounded-xl flex items-center justify-center transition-colors duration-150 active:scale-95 border bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#0F172A] border-[#CBD5E1]"
+          class="w-11 h-11 rounded-xl flex items-center justify-center transition-colors duration-150 active:scale-95 border bg-[#132647] hover:bg-[#1A335E] text-[#F8FAFC] border-[#CBD5E1]/25"
           aria-label="Buka Menu Navigasi"
         >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -75,11 +75,11 @@ const navLinks = [
   </div>
 
   <!-- Mobile Dropdown Navigation -->
-  <div id="mobile-menu" class="hidden lg:hidden bg-[#F8FAFC] border-b border-[#CBD5E1] px-4 pt-3 pb-6 space-y-2.5 shadow-lg">
+  <div id="mobile-menu" class="hidden lg:hidden bg-[#081224]/98 border-b border-[#CBD5E1]/20 px-4 pt-3 pb-6 space-y-2.5 shadow-xl">
     {navLinks.map((item) => (
       <a
         href={item.href}
-        class="block px-4 py-2.5 rounded-lg text-sm font-medium text-[#334155] hover:text-[#0F172A] hover:bg-[#E2E8F0]/70 transition-colors"
+        class="block px-4 py-2.5 rounded-lg text-sm font-medium text-[#E2E8F0] hover:text-white hover:bg-white/10 transition-colors"
       >
         {item.label}
       </a>
@@ -87,9 +87,9 @@ const navLinks = [
     <div class="pt-3">
       <a
         href="#konsultasi"
-        class="flex items-center justify-center gap-2 w-full px-5 py-3 rounded-full bg-[#1E40AF] text-white font-semibold text-sm"
+        class="flex items-center justify-center gap-2 w-full px-5 py-3 rounded-full bg-[#2563EB] text-white font-semibold text-sm"
       >
-        <Icon name="file-text" class="w-4 h-4 text-slate-200" />
+        <Icon name="file-text" class="w-4 h-4 text-[#E2E8F0]" />
         <span>Minta SPH / Blueprint</span>
       </a>
     </div>

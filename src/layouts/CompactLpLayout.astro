@@ -15,12 +15,18 @@ export interface Props {
   ogImage: string;
   ogImageAlt: string;
   jsonLd?: Record<string, unknown>;
-  theme?: 'navy' | 'culinary' | 'medical';
+  theme?: 'navy' | 'culinary' | 'medical' | 'industrial';
 }
 
 const { title, description, canonical, ogImage, ogImageAlt, jsonLd, theme = 'navy' } = Astro.props;
 const themeColor =
-  theme === 'culinary' ? '#FFFDF7' : theme === 'medical' ? '#1677B8' : '#081224';
+  theme === 'culinary'
+    ? '#FFFDF7'
+    : theme === 'medical'
+      ? '#1677B8'
+      : theme === 'industrial'
+        ? '#252525'
+        : '#081224';
 const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
 const absoluteOgImage = /^https?:\/\//i.test(ogImage)
   ? ogImage
@@ -165,6 +171,38 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     --nc-footer-link: #bae6fd;
   }
 
+  [data-theme='industrial'] {
+    --nc-outer: #ffffff;
+    --nc-hero: #ffffff;
+    --nc-surface: #f2f2f2;
+    --nc-surface-card: #ffffff;
+    --nc-surface-alt: #e5e7eb;
+    --nc-ink: #252525;
+    --nc-ink-body: #252525;
+    --nc-ink-muted: #555b61;
+    --nc-ink-subtle: #555b61;
+    --nc-accent: #f5b400;
+    --nc-accent-hover: #d99e00;
+    --nc-accent-ink: #252525;
+    --nc-accent-light: #d99e00;
+    --nc-check: #252525;
+    --nc-border: rgba(85, 91, 97, 0.22);
+    --nc-step-border: #f5b400;
+    --nc-btn-sec-bg: #252525;
+    --nc-btn-sec-hover: #3a3a3a;
+    --nc-btn-sec-border: #252525;
+    --nc-btn-sec-ink: #ffffff;
+    --nc-cta-section-bg: #252525;
+    --nc-cta-section-ink: #ffffff;
+    --nc-cta-section-muted: #f2f2f2;
+    --nc-cta-btn-bg: #f5b400;
+    --nc-cta-btn-hover: #ffcc33;
+    --nc-cta-btn-ink: #252525;
+    --nc-footer-bg: #252525;
+    --nc-footer-ink: #f2f2f2;
+    --nc-footer-link: #f5b400;
+  }
+
   html {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     background-color: var(--nc-outer);
@@ -249,7 +287,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     padding: 0.75rem 1.375rem;
     border-radius: 12px;
     background-color: var(--nc-accent);
-    color: #ffffff;
+    color: var(--nc-accent-ink, #ffffff);
     font-weight: 600;
     font-size: 0.95rem;
     line-height: 1.25;

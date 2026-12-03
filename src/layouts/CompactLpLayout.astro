@@ -15,9 +15,11 @@ export interface Props {
   ogImage: string;
   ogImageAlt: string;
   jsonLd?: Record<string, unknown>;
+  theme?: 'navy' | 'culinary';
 }
 
-const { title, description, canonical, ogImage, ogImageAlt, jsonLd } = Astro.props;
+const { title, description, canonical, ogImage, ogImageAlt, jsonLd, theme = 'navy' } = Astro.props;
+const themeColor = theme === 'culinary' ? '#FFFDF9' : '#081224';
 const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
 const absoluteOgImage = /^https?:\/\//i.test(ogImage)
   ? ogImage
@@ -26,7 +28,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
 ---
 
 <!doctype html>
-<html lang="id">
+<html lang="id" data-theme={theme}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -35,7 +37,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     <meta name="author" content={SITE_CONFIG.brandShort} />
     <meta name="publisher" content={SITE_CONFIG.legalEntity} />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="theme-color" content="#081224" />
+    <meta name="theme-color" content={themeColor} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
@@ -77,10 +79,57 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     --nc-surface-card: #0f203c;
     --nc-surface-alt: #0a162b;
     --nc-ink: #f8fafc;
+    --nc-ink-body: #e2e8f0;
     --nc-ink-muted: #cbd5e1;
+    --nc-ink-subtle: #94a3b8;
     --nc-accent: #2563eb;
+    --nc-accent-hover: #1d4ed8;
     --nc-accent-light: #60a5fa;
+    --nc-check: #34d399;
     --nc-border: rgba(203, 213, 225, 0.16);
+    --nc-step-border: rgba(96, 165, 250, 0.35);
+    --nc-btn-sec-bg: rgba(15, 32, 60, 0.75);
+    --nc-btn-sec-hover: #132647;
+    --nc-btn-sec-border: rgba(203, 213, 225, 0.28);
+    --nc-cta-section-bg: #0c1a33;
+    --nc-cta-section-ink: #f8fafc;
+    --nc-cta-section-muted: #cbd5e1;
+    --nc-cta-btn-bg: #f8fafc;
+    --nc-cta-btn-hover: #e2e8f0;
+    --nc-cta-btn-ink: #081224;
+    --nc-footer-bg: #060e1c;
+    --nc-footer-ink: #cbd5e1;
+    --nc-footer-link: #60a5fa;
+  }
+
+  [data-theme='culinary'] {
+    --nc-outer: #fffdf9;
+    --nc-hero: #fffdf9;
+    --nc-surface: #fff3eb;
+    --nc-surface-card: #ffffff;
+    --nc-surface-alt: #fef6f0;
+    --nc-ink: #1c1917;
+    --nc-ink-body: #44403c;
+    --nc-ink-muted: #57534e;
+    --nc-ink-subtle: #78716c;
+    --nc-accent: #dc2626;
+    --nc-accent-hover: #b91c1c;
+    --nc-accent-light: #dc2626;
+    --nc-check: #059669;
+    --nc-border: rgba(185, 28, 28, 0.14);
+    --nc-step-border: rgba(220, 38, 38, 0.35);
+    --nc-btn-sec-bg: #ffffff;
+    --nc-btn-sec-hover: #fef2f2;
+    --nc-btn-sec-border: rgba(220, 38, 38, 0.35);
+    --nc-cta-section-bg: #991b1b;
+    --nc-cta-section-ink: #ffffff;
+    --nc-cta-section-muted: #fee2e2;
+    --nc-cta-btn-bg: #ffffff;
+    --nc-cta-btn-hover: #fef2f2;
+    --nc-cta-btn-ink: #991b1b;
+    --nc-footer-bg: #291512;
+    --nc-footer-ink: #e7d8d3;
+    --nc-footer-link: #fca5a5;
   }
 
   html {
@@ -172,12 +221,12 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     font-size: 0.95rem;
     line-height: 1.25;
     text-decoration: none;
-    border: 1px solid rgba(147, 197, 253, 0.35);
+    border: 1px solid transparent;
     transition: background-color 180ms ease, transform 180ms ease;
   }
 
   .nc-btn-primary:hover {
-    background-color: #1d4ed8;
+    background-color: var(--nc-accent-hover);
   }
 
   .nc-btn-secondary {
@@ -188,9 +237,9 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     min-height: 48px;
     padding: 0.75rem 1.25rem;
     border-radius: 12px;
-    border: 1px solid rgba(203, 213, 225, 0.28);
-    background-color: rgba(15, 32, 60, 0.75);
-    color: #f8fafc;
+    border: 1px solid var(--nc-btn-sec-border);
+    background-color: var(--nc-btn-sec-bg);
+    color: var(--nc-ink);
     font-weight: 600;
     font-size: 0.95rem;
     line-height: 1.25;
@@ -199,8 +248,8 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   }
 
   .nc-btn-secondary:hover {
-    border-color: #60a5fa;
-    background-color: #132647;
+    border-color: var(--nc-accent-light);
+    background-color: var(--nc-btn-sec-hover);
   }
 
   .nc-btn-white {
@@ -211,8 +260,8 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     min-height: 52px;
     padding: 0.875rem 1.75rem;
     border-radius: 12px;
-    background-color: #f8fafc;
-    color: #081224;
+    background-color: var(--nc-cta-btn-bg);
+    color: var(--nc-cta-btn-ink);
     font-weight: 700;
     font-size: 1rem;
     line-height: 1.25;
@@ -221,7 +270,7 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   }
 
   .nc-btn-white:hover {
-    background-color: #e2e8f0;
+    background-color: var(--nc-cta-btn-hover);
   }
 
   details.nc-faq > summary {

@@ -9,7 +9,12 @@ export interface Props {
 }
 
 const { entry } = Astro.props;
-const lpTheme = entry.slug === 'restoran-kuliner' ? 'culinary' : 'navy';
+const lpTheme =
+  entry.slug === 'restoran-kuliner'
+    ? 'culinary'
+    : entry.slug === 'rumah-sakit-healthcare'
+      ? 'medical'
+      : 'navy';
 
 const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
 const canonical = `${siteOrigin}/lp/${entry.slug}/`;

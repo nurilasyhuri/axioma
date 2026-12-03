@@ -15,11 +15,12 @@ export interface Props {
   ogImage: string;
   ogImageAlt: string;
   jsonLd?: Record<string, unknown>;
-  theme?: 'navy' | 'culinary';
+  theme?: 'navy' | 'culinary' | 'medical';
 }
 
 const { title, description, canonical, ogImage, ogImageAlt, jsonLd, theme = 'navy' } = Astro.props;
-const themeColor = theme === 'culinary' ? '#FFFDF9' : '#081224';
+const themeColor =
+  theme === 'culinary' ? '#FFFDF7' : theme === 'medical' ? '#1677B8' : '#081224';
 const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
 const absoluteOgImage = /^https?:\/\//i.test(ogImage)
   ? ogImage
@@ -131,6 +132,37 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     --nc-footer-bg: #991b1b;
     --nc-footer-ink: #fef3c7;
     --nc-footer-link: #facc15;
+  }
+
+  [data-theme='medical'] {
+    --nc-outer: #ffffff;
+    --nc-hero: #ffffff;
+    --nc-surface: #e8f6f8;
+    --nc-surface-card: #ffffff;
+    --nc-surface-alt: #f2fafb;
+    --nc-ink: #0f172a;
+    --nc-ink-body: #334155;
+    --nc-ink-muted: #475569;
+    --nc-ink-subtle: #64748b;
+    --nc-accent: #1677b8;
+    --nc-accent-hover: #125f94;
+    --nc-accent-light: #1677b8;
+    --nc-check: #059669;
+    --nc-border: rgba(22, 119, 184, 0.18);
+    --nc-step-border: rgba(22, 119, 184, 0.45);
+    --nc-btn-sec-bg: #e8f6f8;
+    --nc-btn-sec-hover: #d3eef2;
+    --nc-btn-sec-border: rgba(22, 119, 184, 0.38);
+    --nc-btn-sec-ink: #0f4c81;
+    --nc-cta-section-bg: #1677b8;
+    --nc-cta-section-ink: #ffffff;
+    --nc-cta-section-muted: #e8f6f8;
+    --nc-cta-btn-bg: #ffffff;
+    --nc-cta-btn-hover: #e8f6f8;
+    --nc-cta-btn-ink: #1677b8;
+    --nc-footer-bg: #0f4c81;
+    --nc-footer-ink: #e8f6f8;
+    --nc-footer-link: #bae6fd;
   }
 
   html {

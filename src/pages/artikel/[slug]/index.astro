@@ -1,0 +1,206 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { ARTICLES, type ArticleEntry } from '@/data/articles';
+import { SITE_CONFIG } from '@/data/site.config';
+
+export function getStaticPaths() {
+  return ARTICLES.map((article) => ({
+    params: { slug: article.slug },
+    props: { article },
+  }));
+}
+
+export interface Props {
+  article: ArticleEntry;
+}
+
+const { article } = Astro.props;
+const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
+const canonical = `${siteOrigin}/artikel/${article.slug}/`;
+
+const articleGraph: Record<string, unknown>[] = [
+  {
+    '@type': 'Article',
+    '@id': `${canonical}#article`,
+    headline: article.h1,
+    description: article.description,
+    image: `${siteOrigin}${article.image}`,
+    datePublished: `${article.publishedAt}T08:00:00+07:00`,
+    dateModified: `${article.updatedAt}T08:00:00+07:00`,
+    inLanguage: 'id-ID',
+    articleSection: article.category,
+    author: {
+      '@type': 'Organization',
+      name: article.author,
+      url: siteOrigin,
+    },
+    publisher: { '@id': `${siteOrigin}/#organization` },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': canonical,
+    },
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${canonical}#faq`,
+    mainEntity: article.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.a,
+      },
+    })),
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${canonical}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: 'Artikel & Panduan ERP', item: `${siteOrigin}/artikel/` },
+      { '@type': 'ListItem', position: 3, name: article.h1, item: canonical },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${article.title} - ${SITE_CONFIG.brandName}`}
+  description={article.description}
+  canonical={canonical}
+  ogImage={article.image}
+  ogType="article"
+  articleMeta={{
+    publishedTime: `${article.publishedAt}T08:00:00+07:00`,
+    modifiedTime: `${article.updatedAt}T08:00:00+07:00`,
+    author: article.author,
+    section: article.category,
+  }}
+  extraGraph={articleGraph}
+>
+  <article class="py-12 sm:py-16 bg-[#081224]">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-8">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs font-mono text-[#94A3B8]">
+        <a href="/" class="hover:text-[#60A5FA]">Beranda</a>
+        <span>/</span>
+        <a href="/artikel/" class="hover:text-[#60A5FA]">Artikel</a>
+        <span>/</span>
+        <span class="text-[#CBD5E1]">{article.category}</span>
+      </nav>
+
+      <!-- Header -->
+      <header class="space-y-4">
+        <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-[#60A5FA]">
+          <span>{article.category}</span>
+          <span class="text-[#64748B]">·</span>
+          <span class="text-[#CBD5E1]">{article.readingTime}</span>
+          <span class="text-[#64748B]">·</span>
+          <time datetime={article.updatedAt} class="text-[#CBD5E1]">
+            Diperbarui {article.updatedAt}
+          </time>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-heading font-extrabold text-[#F8FAFC] leading-tight tracking-tight">
+          {article.h1}
+        </h1>
+
+        <p class="text-sm text-[#94A3B8]">
+          Ditulis oleh <span class="text-[#E2E8F0] font-medium">{article.author}</span> · {SITE_CONFIG.legalEntity}
+        </p>
+      </header>
+
+      <!-- Cover -->
+      <figure class="overflow-hidden rounded-2xl border border-[#CBD5E1]/20">
+        <img
+          src={article.image}
+          alt={article.imageAlt}
+          width="960"
+          height="540"
+          loading="eager"
+          decoding="async"
+          class="aspect-[16/9] w-full object-cover"
+        />
+      </figure>
+
+      <!-- AEO Answer-First Summary Box -->
+      <section aria-label="Ringkasan Cepat" class="rounded-2xl bg-[#0F203C] border border-[#60A5FA]/35 p-5 sm:p-6 space-y-3">
+        <p class="text-xs font-mono uppercase tracking-wider text-[#60A5FA] font-semibold">
+          Ringkasan Cepat
+        </p>
+        <p class="text-base text-[#F8FAFC] leading-relaxed">
+          {article.quickAnswer}
+        </p>
+        <ul class="pt-2 space-y-2 border-t border-[#CBD5E1]/15">
+          {article.keyTakeaways.map((point) => (
+            <li class="flex items-start gap-2.5 text-sm text-[#CBD5E1]">
+              <span class="text-[#34D399] font-bold shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- Body Sections -->
+      <div class="space-y-8">
+        {article.sections.map((section) => (
+          <section class="space-y-3">
+            <h2 class="text-xl sm:text-2xl font-heading font-bold text-[#F8FAFC] leading-snug">
+              {section.heading}
+            </h2>
+            {section.paragraphs.map((para) => (
+              <p class="text-base text-[#CBD5E1] leading-relaxed">
+                {para}
+              </p>
+            ))}
+            {section.bullets && (
+              <ul class="pt-1 space-y-2.5 list-disc pl-5 text-base text-[#E2E8F0] leading-relaxed">
+                {section.bullets.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))}
+      </div>
+
+      <!-- Visible FAQ matching FAQPage JSON-LD -->
+      <section class="pt-6 border-t border-[#CBD5E1]/15 space-y-4">
+        <h2 class="text-xl sm:text-2xl font-heading font-bold text-[#F8FAFC]">
+          Pertanyaan yang Sering Ditanyakan
+        </h2>
+        <div class="divide-y divide-[#CBD5E1]/15">
+          {article.faqs.map((faq) => (
+            <details class="py-4 group">
+              <summary class="cursor-pointer list-none flex items-center justify-between gap-4 text-base font-semibold text-[#F8FAFC]">
+                <span>{faq.q}</span>
+                <span class="text-[#60A5FA] text-sm font-mono shrink-0">+</span>
+              </summary>
+              <p class="mt-2.5 text-base text-[#CBD5E1] leading-relaxed">
+                {faq.a}
+              </p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- Related LP CTA -->
+      <aside class="rounded-2xl bg-[#132647] border border-[#60A5FA]/35 p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <p class="text-xs font-mono uppercase tracking-wider text-[#60A5FA]">
+            Solusi Terkait
+          </p>
+          <p class="text-base font-heading font-bold text-[#F8FAFC]">
+            Ingin melihat alur sistem ini secara langsung?
+          </p>
+        </div>
+        <a
+          href={`/lp/${article.relatedLpSlug}/`}
+          class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-sm font-semibold transition-colors shrink-0"
+        >
+          {article.relatedLpLabel} →
+        </a>
+      </aside>
+    </div>
+  </article>
+</BaseLayout>

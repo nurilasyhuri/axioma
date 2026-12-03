@@ -1,0 +1,255 @@
+export interface ArticleSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
+export interface ArticleFaq {
+  q: string;
+  a: string;
+}
+
+export interface ArticleEntry {
+  slug: string;
+  category: string;
+  title: string;
+  description: string;
+  h1: string;
+  publishedAt: string;
+  updatedAt: string;
+  readingTime: string;
+  author: string;
+  image: string;
+  imageAlt: string;
+  quickAnswer: string;
+  keyTakeaways: string[];
+  sections: ArticleSection[];
+  faqs: ArticleFaq[];
+  relatedLpSlug: string;
+  relatedLpLabel: string;
+}
+
+export const ARTICLES: ArticleEntry[] = [
+  {
+    slug: 'panduan-erp-rumah-sakit-stok-fefo-jasa-medis',
+    category: 'Rumah Sakit & Farmasi',
+    title: 'Panduan ERP Rumah Sakit: Stok FEFO & Jasa Medis',
+    description:
+      'Panduan menerapkan ERP rumah sakit untuk menyatukan stok farmasi FEFO multi-depo, billing pasien BPJS/asuransi, dan hitung jasa medis dokter.',
+    h1: 'Panduan Mengelola Stok Farmasi FEFO, Billing & Jasa Medis di ERP Rumah Sakit',
+    publishedAt: '2026-12-03',
+    updatedAt: '2026-12-03',
+    readingTime: '5 menit baca',
+    author: 'Tim Arsitek Sistem Nusa IT Solutions',
+    image: '/images/industries/rumah-sakit-healthcare.webp',
+    imageAlt: 'Pengelolaan stok farmasi FEFO dan sistem billing ERP rumah sakit',
+    quickAnswer:
+      'ERP rumah sakit yang terintegrasi menyatukan gudang farmasi pusat, depo rawat jalan/inap, kasir billing pasien, hingga perhitungan jasa medis dokter dalam satu database. Dengan aturan keluar First Expired, First Out (FEFO) dan pemotongan stok otomatis saat resep ditebus, rumah sakit menekan risiko obat kedaluwarsa sekaligus mempercepat tutup buku bulanan.',
+    keyTakeaways: [
+      'Gunakan aturan FEFO (First Expired, First Out) per nomor batch agar obat dengan masa simpan terpendek keluar lebih dulu.',
+      'Hubungkan resep apotek dan tindakan poli langsung ke modul billing agar tidak ada biaya tindakan atau obat yang terlewat ditagihkan.',
+      'Otomatiskan skema jasa medis dokter (persentase atau nominal tetap) dari transaksi kasir yang sudah terverifikasi.',
+    ],
+    sections: [
+      {
+        heading: 'Mengapa Stok Gudang Farmasi Pusat dan Depo Sering Selisih?',
+        paragraphs: [
+          'Pada banyak rumah sakit dan jaringan klinik, gudang farmasi pusat mencatat pembelian dari PBF menggunakan satuan box, sedangkan depo rawat jalan atau apotek cabang menyerahkan obat ke pasien dalam satuan strip atau tablet.',
+          'Tanpa konversi satuan otomatis dan pencatatan mutasi antar depo berbasis sistem, selisih stok fisik mudah terjadi dan obat yang mendekati tanggal kedaluwarsa baru ditemukan saat stock opname akhir bulan.',
+        ],
+        bullets: [
+          'Catat nomor batch dan tanggal kedaluwarsa sejak penerimaan barang (Goods Receipt) dari PBF.',
+          'Terapkan approval mutasi stok saat transfer dari gudang pusat ke depo rawat jalan, IGD, maupun cabang klinik.',
+          'Aktifkan peringatan dini stok minimum dan batas hari menjelang kedaluwarsa.',
+        ],
+      },
+      {
+        heading: 'Menghubungkan Resep, Tindakan Poli & Klaim Asuransi',
+        paragraphs: [
+          'Ketika sistem farmasi terpisah dari kasir dan rekam medis, petugas harus menginput ulang rincian resep dan tindakan medis. Hal ini memperlambat antrean pasien dan meningkatkan risiko salah tagih.',
+          'Dengan ERP terpadu, penyerahan obat di apotek otomatis memotong saldo depo sekaligus membentuk komponen tagihan pasien — baik untuk pembayaran tunai, rekanan korporat, asuransi swasta, maupun klaim BPJS.',
+        ],
+      },
+      {
+        heading: 'Otomatisasi Pembagian Jasa Medis Dokter & Shift Perawat',
+        paragraphs: [
+          'Rekap jasa medis sering memakan waktu berhari-hari karena bagian keuangan harus mencocokkan ratusan lembar tindakan dokter satu per satu.',
+          'ERP dengan aturan tarif per tindakan memungkinkan sistem menghitung porsi jasa medis dokter secara otomatis begitu tagihan terverifikasi, lalu menyalurkannya langsung ke modul payroll dan jurnal akuntansi rumah sakit.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Apa perbedaan metode FIFO dan FEFO di gudang farmasi rumah sakit?',
+        a: 'FIFO mengeluarkan barang yang masuk lebih dulu, sedangkan FEFO (First Expired, First Out) memprioritaskan batch dengan tanggal kedaluwarsa terdekat agar tidak ada obat yang terbuang.',
+      },
+      {
+        q: 'Apakah ERP rumah sakit bisa menyimpan data di server lokal rumah sakit?',
+        a: 'Ya. Nusa IT Solutions memasang sistem 100% di server lokal rumah sakit atau private cloud milik perusahaan Anda untuk menjaga kerahasiaan data pasien dan keuangan.',
+      },
+    ],
+    relatedLpSlug: 'rumah-sakit-healthcare',
+    relatedLpLabel: 'Lihat Solusi ERP Rumah Sakit & Healthcare',
+  },
+  {
+    slug: 'cara-kontrol-food-cost-restoran-multi-outlet',
+    category: 'Restoran & F&B',
+    title: 'Cara Kontrol Food Cost & Stok Restoran Multi-Outlet',
+    description:
+      'Pelajari cara menekan selisih bahan baku, memotong stok otomatis sesuai resep BOM dari POS kasir, dan memantau laba-rugi tiap outlet restoran.',
+    h1: 'Cara Menekan Kebocoran Food Cost & Selisih Bahan Baku di Jaringan Restoran',
+    publishedAt: '2026-12-03',
+    updatedAt: '2026-12-03',
+    readingTime: '4 menit baca',
+    author: 'Tim Arsitek Sistem Nusa IT Solutions',
+    image: '/images/industries/hospitality-pariwisata.webp',
+    imageAlt: 'Kontrol food cost dan operasional restoran multi-outlet',
+    quickAnswer:
+      'Untuk menjaga rasio food cost tetap sehat di jaringan restoran multi-outlet, setiap penjualan menu di POS kasir harus langsung memotong stok bahan baku sesuai takaran resep standar (Bill of Materials). Selisih antara pemakaian teoretis resep dan hasil stock opname fisik kemudian diaudit secara rutin bersama rekonsiliasi settlement harian.',
+    keyTakeaways: [
+      'Petakan takaran resep (BOM) untuk setiap menu agar penjualan POS otomatis mengurangi stok dapur.',
+      'Kelola central kitchen sebagai unit produksi internal yang mendistribusikan bahan setengah jadi ke tiap cabang dengan HPP transfer yang jelas.',
+      'Rekonsiliasi harian antara struk POS, tunai, QRIS, EDC, dan platform pesan-antar mencegah selisih setoran.',
+    ],
+    sections: [
+      {
+        heading: 'Akar Masalah Food Cost Tinggi Meski Outlet Ramai',
+        paragraphs: [
+          'Banyak pemilik restoran merasa penjualan harian tinggi, tetapi profit bersih akhir bulan tipis. Penyebab utamanya adalah pemakaian bahan baku di dapur tidak tercatat sesuai porsi yang terjual di kasir.',
+          'Tanpa pemotongan stok berbasis resep, porsi berlebih, waste dapur, atau bahan yang rusak baru terlihat saat stock opname bulanan — ketika margin sudah terlanjur tergerus.',
+        ],
+      },
+      {
+        heading: 'Peran Central Kitchen & Audit Variance Dapur',
+        paragraphs: [
+          'Untuk bisnis dengan lebih dari dua cabang, pembelian dan pengolahan bumbu di central kitchen membuat kualitas rasa seragam dan harga beli supplier lebih efisien.',
+          'ERP restoran mencatat pengiriman bahan dari dapur pusat ke tiap outlet menggunakan permintaan stok resmi dan aturan FEFO untuk bahan segar.',
+        ],
+        bullets: [
+          'Bandingkan pemakaian teoretis resep vs pemakaian fisik setiap minggu pada item bernilai tinggi seperti daging, seafood, dan biji kopi.',
+          'Pisahkan pencatatan PB1 (pajak restoran), service charge, dan biaya komisi platform delivery di jurnal akuntansi.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Berapa rasio food cost yang ideal untuk restoran dan kafe?',
+        a: 'Rasio food cost bervariasi tergantung konsep menu dan segmen harga, namun pemantauan selisih antara HPP resep standar dan pemakaian aktual membantu manajemen menjaga margin tetap sesuai target.',
+      },
+      {
+        q: 'Apakah kasir POS tetap bisa transaksi saat internet cabang putus?',
+        a: 'Ya. Sistem mendukung mode offline sementara pada POS dan otomatis melakukan sinkronisasi data transaksi saat koneksi internet kembali normal.',
+      },
+    ],
+    relatedLpSlug: 'restoran-kuliner',
+    relatedLpLabel: 'Lihat Solusi ERP Restoran & F&B',
+  },
+  {
+    slug: 'kontrol-sparepart-bengkel-dan-alat-berat-per-unit',
+    category: 'Bengkel & Alat Berat',
+    title: 'Kontrol Sparepart & Biaya Bengkel Alat Berat per Unit',
+    description:
+      'Cara menghentikan kebocoran sparepart bengkel, mencatat riwayat servis per nomor lambung alat berat, dan menghitung laba-rugi tiap unit sewa.',
+    h1: 'Cara Mencegah Kebocoran Sparepart & Biaya Bengkel pada Bisnis Rental Alat Berat',
+    publishedAt: '2026-12-03',
+    updatedAt: '2026-12-03',
+    readingTime: '5 menit baca',
+    author: 'Tim Arsitek Sistem Nusa IT Solutions',
+    image: '/images/industries/rental-alat-berat.webp',
+    imageAlt: 'Manajemen bengkel dan persewaan alat berat terintegrasi',
+    quickAnswer:
+      'Kebocoran biaya pada bisnis persewaan alat berat dicegah dengan mewajibkan Work Order untuk setiap pengeluaran sparepart dan mencatat seluruh biaya perbaikan ke nomor lambung unit masing-masing. Dengan menghubungkan Work Order bengkel, stok gudang sparepart, catatan hour-meter (HM/KM), dan kontrak sewa, pemilik dapat melihat laba-rugi aktual tiap unit alat.',
+    keyTakeaways: [
+      'Kunci pengeluaran sparepart dari gudang bengkel agar hanya bisa keluar jika ada Work Order resmi yang menunjuk nomor unit.',
+      'Simpan riwayat servis berkala (misal tiap 250/500 HM) per nomor lambung excavator, bulldozer, crane, atau genset.',
+      'Gabungkan pendapatan kontrak sewa dengan biaya sparepart, mekanik, dan solar untuk menghitung profit bersih tiap unit.',
+    ],
+    sections: [
+      {
+        heading: 'Mengapa Buku Mekanik Manual Tidak Cukup untuk Armada Proyek',
+        paragraphs: [
+          'Ketika riwayat perbaikan dicatat di buku tulis atau grup chat, perusahaan kehilangan jejak komponen apa saja yang sudah diganti pada satu unit excavator atau dump truck.',
+          'Akibatnya, penggantian komponen berulang pada unit yang sama tidak terdeteksi dan stok fast-moving seperti filter, seal kit, atau oli sering habis mendadak saat alat dibutuhkan di proyek.',
+        ],
+      },
+      {
+        heading: 'Menghubungkan Work Order, Gudang & Laba-Rugi per Alat',
+        paragraphs: [
+          'Dalam alur ERP bengkel terpadu, mekanik atau admin bengkel membuka Work Order dengan mencatat angka HM/KM saat unit masuk. Setiap part yang diambil dari gudang langsung memotong stok dan terakumulasi sebagai biaya unit tersebut.',
+          'Saat digabungkan dengan tagihan sewa proyek, manajemen bisa langsung menilai unit mana yang paling menguntungkan dan unit mana yang sudah saatnya diremajakan.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Apakah pengeluaran sparepart otomatis mengurangi stok gudang?',
+        a: 'Ya. Saat sparepart diserahkan berdasarkan Work Order, saldo gudang otomatis berkurang dan nilainya langsung tercatat sebagai biaya perbaikan unit terkait.',
+      },
+      {
+        q: 'Apakah mendukung pengelolaan pool bengkel di beberapa lokasi proyek?',
+        a: 'Ya. Sistem mendukung multi-gudang, mutasi alat antar proyek, serta laporan biaya dan pendapatan per cabang atau per PT.',
+      },
+    ],
+    relatedLpSlug: 'erp-bengkel-persewaan-alat-berat',
+    relatedLpLabel: 'Lihat Solusi ERP Bengkel & Alat Berat',
+  },
+  {
+    slug: 'panduan-sistem-gmp-elektronik-alcoa-plus-farmasi',
+    category: 'Farmasi & GMP Elektronik',
+    title: '6 Sistem GMP Elektronik & Prinsip ALCOA+ Farmasi',
+    description:
+      'Mengenal 6 sistem GMP elektronik (QC Testing, EBR, EPM, Electronic Logbook, LIMS, DMS) dengan integritas data ALCOA+ untuk industri farmasi.',
+    h1: 'Memahami 6 Sistem GMP Elektronik & Prinsip Integritas Data ALCOA+ untuk Industri Farmasi',
+    publishedAt: '2026-12-03',
+    updatedAt: '2026-12-03',
+    readingTime: '5 menit baca',
+    author: 'Tim Arsitek Sistem Nusa IT Solutions',
+    image: '/images/industries/farmasi-alat-kesehatan.webp',
+    imageAlt: 'Sistem GMP elektronik dan pelacakan batch industri farmasi',
+    quickAnswer:
+      'Digitalisasi Good Manufacturing Practice (GMP) menggantikan catatan kertas dengan 6 sistem elektronik terintegrasi: QC Testing, Electronic Batch Record (EBR), Electronic Preventive Maintenance (EPM), Electronic Logbook, LIMS, dan Document Management System (DMS). Seluruh aktivitas dilengkapi audit trail dan tanda tangan elektronik sesuai prinsip ALCOA+.',
+    keyTakeaways: [
+      'Prinsip ALCOA+ memastikan data produksi dan QC bersifat Attributable, Legible, Contemporaneous, Original, Accurate, Complete, Consistent, Enduring, dan Available.',
+      'Electronic Batch Record (EBR) memandu operator langkah demi langkah dan memblokir proses jika parameter atau status QC belum lulus.',
+      'LIMS dan QC Testing mengunci status karantina bahan baku hingga produk jadi sebelum dilepas ke gudang distribusi PBF.',
+    ],
+    sections: [
+      {
+        heading: '6 Pilar Sistem Operasional & GMP Elektronik',
+        paragraphs: [
+          'Untuk memenuhi standar mutu industri farmasi dan alat kesehatan modern, pencatatan tidak cukup hanya mengandalkan spreadsheet terpisah. Enam modul berikut bekerja saling terhubung:',
+        ],
+        bullets: [
+          'Quality Control Testing Management System: pengujian mutu bahan baku dan produk jadi sebelum rilis atau produksi.',
+          'Electronic Batch Record (EBR): eksekusi catatan manufaktur per batch secara elektronik langkah demi langkah.',
+          'Electronic Preventive Maintenance (EPM): penjadwalan dan pencatatan perawatan rutin mesin GMP.',
+          'Electronic Logbook: pencatatan penggunaan mesin/ruangan, pembersihan, dan kejadian operasional secara real-time.',
+          'Laboratory Inventory Management System (LIMS): pelacakan reagen, reference standards, kolom uji, dan bahan habis pakai hingga kedaluwarsa.',
+          'Document Management System (DMS): pengendalian SOP, spesifikasi, dan formulir dengan tanda tangan elektronik.',
+        ],
+      },
+      {
+        heading: 'Keterhubungan GMP Elektronik dengan ERP & Distribusi PBF',
+        paragraphs: [
+          'Ketika sistem GMP elektronik terhubung langsung ke modul gudang WMS dan akuntansi ERP, hasil rilis QC otomatis membuka kunci stok produk jadi dengan aturan FEFO, sekaligus memudahkan penelusuran batch hulu ke hilir saat dibutuhkan audit.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Apa arti integritas data ALCOA+ dalam sistem GMP elektronik?',
+        a: 'ALCOA+ adalah prinsip integritas data yang menuntut setiap catatan dapat ditelusuri ke pelakunya (Attributable), terbaca jelas, dicatat saat kejadian berlangsung, asli, akurat, lengkap, konsisten, tahan lama, dan tersedia saat audit.',
+      },
+      {
+        q: 'Apakah sistem GMP elektronik bisa diintegrasikan dengan modul ERP gudang dan akuntansi?',
+        a: 'Ya. Di Nusa IT Solutions, sistem GMP elektronik dan modul ERP berjalan dalam arsitektur terpadu di server atau private cloud milik perusahaan Anda.',
+      },
+    ],
+    relatedLpSlug: 'farmasi-alat-kesehatan',
+    relatedLpLabel: 'Lihat Solusi ERP Farmasi & Alkes',
+  },
+];
+
+export const ARTICLE_BY_SLUG = new Map<string, ArticleEntry>(
+  ARTICLES.map((article) => [article.slug, article])
+);

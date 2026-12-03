@@ -664,7 +664,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     heroSummary:
       'Jangan biarkan stok mendekati expired menumpuk di gudang atau pelacakan batch terhambat saat audit. Satukan karantina Quality Control, aturan keluar FEFO, produksi BOM, hingga distribusi PBF dan akuntansi dalam satu sistem milik Anda.',
     description:
-      'Software ERP Farmasi & Alat Kesehatan Nusa IT Solutions mencakup pelacakan batch hulu ke hilir, FEFO, karantina Quality Control, procurement, distribusi PBF, dan akuntansi.',
+      'Software ERP Farmasi & Alkes Nusa IT Solutions menyatukan pelacakan batch hulu ke hilir, FEFO, karantina QC, distribusi PBF, dan akuntansi.',
     image: '/images/industries/farmasi-alat-kesehatan.webp',
     imageAlt: 'ERP Industri Farmasi PBF dan Alat Kesehatan Nusa IT Solutions',
     ogTitle: 'ERP Industri Farmasi & Alat Kesehatan',
@@ -1044,7 +1044,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     heroSummary:
       'Jangan biarkan biaya bengkel membengkak diam-diam dan stok sparepart hilang tanpa Work Order. Satukan riwayat servis per unit, gudang sparepart, HM/KM, BBM, hingga laba-rugi tiap alat sewa dalam satu sistem milik Anda.',
     description:
-      'Software ERP bengkel dan persewaan alat berat Nusa IT Solutions mencatat riwayat servis per nomor unit, sparepart gudang, kontrak sewa, BBM, hingga laba-rugi per alat.',
+      'Software ERP bengkel & rental alat berat Nusa IT Solutions mencatat servis per unit, stok sparepart, kontrak sewa, BBM, hingga laba-rugi alat.',
     image: '/images/industries/rental-alat-berat.webp',
     imageAlt: 'ERP Bengkel dan Persewaan Alat Berat Nusa IT Solutions pengelolaan armada excavator dan servis unit',
     ogTitle: 'ERP Bengkel & Persewaan Alat Berat',
@@ -1234,7 +1234,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     heroSummary:
       'Jangan biarkan obat kedaluwarsa, selisih depo, dan rekap jasa dokter yang lambat menggerus margin rumah sakit Anda. Satukan farmasi, alkes, billing pasien, hingga akuntansi dalam satu sistem milik Anda sendiri.',
     description:
-      'Software ERP Rumah Sakit & Healthcare Nusa IT Solutions menyatukan manajemen farmasi FEFO, procurement PBF, HR medis, billing pasien, SIMRS, dan akuntansi secara real-time.',
+      'Software ERP Rumah Sakit & Klinik Nusa IT Solutions menyatukan farmasi FEFO, procurement PBF, HR medis, billing pasien, SIMRS, dan akuntansi.',
     image: '/images/industries/rumah-sakit-healthcare.webp',
     imageAlt: 'ERP Rumah Sakit Jaringan Klinik dan Healthcare Nusa IT Solutions',
     ogTitle: 'ERP Rumah Sakit & Healthcare',
@@ -1424,7 +1424,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     heroSummary:
       'Kelola ketersediaan kavling/unit, pemesanan & cicilan KPR/in-house, kontrol RAB pembangunan proyek, hingga tagihan sewa & IPL tenant secara otomatis.',
     description:
-      'Software ERP Property & Real Estate Nusa IT Solutions mengintegrasikan penjualan unit, project cost control, tenant management, billing IPL & sewa, dan akuntansi.',
+      'Software ERP Property & Real Estate Nusa IT Solutions menyatukan penjualan unit, kontrol RAB proyek, manajemen tenant, billing IPL, dan akuntansi.',
     image: '/images/industries/property-real-estate.webp',
     imageAlt: 'ERP Property Developer Perumahan dan Manajemen Gedung Nusa IT Solutions',
     ogTitle: 'ERP Property & Real Estate',
@@ -1614,7 +1614,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     heroSummary:
       'Jangan biarkan outlet ramai tapi profit tergerus selisih bahan baku, waste dapur, dan rekonsiliasi kasir yang lambat. Satukan POS, resep BOM, central kitchen, hingga laporan laba-rugi per cabang secara real-time.',
     description:
-      'Software ERP Restoran & Jaringan F&B Nusa IT Solutions menyatukan POS kasir, Kitchen Display (KDS), kontrol resep & food cost, central kitchen, stok FEFO, hingga akuntansi multi-outlet.',
+      'Software ERP Restoran & F&B Nusa IT Solutions menyatukan POS kasir, KDS, kontrol food cost, central kitchen, stok FEFO, dan laba-rugi outlet.',
     image: '/images/industries/hospitality-pariwisata.webp',
     imageAlt: 'ERP Restoran, Kafe, Central Kitchen dan Jaringan F&B Nusa IT Solutions',
     ogTitle: 'ERP Restoran & Jaringan F&B',
@@ -1705,7 +1705,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     heroSummary:
       'Kelola perawatan armada tambang (DT, excavator, dozer), pengadaan & gudang sparepart di site, konsumsi solar/BBM, produksi hauling/barging, hingga keuangan.',
     description:
-      'Software ERP Pertambangan & Energi Nusa IT Solutions mencakup asset management, heavy equipment maintenance, sparepart site, BBM, project, dan pelaporan produksi.',
+      'Software ERP Pertambangan & Energi Nusa IT Solutions mencakup perawatan armada, stok sparepart site, kontrol BBM, hauling, dan akuntansi.',
     image: '/images/industries/pertambangan-energi.webp',
     imageAlt: 'ERP Pertambangan Kontraktor Tambang dan Energi Nusa IT Solutions',
     ogTitle: 'ERP Pertambangan & Energi',

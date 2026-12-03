@@ -3,8 +3,9 @@
 > Sistem ERP kustom & sistem GMP elektronik tervalidasi (QC Testing, Electronic Batch Record, Electronic Preventive Maintenance, Electronic Logbook, LIMS, DMS) untuk perusahaan Indonesia. 100% data dan source code terpasang di server atau private cloud milik perusahaan tanpa biaya lisensi bulanan per user.
 
 ## Halaman Utama
-- [Beranda NUSA IT SOLUTIONS](https://nusaitsolutions.com/): Profil sistem ERP kustom, 6 sistem GMP elektronik, 6 modul inti ERP, 11 sektor industri, alur implementasi 4 tahap, dan konsultasi arsitek.
-- [Katalog Semua Landing Page Produk](https://nusaitsolutions.com/lp/): Daftar lengkap 17 halaman produk per modul dan per sektor industri.
+- [Beranda NUSA IT SOLUTIONS](https://nusaitsolutions.com/): Profil sistem ERP kustom, 6 sistem GMP elektronik, 6 modul inti ERP, 12 sektor industri, alur implementasi 4 tahap, dan konsultasi arsitek.
+- [Katalog Semua Landing Page Produk](https://nusaitsolutions.com/lp/): Daftar lengkap 18 halaman produk per modul dan per sektor industri.
+- [Artikel & Panduan Implementasi ERP](https://nusaitsolutions.com/artikel/): Panduan operasional ERP rumah sakit, food cost restoran, bengkel alat berat, dan sistem GMP elektronik ALCOA+.
 
 ## 6 Sistem Operasional & GMP Elektronik
 - Quality Control Testing Management System: Pengujian kualitas bahan baku dan produk jadi sebelum rilis atau produksi.
@@ -22,7 +23,7 @@
 - [MOD-05 HR & Payroll Mesin Absensi](https://nusaitsolutions.com/lp/hrms-payroll/)
 - [MOD-06 Dashboard Bisnis Direksi (Executive BI)](https://nusaitsolutions.com/lp/executive-bi-command-center/)
 
-## 11 Solusi Sektor Industri
+## 12 Solusi Sektor Industri
 - [Industri Farmasi & Alat Kesehatan](https://nusaitsolutions.com/lp/farmasi-alat-kesehatan/)
 - [Industri Manufaktur & Pabrik](https://nusaitsolutions.com/lp/manufaktur-pabrik/)
 - [Perusahaan Distributor & Perdagangan Besar](https://nusaitsolutions.com/lp/distributor-perdagangan-besar/)
@@ -33,7 +34,14 @@
 - [Perkebunan & Agribisnis](https://nusaitsolutions.com/lp/perkebunan-agribisnis/)
 - [Property & Real Estate](https://nusaitsolutions.com/lp/property-real-estate/)
 - [Hospitality & Pariwisata](https://nusaitsolutions.com/lp/hospitality-pariwisata/)
+- [Restoran, Kafe & Jaringan F&B](https://nusaitsolutions.com/lp/restoran-kuliner/)
 - [Pertambangan & Energi](https://nusaitsolutions.com/lp/pertambangan-energi/)
+
+## Artikel & Panduan Implementasi
+- [Panduan Mengelola Stok Farmasi FEFO, Billing & Jasa Medis di ERP Rumah Sakit](https://nusaitsolutions.com/artikel/panduan-erp-rumah-sakit-stok-fefo-jasa-medis/)
+- [Cara Menekan Kebocoran Food Cost & Selisih Bahan Baku di Jaringan Restoran](https://nusaitsolutions.com/artikel/cara-kontrol-food-cost-restoran-multi-outlet/)
+- [Cara Mencegah Kebocoran Sparepart & Biaya Bengkel pada Bisnis Rental Alat Berat](https://nusaitsolutions.com/artikel/kontrol-sparepart-bengkel-dan-alat-berat-per-unit/)
+- [Memahami 6 Sistem GMP Elektronik & Prinsip Integritas Data ALCOA+ untuk Industri Farmasi](https://nusaitsolutions.com/artikel/panduan-sistem-gmp-elektronik-alcoa-plus-farmasi/)
 
 ## Kontak Resmi
 - Badan Hukum: PT NUSA IT SOLUTIONS

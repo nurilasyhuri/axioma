@@ -1,0 +1,103 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { ARTICLES } from '@/data/articles';
+import { SITE_CONFIG } from '@/data/site.config';
+
+const siteOrigin = (import.meta.env.SITE || SITE_CONFIG.domain).replace(/\/+$/, '');
+
+const artikelIndexGraph: Record<string, unknown>[] = [
+  {
+    '@type': 'CollectionPage',
+    '@id': `${siteOrigin}/artikel/#collection`,
+    url: `${siteOrigin}/artikel/`,
+    name: `Artikel & Panduan Implementasi ERP & GMP - ${SITE_CONFIG.brandName}`,
+    description:
+      'Kumpulan panduan teknis dan strategi implementasi ERP kustom, farmasi FEFO, food cost restoran, alat berat, dan sistem GMP elektronik ALCOA+.',
+    inLanguage: 'id-ID',
+    isPartOf: { '@id': `${siteOrigin}/#website` },
+  },
+  {
+    '@type': 'ItemList',
+    '@id': `${siteOrigin}/artikel/#itemlist`,
+    numberOfItems: ARTICLES.length,
+    itemListElement: ARTICLES.map((article, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: article.h1,
+      url: `${siteOrigin}/artikel/${article.slug}/`,
+    })),
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${siteOrigin}/artikel/#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: 'Artikel & Panduan ERP', item: `${siteOrigin}/artikel/` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`Artikel & Panduan Implementasi ERP - ${SITE_CONFIG.brandName}`}
+  description="Panduan praktis implementasi ERP kustom, stok farmasi FEFO, kontrol food cost restoran, bengkel alat berat, dan sistem GMP elektronik ALCOA+."
+  extraGraph={artikelIndexGraph}
+>
+  <section class="py-12 sm:py-16 bg-[#081224] border-b border-[#CBD5E1]/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <p class="text-xs font-mono uppercase tracking-wider text-[#60A5FA] font-semibold">
+        Artikel &amp; Panduan Operasional
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-heading font-extrabold text-[#F8FAFC] tracking-tight">
+        Panduan Implementasi ERP &amp; GMP Elektronik
+      </h1>
+      <p class="text-sm sm:text-base text-[#CBD5E1] max-w-2xl leading-relaxed">
+        Rangkuman praktik operasional terbaik untuk manajemen stok, kontrol biaya per unit, dan integritas data di perusahaan Indonesia.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-12 sm:py-16 bg-[#0C1A33]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {ARTICLES.map((article) => (
+          <a
+            href={`/artikel/${article.slug}/`}
+            class="group rounded-2xl bg-[#132647] border border-[#CBD5E1]/20 overflow-hidden hover:border-[#60A5FA]/70 transition-colors flex flex-col justify-between"
+          >
+            <div>
+              <div class="aspect-[16/9] w-full overflow-hidden bg-[#081224]">
+                <img
+                  src={article.image}
+                  alt={article.imageAlt}
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <div class="p-6 space-y-3">
+                <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-[#60A5FA]">
+                  <span>{article.category}</span>
+                  <span class="text-[#94A3B8]">·</span>
+                  <span class="text-[#CBD5E1]">{article.readingTime}</span>
+                </div>
+                <h2 class="text-lg sm:text-xl font-heading font-bold text-[#F8FAFC] group-hover:text-[#93C5FD] transition-colors leading-snug">
+                  {article.h1}
+                </h2>
+                <p class="text-sm text-[#CBD5E1] leading-relaxed">
+                  {article.description}
+                </p>
+              </div>
+            </div>
+            <div class="px-6 py-4 border-t border-[#CBD5E1]/15 flex items-center justify-between text-xs font-mono">
+              <span class="text-[#94A3B8]">Diperbarui {article.updatedAt}</span>
+              <span class="text-[#60A5FA] font-semibold">Baca Panduan →</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

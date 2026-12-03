@@ -43,15 +43,42 @@ const jsonLd = {
       },
     },
     {
+      '@type': 'WebSite',
+      '@id': `${siteOrigin}/#website`,
+      url: `${siteOrigin}/`,
+      name: SITE_CONFIG.brandName,
+      inLanguage: 'id-ID',
+      publisher: { '@id': `${siteOrigin}/#organization` },
+    },
+    {
+      '@type': 'WebPage',
+      '@id': canonical,
+      url: canonical,
+      name: entry.title,
+      description: entry.description,
+      inLanguage: 'id-ID',
+      isPartOf: { '@id': `${siteOrigin}/#website` },
+      about: { '@id': `${canonical}#software` },
+      primaryImageOfPage: `${siteOrigin}${ogImage}`,
+    },
+    {
       '@type': 'SoftwareApplication',
       '@id': `${canonical}#software`,
       name: entry.title,
       applicationCategory: 'BusinessApplication',
+      applicationSubCategory: entry.kicker,
       operatingSystem: 'Linux, Windows Server, Private Cloud',
       description: entry.description,
       url: canonical,
       image: `${siteOrigin}${ogImage}`,
+      inLanguage: 'id-ID',
+      featureList: entry.coreFeatures.map((feat) => feat.title),
       provider: { '@id': `${siteOrigin}/#organization` },
+      offers: {
+        '@type': 'Offer',
+        priceCurrency: 'IDR',
+        availability: 'https://schema.org/InStock',
+      },
     },
   ],
 };
@@ -298,6 +325,9 @@ const jsonLd = {
         </a>
         <a href="/lp/" class="font-medium underline underline-offset-4" style="color: var(--nc-footer-ink);">
           Semua Landing Page Produk
+        </a>
+        <a href="/artikel/" class="font-medium underline underline-offset-4" style="color: var(--nc-footer-ink);">
+          Artikel &amp; Panduan ERP
         </a>
       </div>
     </div>

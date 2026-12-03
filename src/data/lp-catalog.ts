@@ -1606,6 +1606,97 @@ export const LP_CATALOG: LpProductEntry[] = [
       'Sampaikan jumlah outlet, konsep dapur pusat, atau kamar hotel Anda. Tim Nusa IT Solutions siap menyiapkan demo khusus.',
   },
   {
+    slug: 'restoran-kuliner',
+    group: 'industri',
+    kicker: 'Industri · Restoran & F&B',
+    title: 'ERP Restoran, Kafe & Jaringan F&B Multi-Outlet - Nusa IT Solutions',
+    h1: 'Kendalikan Food Cost, Dapur Pusat & Profit Setiap Outlet Restoran',
+    heroSummary:
+      'Jangan biarkan outlet ramai tapi profit tergerus selisih bahan baku, waste dapur, dan rekonsiliasi kasir yang lambat. Satukan POS, resep BOM, central kitchen, hingga laporan laba-rugi per cabang secara real-time.',
+    description:
+      'Software ERP Restoran & Jaringan F&B Nusa IT Solutions menyatukan POS kasir, Kitchen Display (KDS), kontrol resep & food cost, central kitchen, stok FEFO, hingga akuntansi multi-outlet.',
+    image: '/images/industries/hospitality-pariwisata.webp',
+    imageAlt: 'ERP Restoran, Kafe, Central Kitchen dan Jaringan F&B Nusa IT Solutions',
+    ogTitle: 'ERP Restoran & Jaringan F&B',
+    ogHook: 'Jaga rasio food cost, potong stok resep otomatis dari POS, dan pantau laba-rugi tiap outlet.',
+    ogBadge: 'Multi-Outlet F&B',
+    waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo ERP Restoran & Jaringan F&B.',
+    painHeading: 'Outlet selalu ramai, tapi kenapa margin restoran terasa tipis?',
+    painPoints: [
+      'Pemakaian bahan baku di dapur dan bar tidak terpotong otomatis sesuai resep (BOM) saat kasir mencetak struk, sehingga selisih stok baru ketahuan di akhir bulan.',
+      'Setoran tunai, QRIS, EDC, dan order aplikasi pesan-antar di banyak cabang sering selisih dan menguras waktu tim finance untuk rekonsiliasi.',
+      'Permintaan bahan dari outlet ke central kitchen masih lewat chat manual — rawan salah kirim, overstock, atau bahan segar keburu rusak.',
+    ],
+    featuresHeading: 'Dirancang Khusus untuk Ritme Cepat Dapur & Kasir F&B',
+    featuresIntro:
+      'Dari restoran keluarga, kafe multi-cabang, hingga central kitchen dan cloud kitchen — semua terpantau dalam satu sistem.',
+    coreFeatures: [
+      {
+        icon: 'tools-kitchen-2',
+        title: 'POS Kasir, KDS & Potong Stok Resep Otomatis',
+        desc: 'Setiap porsi yang terjual di kasir langsung diteruskan ke layar dapur (KDS) dan memotong saldo bahan baku sesuai gramasi resep standar.',
+      },
+      {
+        icon: 'building-warehouse',
+        title: 'Central Kitchen & Distribusi Antar Outlet',
+        desc: 'Kelola PO supplier, produksi bahan setengah jadi di dapur pusat, hingga pengiriman ke tiap cabang dengan HPP transfer yang akurat.',
+      },
+      {
+        icon: 'chart-pie',
+        title: 'Kontrol Food Cost, Waste & Variance Dapur',
+        desc: 'Bandingkan pemakaian bahan teoretis dari resep terhadap hasil stock opname fisik untuk mendeteksi kebocoran dan waste lebih cepat.',
+      },
+      {
+        icon: 'calculator',
+        title: 'Rekonsiliasi Settlement & Laba-Rugi per Cabang',
+        desc: 'Cocokkan mutasi tunai, QRIS, EDC, pajak PB1, dan service charge otomatis — pantau performa tiap outlet kapan saja tanpa menunggu tutup buku.',
+      },
+    ],
+    workflowHeading: 'Alur Kerja Terpadu dari Belanja Bahan hingga Laporan Owner',
+    workflowIntro: 'Membuat tim dapur, kasir, gudang pusat, dan keuangan bergerak rapi tanpa input ganda.',
+    workflowSteps: [
+      { code: '01', title: 'Belanja Bahan & Produksi Central Kitchen', detail: 'Bahan baku masuk gudang pusat dengan kontrol harga supplier, batch, dan tanggal kedaluwarsa (FEFO).' },
+      { code: '02', title: 'Distribusi Rapi ke Tiap Outlet', detail: 'Cabang mengajukan permintaan stok lewat sistem dan menerima pengiriman sesuai kuota yang disetujui.' },
+      { code: '03', title: 'Transaksi POS & Potong Gramasi Resep', detail: 'Order dine-in, takeaway, maupun delivery langsung memotong stok bahan outlet secara real-time.' },
+      { code: '04', title: 'Audit Food Cost & Laba per Cabang', detail: 'Selisih bahan, biaya promo, PB1, hingga profit bersih tiap outlet tersaji otomatis di dashboard.' },
+    ],
+    mockup: {
+      barTitle: 'NUSA IT · Restaurant & F&B ERP',
+      barCode: 'FNB-POS',
+      entityTitle: 'Ringkasan Outlet & Central Kitchen',
+      entitySubtitle: 'POS Live · Food Cost · Audit Stok',
+      badgeText: 'Food Cost 29.4%',
+      rows: [
+        { title: 'Rekonsiliasi Settlement 8 Outlet', detail: 'Tunai, QRIS, EDC & Delivery cocok dengan mutasi bank', status: 'Balanced' },
+        { title: 'Audit Pemakaian Dapur (BOM)', detail: 'Variance protein & kopi antar cabang dalam batas aman', status: 'Terkendali' },
+        { title: 'Kirim Bahan dari Central Kitchen', detail: '14 item saus & adonan siap kirim ke cabang pagi ini', status: 'Siap Kirim' },
+      ],
+      disclaimer: 'Ilustrasi modul restoran & F&B. Angka food cost dan outlet di atas adalah contoh.',
+    },
+    connectedModules: CORE_CONNECTED_MODULES,
+    faqs: [
+      {
+        q: 'Apakah kasir POS tetap bisa berjalan jika internet di outlet putus sementara?',
+        a: 'Ya. POS mendukung mode offline lokal sementara dan otomatis melakukan sinkronisasi begitu koneksi internet kembali stabil.',
+      },
+      {
+        q: 'Apakah bisa menghitung food cost per menu dan memantau selisih resep?',
+        a: 'Bisa. Anda dapat memantau HPP resep tiap menu, dampak promo/diskon terhadap margin, serta selisih pemakaian teoretis vs fisik.',
+      },
+      {
+        q: 'Apakah mendukung pajak restoran (PB1), service charge, dan split bill?',
+        a: 'Ya. PB1, PPN, service charge, split bill, hingga pemisahan metode bayar otomatis tercatat di struk dan jurnal akuntansi.',
+      },
+      {
+        q: 'Apakah ada biaya langganan bulanan per outlet atau per kasir?',
+        a: 'Tidak ada. Sistem terpasang di server perusahaan Anda sendiri tanpa biaya lisensi per user maupun per cabang.',
+      },
+    ],
+    ctaHeading: 'Siap Jaga Margin & Kendalikan Semua Outlet Restoran Anda?',
+    ctaSummary:
+      'Ceritakan jumlah outlet, konsep menu, dan alur dapur pusat Anda. Tim Nusa IT Solutions siap mendemokan sistem yang paling pas untuk bisnis F&B Anda.',
+  },
+  {
     slug: 'pertambangan-energi',
     group: 'industri',
     kicker: 'Industri · Pertambangan & Energi',

@@ -207,8 +207,17 @@ export const INDUSTRY_VERTICALS: IndustryVertical[] = [
     title: 'Hospitality & Pariwisata',
     slug: 'hospitality-pariwisata',
     badge: 'Hospitality & Pariwisata',
-    targetBusiness: 'Hotel & resort, jaringan restoran multi-outlet, perusahaan travel/tur wisata, dan pengelola venue/event space.',
-    systemOffered: 'Hotel Management, Reservasi Kamar, POS Cloud Kasir Resto, HR Shift Kerja, Inventory Bahan Baku, dan Finance.',
+    targetBusiness: 'Hotel & resort, pengelola villa, perusahaan travel/tur wisata, dan pengelola venue/event space.',
+    systemOffered: 'Hotel Management, Reservasi Kamar, Housekeeping & Banquet, HR Shift Kerja, Inventory Bahan Baku, dan Finance.',
+    image: '/images/industries/hospitality-pariwisata.webp'
+  },
+  {
+    id: 'ind-restaurant',
+    title: 'Restoran, Kafe & Jaringan F&B',
+    slug: 'restoran-kuliner',
+    badge: 'Restoran & F&B',
+    targetBusiness: 'Jaringan restoran multi-outlet, kafe, central kitchen, katering korporat, cloud kitchen, dan franchise kuliner.',
+    systemOffered: 'POS Kasir & Kitchen Display (KDS), Kontrol Resep & Food Cost Otomatis, Central Kitchen Distribution, Stok Bahan Baku FEFO, dan Laporan Laba-Rugi per Outlet.',
     image: '/images/industries/hospitality-pariwisata.webp'
   },
   {

@@ -71,16 +71,16 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
   @tailwind utilities;
 
   :root {
-    --nc-outer: #050c18;
+    --nc-outer: #081224;
     --nc-hero: #081224;
     --nc-surface: #0c1a33;
-    --nc-surface-card: #132647;
+    --nc-surface-card: #0f203c;
     --nc-surface-alt: #0a162b;
     --nc-ink: #f8fafc;
     --nc-ink-muted: #cbd5e1;
     --nc-accent: #2563eb;
     --nc-accent-light: #60a5fa;
-    --nc-border: rgba(203, 213, 225, 0.2);
+    --nc-border: rgba(203, 213, 225, 0.16);
   }
 
   html {
@@ -120,18 +120,28 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
 
   .nc-shell {
     width: 100%;
-    max-width: 480px;
     min-height: 100dvh;
-    margin-inline: auto;
-    background-color: var(--nc-surface);
+    background-color: var(--nc-hero);
     color: var(--nc-ink);
-    border-inline: 1px solid rgba(203, 213, 225, 0.14);
+  }
+
+  .nc-container {
+    width: 100%;
+    max-width: 72rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .nc-container {
+      padding-inline: 2rem;
+    }
   }
 
   .nc-card {
     background-color: var(--nc-surface-card);
     border: 1px solid var(--nc-border);
-    border-radius: 10px;
+    border-radius: 16px;
   }
 
   .nc-btn-primary {
@@ -140,8 +150,8 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     justify-content: center;
     gap: 0.5rem;
     min-height: 48px;
-    padding: 0.75rem 1.25rem;
-    border-radius: 8px;
+    padding: 0.75rem 1.375rem;
+    border-radius: 12px;
     background-color: var(--nc-accent);
     color: #ffffff;
     font-weight: 600;
@@ -149,11 +159,11 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     line-height: 1.25;
     text-decoration: none;
     border: 1px solid rgba(147, 197, 253, 0.35);
-    transition: opacity 150ms ease;
+    transition: background-color 180ms ease, transform 180ms ease;
   }
 
   .nc-btn-primary:hover {
-    opacity: 0.92;
+    background-color: #1d4ed8;
   }
 
   .nc-btn-secondary {
@@ -161,21 +171,22 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    min-height: 46px;
-    padding: 0.625rem 1rem;
-    border-radius: 8px;
-    border: 1px solid rgba(203, 213, 225, 0.3);
-    background-color: #132647;
+    min-height: 48px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 12px;
+    border: 1px solid rgba(203, 213, 225, 0.28);
+    background-color: rgba(15, 32, 60, 0.75);
     color: #f8fafc;
     font-weight: 600;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     line-height: 1.25;
     text-decoration: none;
-    transition: border-color 150ms ease;
+    transition: border-color 180ms ease, background-color 180ms ease;
   }
 
   .nc-btn-secondary:hover {
     border-color: #60a5fa;
+    background-color: #132647;
   }
 
   .nc-btn-white {
@@ -183,20 +194,20 @@ const safeJsonLd = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    min-height: 48px;
-    padding: 0.75rem 1.25rem;
-    border-radius: 8px;
+    min-height: 52px;
+    padding: 0.875rem 1.75rem;
+    border-radius: 12px;
     background-color: #f8fafc;
     color: #081224;
     font-weight: 700;
-    font-size: 0.95rem;
+    font-size: 1rem;
     line-height: 1.25;
     text-decoration: none;
-    transition: opacity 150ms ease;
+    transition: background-color 180ms ease, transform 180ms ease;
   }
 
   .nc-btn-white:hover {
-    opacity: 0.93;
+    background-color: #e2e8f0;
   }
 
   details.nc-faq > summary {

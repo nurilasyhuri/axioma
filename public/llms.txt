@@ -18,7 +18,7 @@
 ## 6 Modul Inti ERP
 - [MOD-01 Manajemen Gudang & WMS Barcode](https://nusaitsolutions.com/lp/supply-chain-wms/)
 - [MOD-02 Penjualan B2B & Kontrol Piutang](https://nusaitsolutions.com/lp/b2b-distribution/)
-- [MOD-03 Akuntansi & Pajak Indonesia (PSAK, e-Faktur, PPh 21 TER)](https://nusaitsolutions.com/lp/finance-controlling/)
+- [MOD-03 Akuntansi & Keuangan Indonesia (PSAK, PPh 21 TER)](https://nusaitsolutions.com/lp/finance-controlling/)
 - [MOD-04 Produksi Pabrik & Hitung HPP (BOM)](https://nusaitsolutions.com/lp/manufacturing-mrp/)
 - [MOD-05 HR & Payroll Mesin Absensi](https://nusaitsolutions.com/lp/hrms-payroll/)
 - [MOD-06 Dashboard Bisnis Direksi (Executive BI)](https://nusaitsolutions.com/lp/executive-bi-command-center/)

@@ -76,7 +76,7 @@ export const CORE_CONNECTED_MODULES: LpConnectedModule[] = [
   { icon: 'shopping-cart', name: 'Pembelian & Supplier', desc: 'PR ke PO vendor terhubung hutang & penerimaan.' },
   { icon: 'truck', name: 'Penjualan B2B & Pengiriman', desc: 'SO, surat jalan, kontrol plafon piutang & retur.' },
   { icon: 'building-factory-2', name: 'Produksi & HPP (BOM)', desc: 'Formula racikan, WIP, dan kalkulasi HPP per batch.' },
-  { icon: 'calculator', name: 'Akuntansi & Coretax', desc: 'Jurnal otomatis PSAK, arus kas, e-Faktur & PPh 21.' },
+  { icon: 'calculator', name: 'Akuntansi & Keuangan', desc: 'Jurnal otomatis PSAK, arus kas, rekonsiliasi & PPh 21.' },
   { icon: 'users', name: 'HR & Payroll Absensi', desc: 'Tarik mesin fingerprint/GPS, lembur & slip gaji PDF.' },
   { icon: 'chart-bar', name: 'Dashboard Direksi', desc: 'Omzet, margin laba, stok kritis & piutang live.' },
 ];
@@ -258,7 +258,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       },
       {
         q: 'Apakah terhubung langsung dengan modul gudang dan pajak?',
-        a: 'Ya. Setiap surat jalan langsung memotong stok WMS dan faktur penjualan siap diekspor ke format e-Faktur/Coretax.',
+        a: 'Ya. Setiap surat jalan langsung memotong stok WMS dan faktur penjualan otomatis terjurnal ke buku besar akuntansi serta rekap PPN.',
       },
       {
         q: 'Bisakah mengatur harga berbeda untuk tiap cabang atau kota?',
@@ -277,7 +277,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     slug: 'finance-controlling',
     group: 'modul',
     kicker: 'MOD-03 · Akuntansi & Pajak',
-    title: 'ERP Akuntansi PSAK & Pajak Indonesia (e-Faktur/Coretax) - Nusa IT Solutions',
+    title: 'ERP Akuntansi PSAK & Keuangan Perusahaan - Nusa IT Solutions',
     h1: 'Akuntansi & Pajak Indonesia: Laporan Laba-Rugi Siap Setiap Hari',
     heroSummary:
       'Semua transaksi pembelian, penjualan, mutasi stok, biaya proyek, dan penggajian langsung terjurnal otomatis ke buku besar sesuai standar akuntansi Indonesia.',
@@ -286,7 +286,7 @@ export const LP_CATALOG: LpProductEntry[] = [
     image: '/images/hero/hero-industrial-bg.webp',
     imageAlt: 'Modul Akuntansi dan Pajak Indonesia Nusa IT Solutions laporan laba rugi real-time',
     ogTitle: 'ERP Akuntansi PSAK & Pajak Indonesia',
-    ogHook: 'Jurnal otomatis dari operasional, rekonsiliasi rekening koran, dan format siap e-Faktur & PPh 21.',
+    ogHook: 'Jurnal otomatis dari operasional, rekonsiliasi rekening koran, dan laporan laba rugi PSAK real-time.',
     ogBadge: 'Closing Buku Harian',
     waMessage: 'Halo Lead Architect Nusa IT Solutions, kami ingin konsultasi & demo Modul MOD-03 Akuntansi & Pajak Indonesia.',
     painHeading: 'Kenapa laporan keuangan baru selesai minggu ketiga bulan berikutnya',
@@ -311,7 +311,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       },
       {
         icon: 'file-invoice',
-        title: 'Siap e-Faktur, Coretax & PPh 21/23',
+        title: 'Rekap PPN, PPh 21 TER & PPh 23 Otomatis',
         desc: 'Mendukung manajemen faktur pajak keluaran-masukan, bukti potong PPh 23, dan ekspor data pelaporan.',
       },
       {
@@ -357,7 +357,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       },
       {
         q: 'Bagaimana dukungan terhadap pajak di Indonesia?',
-        a: 'Sistem mendukung perhitungan PPN, PPh 21 TER, PPh 23, PPh Final, serta format ekspor e-Faktur/Coretax.',
+        a: 'Sistem mendukung perhitungan PPN, PPh 21 TER, PPh 23, dan PPh Final serta laporan rekapitulasi keuangan internal perusahaan.',
       },
       {
         q: 'Apakah bisa memisahkan pembukuan antar PT dalam satu grup?',
@@ -928,8 +928,8 @@ export const LP_CATALOG: LpProductEntry[] = [
         a: 'Sistem mendukung skema harga berbeda per cabang, wilayah, maupun segmen pelanggan.',
       },
       {
-        q: 'Apakah faktur pajak dan PPN bisa dibuat langsung?',
-        a: 'Ya. Data faktur penjualan siap diekspor ke format pelaporan e-Faktur/Coretax.',
+        q: 'Apakah pencatatan PPN dan faktur penjualan otomatis terjurnal?',
+        a: 'Ya. Setiap faktur penjualan dan PPN otomatis tercatat dan terjurnal langsung ke modul akuntansi PSAK.',
       },
       {
         q: 'Apakah ada batasan jumlah user admin dan sales?',
@@ -1079,7 +1079,7 @@ export const LP_CATALOG: LpProductEntry[] = [
       {
         icon: 'database',
         title: 'Laba-Rugi per Alat & Server Milik Sendiri',
-        desc: 'Terhubung langsung ke pembelian sparepart dan akuntansi PSAK/Coretax untuk melihat profit tiap unit — tanpa biaya langganan per user.',
+        desc: 'Terhubung langsung ke pembelian sparepart dan akuntansi PSAK untuk melihat profit tiap unit — tanpa biaya langganan per user.',
       },
     ],
     workflowHeading: 'Dari Unit Masuk Bengkel hingga Laba-Rugi per Alat',

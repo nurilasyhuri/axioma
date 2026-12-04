@@ -60,14 +60,14 @@ export const ERP_MODULES: ERPModule[] = [
     code: 'MOD-03',
     title: 'Akuntansi & Pajak Indonesia',
     category: 'Finance',
-    tagline: 'Laporan laba rugi real-time & e-Faktur siap lapor',
+    tagline: 'Laporan laba rugi real-time & jurnal otomatis PSAK',
     description: 'Semua transaksi penjualan, pembelian, dan stok langsung terjurnal otomatis ke buku besar tanpa rekap ulang di Excel.',
     highlightStats: 'Closing Buku Harian',
     image: '/images/hero/hero-industrial-bg.webp',
     features: [
       'Jurnal umum otomatis dari mutasi operasional',
       'Rekonsiliasi rekening koran bank otomatis',
-      'Export format siap impor e-Faktur & PPh 21'
+      'Perhitungan PPN & PPh 21 TER otomatis siap rekap'
     ]
   },
   {

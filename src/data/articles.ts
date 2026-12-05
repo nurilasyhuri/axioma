@@ -248,6 +248,57 @@ export const ARTICLES: ArticleEntry[] = [
     relatedLpSlug: 'farmasi-alat-kesehatan',
     relatedLpLabel: 'Lihat Solusi ERP Farmasi & Alkes',
   },
+  {
+    slug: "erp-manufaktur-mrp-hpp-produksi-real-time-jakarta-jabodetabek",
+    category: "Manufaktur & Pabrik",
+    title: "ERP Manufaktur: Kontrol BOM, MRP & HPP Produksi Perusahaan di Jakarta & Jabodetabek",
+    description: "Panduan implementasi mengelola Bill of Materials (BOM), jadwal produksi MRP, dan perhitungan HPP aktual per batch pabrik pada sistem ERP terintegrasi untuk perusahaan di Jakarta & Jabodetabek (Koridor Industri Cikarang, Karawang & Tangerang).",
+    h1: "ERP Manufaktur: Kontrol BOM, MRP & HPP Produksi untuk Bisnis di Jakarta & Jabodetabek",
+    publishedAt: '2026-12-05',
+    updatedAt: '2026-12-05',
+    readingTime: '5 menit baca',
+    author: 'Tim Arsitek Sistem Nusa IT Solutions',
+    image: "/images/industries/pabrik-manufaktur.webp",
+    imageAlt: "Sistem ERP manufaktur untuk kontrol BOM, MRP, dan HPP pabrik untuk bisnis di Jakarta & Jabodetabek",
+    quickAnswer: "ERP manufaktur menyatukan Bill of Materials (BOM), perencanaan bahan baku (MRP), pemakaian jam mesin, dan akuntansi biaya dalam satu sistem. Perusahaan dapat memantau selisih biaya standar vs aktual per batch produksi secara real-time tanpa menunggu tutup buku akhir bulan. Pendekatan ini sangat relevan bagi operasional kantor pusat grup usaha, pabrik manufaktur, dan jaringan distribusi nasional di kawasan Jakarta & Jabodetabek.",
+    keyTakeaways: [
+      "Gunakan BOM multi-level agar pemakaian bahan baku dan sub-assembly tercatat otomatis saat Work Order dirilis.",
+      "Hubungkan hasil produksi (Finished Goods) langsung ke modul gudang WMS dan jurnal HPP akuntansi.",
+      "Pantau scrap, rework, dan downtime mesin per lini produksi untuk menekan pemborosan biaya."
+],
+    sections: [
+      {
+            "heading": "Tantangan Operasional Perusahaan di Jakarta & Jabodetabek",
+            "paragraphs": [
+                  "Perusahaan yang berkembang di Jakarta & Jabodetabek (Koridor Industri Cikarang, Karawang & Tangerang) umumnya mengoperasikan kantor pusat grup usaha, pabrik manufaktur, dan jaringan distribusi nasional. Ketika volume transaksi meningkat, pemisahan antara sistem gudang, penjualan, dan akuntansi sering menimbulkan keterlambatan laporan serta selisih data antar divisi.",
+                  "Dengan arsitektur ERP terpadu yang dapat dipasang di server lokal maupun private cloud perusahaan, seluruh cabang dan unit usaha bekerja di atas satu sumber data yang konsisten."
+            ]
+      },
+      {
+            "heading": "Menghitung HPP Aktual Produksi Tanpa Menunggu Akhir Bulan",
+            "paragraphs": [
+                  "Tanpa integrasi antara lantai produksi dan keuangan, perhitungan Harga Pokok Produksi (HPP) sering baru selesai dua minggu setelah bulan berakhir. Dengan ERP terpadu, setiap pemakaian material dari gudang, alokasi tenaga kerja langsung, dan overhead mesin otomatis membentuk kartu biaya produksi per Work Order."
+            ],
+            "bullets": [
+                  "Pelacakan bahan baku per nomor batch/lot dari penerimaan supplier hingga barang jadi.",
+                  "Perhitungan otomatis Material Requirement Planning (MRP) berdasarkan sales order dan stok minimum.",
+                  "Rekonsiliasi selisih pemakaian material standar vs aktual langsung di dashboard manajemen."
+            ]
+      }
+],
+    faqs: [
+      {
+            "q": "Apakah sistem ERP ini bisa disesuaikan dengan alur kerja perusahaan kami di Jakarta & Jabodetabek?",
+            "a": "Ya. Arsitektur sistem dirancang modular dan dapat dikustomisasi mengikuti SOP persetujuan, struktur cabang, serta format laporan manajemen perusahaan Anda."
+      },
+      {
+            "q": "Bagaimana keamanan data perusahaan jika menggunakan sistem ERP terintegrasi?",
+            "a": "Sistem mendukung instalasi on-premise di server internal maupun private cloud milik perusahaan Anda sendiri dengan kontrol hak akses per peran dan audit log lengkap."
+      }
+],
+    relatedLpSlug: "rumah-sakit-healthcare",
+    relatedLpLabel: "Konsultasi Arsitektur ERP Enterprise",
+  },
 ];
 
 export const ARTICLE_BY_SLUG = new Map<string, ArticleEntry>(

@@ -9,6 +9,12 @@ import Icon from '@/components/Icon.astro';
   title={`Sistem ERP Kustom & GMP Elektronik Indonesia - ${SITE_CONFIG.brandName}`}
   description="Sistem ERP kustom & GMP elektronik Indonesia (QC Testing, EBR, LIMS, WMS, Akuntansi). 100% data milik Anda tanpa biaya per user."
 >
+  <!-- QS. Sad: 54 -->
+  <p class="text-center text-xs sm:text-sm text-neutral-700 bg-white border-b border-neutral-200/70 py-2 px-4">
+    <span dir="rtl" lang="ar" class="font-serif text-sm sm:text-base text-neutral-900">إِنَّ هَٰذَا لَرِزْقُنَا مَا لَهُۥ مِن نَّفَادٍ</span>
+    <span class="mx-1.5 text-neutral-400">·</span>
+    <span>Sesungguhnya ini adalah benar-benar rezeki dari Kami yang tiada habis-habisnya. (QS. Sad: 54)</span>
+  </p>
   <!-- HERO SECTION (Midnight Navy + Electric Blue + Platinum Silver — Exact Layout) -->
   <section class="relative pt-10 pb-16 sm:pt-16 sm:pb-20 min-h-[580px] sm:min-h-[640px] lg:min-h-[680px] flex flex-col justify-between overflow-hidden bg-[#081224] border-b border-[#CBD5E1]/20">
     <!-- Cinematic Hero Image with Targeted Midnight Navy Vignette -->
@@ -491,6 +497,7 @@ import Icon from '@/components/Icon.astro';
 
     </div>
   </section>
+
 </BaseLayout>
 
 <script define:vars={{ whatsappNumber: SITE_CONFIG.contact.whatsapp }}>

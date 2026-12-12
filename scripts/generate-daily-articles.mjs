@@ -2,6 +2,123 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "rumah-sakit|farmasi|klinik|medis|gmp|apotek",
+    "section": {
+      "heading": "Jasa Pembuatan Software ERP Rumah Sakit, Farmasi & Harga Implementasi",
+      "paragraphs": [
+        "Membutuhkan jasa pembuatan software ERP rumah sakit, vendor SIMRS & ERP farmasi, atau sistem integrasi stok FEFO, jasa medis, dan akuntansi? Kami menyediakan pengembangan software ERP custom yang patuh regulasi, aman (on-premise/private cloud), dan siap terintegrasi lintas unit."
+      ],
+      "bullets": [
+        "Jasa Pembuatan & Kustomisasi ERP Rumah Sakit, Klinik & Industri Farmasi (GMP/FEFO).",
+        "Integrasi Modul Farmasi, Billing, Jasa Medis, Pengadaan & Laporan Keuangan Real-Time.",
+        "Demo Sistem, Konsultasi Arsitektur & Estimasi Harga Implementasi ERP Transparan."
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Berapa biaya jasa pembuatan dan implementasi software ERP rumah sakit atau farmasi?",
+        "a": "Biaya implementasi ditentukan oleh jumlah modul aktif, jumlah cabang/unit, kebutuhan integrasi (BPJS/LIS/alat), dan skema deployment on-premise atau private cloud. Hubungi tim kami untuk sesi demo dan estimasi RAB."
+      },
+      {
+        "q": "Apakah tersedia layanan pendampingan migrasi data dan pelatihan staf saat go-live?",
+        "a": "Ya, setiap paket implementasi mencakup migrasi data master, pelatihan pengguna per departemen, serta dukungan teknis SLA purnajual."
+      }
+    ]
+  },
+  {
+    "pattern": "restoran|fnb|f&b|kuliner|cafe|kitchen",
+    "section": {
+      "heading": "Jasa Pembuatan Software ERP Restoran, Central Kitchen & Multi-Outlet",
+      "paragraphs": [
+        "Sedang mencari vendor software ERP restoran dan F&B untuk mengontrol food cost, central kitchen, resep (BOM), hingga laporan laba rugi multi-cabang? Tim kami melayani jasa pembuatan dan implementasi ERP F&B custom yang terhubung langsung dengan POS dan gudang."
+      ],
+      "bullets": [
+        "Jasa Pembuatan Software ERP F&B, Central Kitchen & Manajemen Stok Bahan Baku.",
+        "Otomasi Perhitungan Food Cost, Variance Bahan, Purchasing & Konsolidasi Multi-Outlet.",
+        "Penawaran Harga Implementasi Fleksibel sesuai skala bisnis kuliner dan jumlah cabang."
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Berapa harga jasa pembuatan atau langganan software ERP restoran multi-cabang?",
+        "a": "Harga disesuaikan dengan jumlah outlet, kebutuhan modul central kitchen, integrasi POS, dan kustomisasi laporan manajemen. Jadwalkan demo untuk mendapatkan penawaran resmi."
+      },
+      {
+        "q": "Apakah sistem ERP F&B dapat diintegrasikan dengan mesin kasir POS yang sudah berjalan?",
+        "a": "Ya, arsitektur ERP kami mendukung integrasi API dengan berbagai sistem POS, e-commerce, maupun layanan akuntansi dan perbankan."
+      }
+    ]
+  },
+  {
+    "pattern": "bengkel|alat-berat|workshop|armada|fleet",
+    "section": {
+      "heading": "Jasa Pembuatan Software ERP Bengkel, Manajemen Armada & Alat Berat",
+      "paragraphs": [
+        "Butuh jasa pembuatan software ERP bengkel dan alat berat untuk melacak Work Order, pemakaian spare part, preventive maintenance (HM/KM), hingga penagihan sewa unit? Kami menghadirkan solusi ERP operasional custom untuk perusahaan kontraktor dan rental alat berat."
+      ],
+      "bullets": [
+        "Jasa Pengembangan ERP Workshop, Tracking Work Order & Kontrol Stok Spare Part.",
+        "Monitoring Biaya Perawatan per Unit, Jadwal Servis Berkala & Profitabilitas Proyek.",
+        "Konsultasi Kebutuhan, Demo Live & Estimasi Biaya Implementasi Software ERP."
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Berapa lama proses implementasi dan biaya jasa pembuatan ERP bengkel/alat berat?",
+        "a": "Durasi implementasi berkisar antara beberapa minggu hingga beberapa bulan tergantung jumlah modul dan kompleksitas alur kerja. Kami menyusun timeline serta rincian biaya sebelum proyek dimulai."
+      },
+      {
+        "q": "Apakah tim teknisi lapangan bisa mengakses Work Order dari perangkat mobile?",
+        "a": "Ya, sistem mendukung akses berbasis web responsif maupun aplikasi lapangan untuk pencatatan progres pekerjaan dan pemakaian suku cadang secara real-time."
+      }
+    ]
+  },
+  {
+    "pattern": ".*",
+    "section": {
+      "heading": "Jasa Pembuatan Software ERP Custom, Vendor Implementasi & Harga Sistem",
+      "paragraphs": [
+        "Mencari jasa pembuatan software ERP custom atau vendor implementasi ERP manufaktur, distribusi, dan keuangan di Indonesia? Kami membangun sistem ERP terintegrasi (MRP, HPP aktual, inventori, purchasing, finance) tanpa biaya lisensi per-user yang membengkak."
+      ],
+      "bullets": [
+        "Jasa Pembuatan Software ERP Custom Sesuai SOP Perusahaan (Manufaktur, Trading & Jasa).",
+        "Integrasi Modul Produksi/MRP, Gudang Multi-Lokasi, Penjualan, Pembelian & Akuntansi.",
+        "Opsi Deployment On-Premise / Private Cloud dengan Transparansi Harga & Dukungan SLA."
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Berapa estimasi harga jasa pembuatan software ERP custom untuk perusahaan?",
+        "a": "Investasi pembuatan ERP bergantung pada ruang lingkup modul, kompleksitas integrasi, dan jumlah departemen. Hubungi tim konsultan kami untuk sesi analisis kebutuhan dan penawaran harga resmi."
+      },
+      {
+        "q": "Mengapa memilih jasa pembuatan ERP custom dibanding software ERP paket kaku?",
+        "a": "ERP custom menyesuaikan alur persetujuan, perhitungan HPP, dan struktur laporan unik perusahaan Anda sehingga adopsi tim lebih cepat dan terbebas dari biaya add-on berulang."
+      }
+    ]
+  }
+];
+function __enrichBuyingKeywordsTs(art) {
+  const combined = `${art.slug || ''} ${art.category || ''} ${art.title || ''} ${(art.tags || []).join(' ')}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+  const sections = Array.isArray(art.sections) ? [...art.sections] : [];
+  if (!sections.some((s) => s.heading === rule.section.heading)) {
+    sections.push(rule.section);
+  }
+  const faqs = Array.isArray(art.faqs) ? [...art.faqs] : [];
+  const existingQs = new Set(faqs.map((f) => (f.q || '').toLowerCase()));
+  for (const faq of rule.faqs) {
+    if (!existingQs.has((faq.q || '').toLowerCase())) {
+      faqs.push(faq);
+    }
+  }
+  return { ...art, sections, faqs };
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -234,6 +351,7 @@ function generateDailyArticles(count = 1) {
   toPublish.forEach((a, i) => console.log(`  ${i + 1}. [${a.slug}] ${a.title}`));
 
   const newEntriesCode = toPublish
+    .map(__enrichBuyingKeywordsTs)
     .map(
       (a) => `  {
     slug: ${JSON.stringify(a.slug)},

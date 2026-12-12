@@ -665,6 +665,146 @@ export const ARTICLES: ArticleEntry[] = [
     ],
     "relatedLpSlug": "rumah-sakit-healthcare",
     "relatedLpLabel": "Konsultasi Arsitektur ERP Enterprise"
+  },
+  {
+    "slug": "erp-manufaktur-mrp-hpp-produksi-real-time-jakarta-jabodetabek",
+    "category": "Manufaktur & Pabrik",
+    "title": "ERP Manufaktur: Kontrol BOM, MRP & HPP Produksi Perusahaan di Jakarta & Jabodetabek",
+    "description": "Panduan implementasi mengelola Bill of Materials (BOM), jadwal produksi MRP, dan perhitungan HPP aktual per batch pabrik pada sistem ERP terintegrasi untuk perusahaan di Jakarta & Jabodetabek (Koridor Industri Cikarang, Karawang & Tangerang).",
+    "h1": "ERP Manufaktur: Kontrol BOM, MRP & HPP Produksi untuk Bisnis di Jakarta & Jabodetabek",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": "5 menit baca",
+    "author": "Tim Arsitek Sistem Nusa IT Solutions",
+    "image": "/images/industries/pabrik-manufaktur.webp",
+    "imageAlt": "Sistem ERP manufaktur untuk kontrol BOM, MRP, dan HPP pabrik untuk bisnis di Jakarta & Jabodetabek",
+    "quickAnswer": "ERP manufaktur menyatukan Bill of Materials (BOM), perencanaan bahan baku (MRP), pemakaian jam mesin, dan akuntansi biaya dalam satu sistem. Perusahaan dapat memantau selisih biaya standar vs aktual per batch produksi secara real-time tanpa menunggu tutup buku akhir bulan. Pendekatan ini sangat relevan bagi operasional kantor pusat grup usaha, pabrik manufaktur, dan jaringan distribusi nasional di kawasan Jakarta & Jabodetabek.",
+    "keyTakeaways": [
+      "Gunakan BOM multi-level agar pemakaian bahan baku dan sub-assembly tercatat otomatis saat Work Order dirilis.",
+      "Hubungkan hasil produksi (Finished Goods) langsung ke modul gudang WMS dan jurnal HPP akuntansi.",
+      "Pantau scrap, rework, dan downtime mesin per lini produksi untuk menekan pemborosan biaya."
+    ],
+    "sections": [
+      {
+        "heading": "Tantangan Operasional Perusahaan di Jakarta & Jabodetabek",
+        "paragraphs": [
+          "Perusahaan yang berkembang di Jakarta & Jabodetabek (Koridor Industri Cikarang, Karawang & Tangerang) umumnya mengoperasikan kantor pusat grup usaha, pabrik manufaktur, dan jaringan distribusi nasional. Ketika volume transaksi meningkat, pemisahan antara sistem gudang, penjualan, dan akuntansi sering menimbulkan keterlambatan laporan serta selisih data antar divisi.",
+          "Dengan arsitektur ERP terpadu yang dapat dipasang di server lokal maupun private cloud perusahaan, seluruh cabang dan unit usaha bekerja di atas satu sumber data yang konsisten."
+        ]
+      },
+      {
+        "heading": "Menghitung HPP Aktual Produksi Tanpa Menunggu Akhir Bulan",
+        "paragraphs": [
+          "Tanpa integrasi antara lantai produksi dan keuangan, perhitungan Harga Pokok Produksi (HPP) sering baru selesai dua minggu setelah bulan berakhir. Dengan ERP terpadu, setiap pemakaian material dari gudang, alokasi tenaga kerja langsung, dan overhead mesin otomatis membentuk kartu biaya produksi per Work Order."
+        ],
+        "bullets": [
+          "Pelacakan bahan baku per nomor batch/lot dari penerimaan supplier hingga barang jadi.",
+          "Perhitungan otomatis Material Requirement Planning (MRP) berdasarkan sales order dan stok minimum.",
+          "Rekonsiliasi selisih pemakaian material standar vs aktual langsung di dashboard manajemen."
+        ]
+      },
+      {
+        "heading": "Jasa Pembuatan Software ERP Custom, Vendor Implementasi & Harga Sistem",
+        "paragraphs": [
+          "Mencari jasa pembuatan software ERP custom atau vendor implementasi ERP manufaktur, distribusi, dan keuangan di Indonesia? Kami membangun sistem ERP terintegrasi (MRP, HPP aktual, inventori, purchasing, finance) tanpa biaya lisensi per-user yang membengkak."
+        ],
+        "bullets": [
+          "Jasa Pembuatan Software ERP Custom Sesuai SOP Perusahaan (Manufaktur, Trading & Jasa).",
+          "Integrasi Modul Produksi/MRP, Gudang Multi-Lokasi, Penjualan, Pembelian & Akuntansi.",
+          "Opsi Deployment On-Premise / Private Cloud dengan Transparansi Harga & Dukungan SLA."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah sistem ERP ini bisa disesuaikan dengan alur kerja perusahaan kami di Jakarta & Jabodetabek?",
+        "a": "Ya. Arsitektur sistem dirancang modular dan dapat dikustomisasi mengikuti SOP persetujuan, struktur cabang, serta format laporan manajemen perusahaan Anda."
+      },
+      {
+        "q": "Bagaimana keamanan data perusahaan jika menggunakan sistem ERP terintegrasi?",
+        "a": "Sistem mendukung instalasi on-premise di server internal maupun private cloud milik perusahaan Anda sendiri dengan kontrol hak akses per peran dan audit log lengkap."
+      },
+      {
+        "q": "Berapa estimasi harga jasa pembuatan software ERP custom untuk perusahaan?",
+        "a": "Investasi pembuatan ERP bergantung pada ruang lingkup modul, kompleksitas integrasi, dan jumlah departemen. Hubungi tim konsultan kami untuk sesi analisis kebutuhan dan penawaran harga resmi."
+      },
+      {
+        "q": "Mengapa memilih jasa pembuatan ERP custom dibanding software ERP paket kaku?",
+        "a": "ERP custom menyesuaikan alur persetujuan, perhitungan HPP, dan struktur laporan unik perusahaan Anda sehingga adopsi tim lebih cepat dan terbebas dari biaya add-on berulang."
+      }
+    ],
+    "relatedLpSlug": "rumah-sakit-healthcare",
+    "relatedLpLabel": "Konsultasi Arsitektur ERP Enterprise"
+  },
+  {
+    "slug": "erp-manufaktur-mrp-hpp-produksi-real-time-jakarta-jabodetabek",
+    "category": "Manufaktur & Pabrik",
+    "title": "ERP Manufaktur: Kontrol BOM, MRP & HPP Produksi Perusahaan di Jakarta & Jabodetabek",
+    "description": "Panduan implementasi mengelola Bill of Materials (BOM), jadwal produksi MRP, dan perhitungan HPP aktual per batch pabrik pada sistem ERP terintegrasi untuk perusahaan di Jakarta & Jabodetabek (Koridor Industri Cikarang, Karawang & Tangerang).",
+    "h1": "ERP Manufaktur: Kontrol BOM, MRP & HPP Produksi untuk Bisnis di Jakarta & Jabodetabek",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "readingTime": "5 menit baca",
+    "author": "Tim Arsitek Sistem Nusa IT Solutions",
+    "image": "/images/industries/pabrik-manufaktur.webp",
+    "imageAlt": "Sistem ERP manufaktur untuk kontrol BOM, MRP, dan HPP pabrik untuk bisnis di Jakarta & Jabodetabek",
+    "quickAnswer": "ERP manufaktur menyatukan Bill of Materials (BOM), perencanaan bahan baku (MRP), pemakaian jam mesin, dan akuntansi biaya dalam satu sistem. Perusahaan dapat memantau selisih biaya standar vs aktual per batch produksi secara real-time tanpa menunggu tutup buku akhir bulan. Pendekatan ini sangat relevan bagi operasional kantor pusat grup usaha, pabrik manufaktur, dan jaringan distribusi nasional di kawasan Jakarta & Jabodetabek.",
+    "keyTakeaways": [
+      "Gunakan BOM multi-level agar pemakaian bahan baku dan sub-assembly tercatat otomatis saat Work Order dirilis.",
+      "Hubungkan hasil produksi (Finished Goods) langsung ke modul gudang WMS dan jurnal HPP akuntansi.",
+      "Pantau scrap, rework, dan downtime mesin per lini produksi untuk menekan pemborosan biaya."
+    ],
+    "sections": [
+      {
+        "heading": "Tantangan Operasional Perusahaan di Jakarta & Jabodetabek",
+        "paragraphs": [
+          "Perusahaan yang berkembang di Jakarta & Jabodetabek (Koridor Industri Cikarang, Karawang & Tangerang) umumnya mengoperasikan kantor pusat grup usaha, pabrik manufaktur, dan jaringan distribusi nasional. Ketika volume transaksi meningkat, pemisahan antara sistem gudang, penjualan, dan akuntansi sering menimbulkan keterlambatan laporan serta selisih data antar divisi.",
+          "Dengan arsitektur ERP terpadu yang dapat dipasang di server lokal maupun private cloud perusahaan, seluruh cabang dan unit usaha bekerja di atas satu sumber data yang konsisten."
+        ]
+      },
+      {
+        "heading": "Menghitung HPP Aktual Produksi Tanpa Menunggu Akhir Bulan",
+        "paragraphs": [
+          "Tanpa integrasi antara lantai produksi dan keuangan, perhitungan Harga Pokok Produksi (HPP) sering baru selesai dua minggu setelah bulan berakhir. Dengan ERP terpadu, setiap pemakaian material dari gudang, alokasi tenaga kerja langsung, dan overhead mesin otomatis membentuk kartu biaya produksi per Work Order."
+        ],
+        "bullets": [
+          "Pelacakan bahan baku per nomor batch/lot dari penerimaan supplier hingga barang jadi.",
+          "Perhitungan otomatis Material Requirement Planning (MRP) berdasarkan sales order dan stok minimum.",
+          "Rekonsiliasi selisih pemakaian material standar vs aktual langsung di dashboard manajemen."
+        ]
+      },
+      {
+        "heading": "Jasa Pembuatan Software ERP Custom, Vendor Implementasi & Harga Sistem",
+        "paragraphs": [
+          "Mencari jasa pembuatan software ERP custom atau vendor implementasi ERP manufaktur, distribusi, dan keuangan di Indonesia? Kami membangun sistem ERP terintegrasi (MRP, HPP aktual, inventori, purchasing, finance) tanpa biaya lisensi per-user yang membengkak."
+        ],
+        "bullets": [
+          "Jasa Pembuatan Software ERP Custom Sesuai SOP Perusahaan (Manufaktur, Trading & Jasa).",
+          "Integrasi Modul Produksi/MRP, Gudang Multi-Lokasi, Penjualan, Pembelian & Akuntansi.",
+          "Opsi Deployment On-Premise / Private Cloud dengan Transparansi Harga & Dukungan SLA."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah sistem ERP ini bisa disesuaikan dengan alur kerja perusahaan kami di Jakarta & Jabodetabek?",
+        "a": "Ya. Arsitektur sistem dirancang modular dan dapat dikustomisasi mengikuti SOP persetujuan, struktur cabang, serta format laporan manajemen perusahaan Anda."
+      },
+      {
+        "q": "Bagaimana keamanan data perusahaan jika menggunakan sistem ERP terintegrasi?",
+        "a": "Sistem mendukung instalasi on-premise di server internal maupun private cloud milik perusahaan Anda sendiri dengan kontrol hak akses per peran dan audit log lengkap."
+      },
+      {
+        "q": "Berapa estimasi harga jasa pembuatan software ERP custom untuk perusahaan?",
+        "a": "Investasi pembuatan ERP bergantung pada ruang lingkup modul, kompleksitas integrasi, dan jumlah departemen. Hubungi tim konsultan kami untuk sesi analisis kebutuhan dan penawaran harga resmi."
+      },
+      {
+        "q": "Mengapa memilih jasa pembuatan ERP custom dibanding software ERP paket kaku?",
+        "a": "ERP custom menyesuaikan alur persetujuan, perhitungan HPP, dan struktur laporan unik perusahaan Anda sehingga adopsi tim lebih cepat dan terbebas dari biaya add-on berulang."
+      }
+    ],
+    "relatedLpSlug": "rumah-sakit-healthcare",
+    "relatedLpLabel": "Konsultasi Arsitektur ERP Enterprise"
   }
 ];
 

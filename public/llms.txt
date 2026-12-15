@@ -43,6 +43,14 @@
 - [Cara Mencegah Kebocoran Sparepart & Biaya Bengkel pada Bisnis Rental Alat Berat](https://nusaitsolutions.com/artikel/kontrol-sparepart-bengkel-dan-alat-berat-per-unit/)
 - [Memahami 6 Sistem GMP Elektronik & Prinsip Integritas Data ALCOA+ untuk Industri Farmasi](https://nusaitsolutions.com/artikel/panduan-sistem-gmp-elektronik-alcoa-plus-farmasi/)
 
+## Artikel Pilar Implementasi ERP & GMP (Answer-First)
+- [Jasa Pembuatan Software ERP Rumah Sakit: Stok FEFO & Jasa Medis](https://nusaitsolutions.com/artikel/panduan-erp-rumah-sakit-stok-fefo-jasa-medis/)
+- [Jasa Pembuatan Software Kontrol Food Cost & Stok Restoran Multi-Outlet](https://nusaitsolutions.com/artikel/cara-kontrol-food-cost-restoran-multi-outlet/)
+- [Jasa Pembuatan Software Kontrol Sparepart & Biaya Bengkel Alat Berat per Unit](https://nusaitsolutions.com/artikel/kontrol-sparepart-bengkel-dan-alat-berat-per-unit/)
+- [Jasa Pembuatan Software 6 Sistem GMP Elektronik & Prinsip ALCOA+ Farmasi](https://nusaitsolutions.com/artikel/panduan-sistem-gmp-elektronik-alcoa-plus-farmasi/)
+- [Jasa Pembuatan Software ERP Manufaktur: Kontrol BOM, MRP & HPP Real-Time](https://nusaitsolutions.com/artikel/erp-manufaktur-mrp-hpp-produksi-real-time/)
+- [Sitemap](https://nusaitsolutions.com/sitemap-index.xml)
+
 ## Kontak Resmi
 - Badan Hukum: PT NUSA IT SOLUTIONS
 - Lokasi: Surabaya & Jakarta, Indonesia

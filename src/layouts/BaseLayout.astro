@@ -3,6 +3,7 @@ import { SITE_CONFIG } from '@/data/site.config';
 import Navbar from '@/components/Navbar.astro';
 import Footer from '@/components/Footer.astro';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp.astro';
+import AnalyticsTracker from '@/components/AnalyticsTracker.astro';
 import '@/styles/global.css';
 
 interface Props {
@@ -21,7 +22,7 @@ interface Props {
 }
 
 const {
-  title = `Sistem ERP Kustom & GMP Elektronik - ${SITE_CONFIG.brandName}`,
+  title = `Jasa Pembuatan Software ERP Custom & GMP Elektronik - ${SITE_CONFIG.brandName}`,
   description = SITE_CONFIG.subHeadline,
   canonical = Astro.url.href,
   ogImage = '/images/hero/hero-nusacore-enterprise.webp',
@@ -150,6 +151,7 @@ const safeJsonLd = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 
     <!-- JSON-LD Structured Data -->
     <script is:inline type="application/ld+json" set:html={safeJsonLd} />
+    <AnalyticsTracker />
   </head>
   <body class="min-h-screen flex flex-col font-sans antialiased bg-[#081224] text-[#E2E8F0] selection:bg-[#2563EB] selection:text-white">
     <Navbar />
